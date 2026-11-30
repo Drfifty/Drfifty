@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>Dr. Mahmoud Hammam | Executive Mobile View (Al-Abd Unimed)</title>
+  
+  <!-- Company Brand Favicon -->
+  <link rel="icon" type="image/png" href="assets/logo-badge-256.png">
+  <link rel="apple-touch-icon" href="assets/logo-badge-256.png">
+  <meta name="theme-color" content="#0A0D12">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <style>
+    /* ==========================================================================
+       AU WHITE INK CORPORATE GLASS IDENTITY (AU Spec 2026)
+       Canvas: #0A0D12 / #05070B | Text: #F4F7FB | Neon Cyan: #22D3EE ONLY
+       ========================================================================== */
+    :root {
+      --canvas: #07090E;
+      --canvas-deep: #040608;
+      --canvas-subtle: #0A0D14;
+      --glass-surface: rgba(10, 13, 18, 0.48);
+      --glass-surface-hover: rgba(14, 20, 32, 0.65);
+      --glass-border: rgba(255, 255, 255, 0.09);
+      --glass-border-hover: rgba(34, 211, 238, 0.65);
+      --text-white-ink: #F4F7FB;
+      --text-secondary: #B9C1CD;
+      --text-muted: #7C8595;
+      --neon-cyan: #22D3EE;
+      --neon-cyan-glow: rgba(34, 211, 238, 0.35);
+      --neon-cyan-subtle: rgba(34, 211, 238, 0.12);
+      --white-backlight: rgba(255, 255, 255, 0.22);
+      --white-backlight-subtle: rgba(255, 255, 255, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', -apple-system, sans-serif;
+      background-color: var(--canvas);
+      color: var(--text-white-ink);
+      min-height: 100vh;
+      overflow-x: hidden;
+      line-height: 1.6;
+      background-image: 
+        linear-gradient(rgba(34, 211, 238, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(34, 211, 238, 0.035) 1px, transparent 1px),
+        radial-gradient(circle at 50% 0%, rgba(34, 211, 238, 0.06) 0%, transparent 60%),
+        radial-gradient(circle at 100% 100%, rgba(255, 255, 255, 0.02) 0%, transparent 50%);
+      background-size: 52px 52px, 52px 52px, 100% 100%, 100% 100%;
+      background-attachment: fixed;
+    }
+
+    [dir="ltr"] body {
+      font-family: 'Inter', -apple-system, sans-serif;
+    }
+
+    /* ==========================================================================
+       LUXURY PRELOADER SCREEN WITH COMPANY LOGO
+       ========================================================================== */
+    #preloader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      background: #06080C;
+      z-index: 999999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity 0.55s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.55s ease;
+    }
+    #preloader.loaded {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+    .preloader-inner {
+      text-align: center;
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .preloader-logo-wrap {
+      position: relative;
+      width: 110px;
+      height: 110px;
+      margin-bottom: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .preloader-logo {
+      width: 88px;
+      height: 88px;
+      border-radius: 50%;
+      object-fit: cover;
+      position: relative;
+      z-index: 2;
+      box-shadow: 0 0 35px rgba(34, 211, 238, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.35);
+      animation: preloaderLogoPulse 2.2s ease-in-out infinite;
+    }
+    .preloader-ring-outer {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 1.5px solid rgba(34, 211, 238, 0.4);
+      animation: preloaderRingPulse 2.2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+    }
+    .preloader-orbit {
+      position: absolute;
+      top: -5px;
+      left: -5px;
+      width: calc(100% + 10px);
+      height: calc(100% + 10px);
+      border-radius: 50%;
+      border-top: 2.5px solid var(--neon-cyan);
+      border-right: 2.5px solid transparent;
+      border-bottom: 2.5px solid transparent;
+      border-left: 2.5px solid transparent;
+      animation: preloaderSpin 1.1s linear infinite;
+    }
+    @keyframes preloaderLogoPulse {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 12px rgba(34,211,238,0.4)); }
+      50% { transform: scale(1.06); filter: drop-shadow(0 0 30px rgba(34,211,238,0.8)); }
+    }
+    @keyframes preloaderRingPulse {
+      0% { transform: scale(0.85); opacity: 0.9; }
+      100% { transform: scale(1.45); opacity: 0; }
+    }
+    @keyframes preloaderSpin {
+      100% { transform: rotate(360deg); }
+    }
+    .preloader-brand {
+      font-family: 'Outfit', 'Cairo', sans-serif;
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 3.5px;
+      color: #F4F7FB;
+      margin-bottom: 6px;
+    }
+    .preloader-tag {
+      font-size: 11px;
+      letter-spacing: 1.8px;
+      color: var(--neon-cyan);
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 24px;
+    }
+    .preloader-line {
+      width: 170px;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.10);
+      border-radius: 99px;
+      overflow: hidden;
+      position: relative;
+    }
+    .preloader-line-fill {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 40%;
+      background: var(--neon-cyan);
+      box-shadow: 0 0 14px var(--neon-cyan);
+      border-radius: 99px;
+      animation: preloaderSweep 1.2s ease-in-out infinite alternate;
+    }
+    @keyframes preloaderSweep {
+      0% { left: 0%; width: 25%; }
+      100% { left: 75%; width: 25%; }
+    }
+
+    /* ==========================================================================
+       PROMINENT LIVING TECHNICAL NETWORK CANVAS
+       ========================================================================== */
+    #network-canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.92;
+    }
+
+    /* Global Command Shell */
+    .command-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 18px 24px 110px;
+    }
+
+    /* ==========================================================================
+       TRANSLUCENT GLASS TOPBAR WITH COMPANY LOGO
+       ========================================================================== */
+    .topbar {
+      height: 68px;
+      background: var(--glass-surface);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 0 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 14px;
+      z-index: 100;
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6), 0 0 1px var(--white-backlight-subtle);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .topbar:hover {
+      border-color: rgba(34, 211, 238, 0.4);
+      box-shadow: 0 8px 32px rgba(0, 0, 0, 0.7), 0 0 20px rgba(34, 211, 238, 0.15);
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 13px;
+    }
+    .logo-frame {
+      position: relative;
+      width: 44px;
+      height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .brand-logo-img {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      object-fit: cover;
+      box-shadow: 0 0 14px rgba(34, 211, 238, 0.4), 0 0 0 1.5px rgba(255, 255, 255, 0.25);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .brand-group:hover .brand-logo-img {
+      transform: scale(1.08) rotate(4deg);
+      box-shadow: 0 0 22px rgba(34, 211, 238, 0.7), 0 0 0 2px var(--neon-cyan);
+    }
+
+    .brand-meta h2 {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: var(--text-white-ink);
+      line-height: 1.25;
+    }
+    .brand-meta p {
+      font-size: 11px;
+      color: var(--neon-cyan);
+      font-weight: 700;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      font-family: 'Outfit', sans-serif;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* White Ink Glass Button & HIDDEN LIGHT */
+    .glass-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--glass-border);
+      color: var(--text-white-ink);
+      padding: 8px 16px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      text-decoration: none;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      font-family: inherit;
+    }
+    .glass-btn:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 20px var(--neon-cyan-glow), inset 0 0 10px rgba(34, 211, 238, 0.15);
+      transform: translateY(-2px);
+    }
+    .btn-cyan-edge {
+      border-color: rgba(34, 211, 238, 0.35);
+    }
+
+    /* ==========================================================================
+       SECTION JUMP NAVIGATOR (DESKTOP & MOBILE COMPLIANT)
+       ========================================================================== */
+    .section-nav-wrap {
+      margin: 18px 0 22px;
+      overflow-x: auto;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+      padding: 4px 2px;
+    }
+    .section-nav-wrap::-webkit-scrollbar {
+      display: none;
+    }
+    .section-nav {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      width: max-content;
+      margin: 0 auto;
+    }
+    .nav-pill {
+      background: var(--glass-surface);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--glass-border);
+      color: var(--text-secondary);
+      padding: 7px 15px;
+      border-radius: 99px;
+      font-size: 12.5px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: all 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .nav-pill:hover, .nav-pill:focus {
+      color: var(--text-white-ink);
+      border-color: var(--neon-cyan);
+      background: rgba(34, 211, 238, 0.08);
+      box-shadow: 0 0 16px rgba(34, 211, 238, 0.35);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       EXECUTIVE HERO PANEL
+       ========================================================================== */
+    .hero-panel {
+      background: var(--glass-surface);
+      backdrop-filter: blur(16px) saturate(180%);
+      -webkit-backdrop-filter: blur(16px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 34px 36px 30px;
+      margin-top: 14px;
+      position: relative;
+      overflow: hidden;
+      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .hero-panel:hover {
+      border-color: var(--glass-border-hover);
+      box-shadow: 
+        0 0 0 1px rgba(34, 211, 238, 0.40),
+        0 0 35px rgba(34, 211, 238, 0.25),
+        0 0 70px rgba(34, 211, 238, 0.10),
+        0 14px 40px rgba(0, 0, 0, 0.8),
+        inset 0 0 20px rgba(34, 211, 238, 0.05);
+    }
+
+    .hero-mobile-badge {
+      display: none;
+      margin: 0 auto 16px;
+      text-align: center;
+    }
+    .hero-mobile-logo {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      box-shadow: 0 0 25px rgba(34, 211, 238, 0.45), 0 0 0 2px rgba(255, 255, 255, 0.3);
+      animation: preloaderLogoPulse 3s ease-in-out infinite;
+    }
+
+    .hero-kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.28);
+      padding: 6px 14px;
+      border-radius: 99px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      margin-bottom: 16px;
+    }
+    .cyan-indicator {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--neon-cyan);
+      box-shadow: 0 0 10px var(--neon-cyan);
+      animation: pulseGlow 2s infinite alternate;
+    }
+    @keyframes pulseGlow {
+      0% { opacity: 0.5; transform: scale(0.9); }
+      100% { opacity: 1; transform: scale(1.2); box-shadow: 0 0 14px var(--neon-cyan); }
+    }
+
+    .hero-title {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--text-white-ink);
+      line-height: 1.25;
+      margin-bottom: 12px;
+      letter-spacing: -0.5px;
+    }
+    .hero-sub {
+      font-size: 15px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      max-width: 950px;
+      margin-bottom: 24px;
+    }
+    .cyan {
+      color: var(--neon-cyan);
+      font-weight: 800;
+    }
+
+    /* Action Download Bar (Laptop / Desktop) */
+    .download-bar {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .action-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+      font-family: inherit;
+    }
+    .btn-action-primary {
+      background: #F4F7FB;
+      color: #0A0D12;
+      border: 1px solid #F4F7FB;
+      box-shadow: 0 4px 14px rgba(255, 255, 255, 0.2);
+    }
+    .btn-action-primary:hover {
+      background: #FFFFFF;
+      box-shadow: 0 0 25px rgba(255, 255, 255, 0.6);
+      transform: translateY(-2px);
+    }
+    .btn-action-cyan {
+      background: rgba(34, 211, 238, 0.12);
+      color: var(--neon-cyan);
+      border: 1px solid rgba(34, 211, 238, 0.4);
+    }
+    .btn-action-cyan:hover {
+      background: var(--neon-cyan);
+      color: #0A0D12;
+      box-shadow: 0 0 25px var(--neon-cyan-glow);
+      transform: translateY(-2px);
+    }
+
+    /* ==========================================================================
+       KEY METRICS COMMAND GRID (4 COLUMNS DESKTOP / 2X2 MOBILE)
+       ========================================================================== */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 18px 0 24px;
+    }
+    .kpi-card {
+      background: var(--glass-surface);
+      backdrop-filter: blur(14px) saturate(180%);
+      -webkit-backdrop-filter: blur(14px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 20px 16px;
+      text-align: center;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      overflow: hidden;
+    }
+    
+    /* HIDDEN LIGHT ON HOVER FOR EVERY BOX & CARD */
+    .kpi-card:hover, .panel-block:hover, .spec-card:hover, .timeline-node:hover {
+      border-color: var(--neon-cyan) !important;
+      box-shadow: 
+        0 0 0 1px rgba(34, 211, 238, 0.45),
+        0 0 25px rgba(34, 211, 238, 0.32),
+        0 0 60px rgba(34, 211, 238, 0.14),
+        0 12px 30px rgba(0, 0, 0, 0.7),
+        inset 0 0 16px rgba(34, 211, 238, 0.08) !important;
+      transform: translateY(-3px);
+    }
+
+    .kpi-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--text-white-ink);
+      line-height: 1.1;
+      letter-spacing: -0.5px;
+    }
+    .kpi-label {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-top: 6px;
+      line-height: 1.45;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       TRANSLUCENT GLASS CONTENT PANELS & SECTIONS
+       ========================================================================== */
+    .panel-block {
+      background: var(--glass-surface);
+      backdrop-filter: blur(14px) saturate(180%);
+      -webkit-backdrop-filter: blur(14px) saturate(180%);
+      border: 1px solid var(--glass-border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 22px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+      scroll-margin-top: 90px;
+    }
+    .panel-head {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      padding-bottom: 12px;
+    }
+    .panel-icon {
+      font-size: 20px;
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.08);
+      border: 1px solid rgba(34, 211, 238, 0.25);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .panel-title {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text-white-ink);
+      letter-spacing: -0.2px;
+    }
+
+    /* Technical Spec Grids */
+    .spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+    .spec-card {
+      background: rgba(255, 255, 255, 0.025);
+      border: 1px solid var(--glass-border);
+      border-radius: 12px;
+      padding: 16px;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative;
+    }
+    .spec-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-white-ink);
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .spec-title .dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--neon-cyan);
+      box-shadow: 0 0 6px var(--neon-cyan);
+    }
+    .spec-desc {
+      font-size: 13px;
+      color: var(--text-secondary);
+      line-height: 1.6;
+    }
+
+    /* Timeline Nodes */
+    .timeline-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .timeline-node {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--glass-border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      position: relative;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      scroll-margin-top: 90px;
+    }
+    .node-role {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--text-white-ink);
+      margin-bottom: 4px;
+    }
+    .node-company {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--neon-cyan);
+      margin-bottom: 4px;
+    }
+    .node-period {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+    .node-highlight {
+      background: rgba(34, 211, 238, 0.05);
+      border-right: 3px solid var(--neon-cyan);
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      color: var(--text-white-ink);
+      font-weight: 600;
+    }
+    [dir="ltr"] .node-highlight {
+      border-right: none;
+      border-left: 3px solid var(--neon-cyan);
+    }
+    .badge-cyan {
+      color: var(--neon-cyan);
+      font-weight: 800;
+    }
+    .node-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .node-list li {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      position: relative;
+      padding-right: 18px;
+    }
+    [dir="ltr"] .node-list li {
+      padding-right: 0;
+      padding-left: 18px;
+    }
+    .node-list li::before {
+      content: '•';
+      color: var(--neon-cyan);
+      font-size: 18px;
+      position: absolute;
+      right: 0;
+      top: -2px;
+    }
+    [dir="ltr"] .node-list li::before {
+      right: auto;
+      left: 0;
+    }
+
+    /* ==========================================================================
+       MOBILE COMMAND FLOATING DOCK (STICKY BOTTOM FOR PHONES)
+       ========================================================================== */
+    .mobile-command-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: rgba(7, 9, 14, 0.90);
+      backdrop-filter: blur(20px) saturate(190%);
+      -webkit-backdrop-filter: blur(20px) saturate(190%);
+      border-top: 1px solid rgba(34, 211, 238, 0.35);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      z-index: 9999;
+      box-shadow: 0 -8px 30px rgba(0, 0, 0, 0.8), 0 0 20px rgba(34, 211, 238, 0.15);
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .m-btn {
+      flex: 1;
+      text-align: center;
+      padding: 10px 6px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .m-btn-ar {
+      background: #F4F7FB;
+      color: #0A0D12;
+      border: 1px solid #F4F7FB;
+    }
+    .m-btn-en {
+      background: rgba(34, 211, 238, 0.15);
+      color: var(--neon-cyan);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+    }
+    .m-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE DESIGN: DEDICATED MOBILE ARRANGEMENT (MAX-WIDTH: 768px)
+       ========================================================================== */
+    @media (max-width: 768px) {
+      .command-shell {
+        padding: 10px 12px 105px;
+      }
+      .topbar {
+        height: 56px;
+        padding: 0 12px;
+        top: 8px;
+        border-radius: 12px;
+      }
+      .brand-group {
+        gap: 9px;
+      }
+      .brand-logo-img {
+        width: 36px;
+        height: 36px;
+      }
+      .brand-meta h2 {
+        font-size: 13.5px;
+      }
+      .brand-meta p {
+        font-size: 9.5px;
+      }
+      .hide-mobile {
+        display: none !important;
+      }
+      .topbar-actions .glass-btn {
+        padding: 6px 10px;
+        font-size: 11.5px;
+      }
+
+      /* Hero Mobile View */
+      .hero-panel {
+        padding: 22px 16px 20px;
+        border-radius: 14px;
+        text-align: center;
+      }
+      .hero-mobile-badge {
+        display: block;
+      }
+      .hero-kicker {
+        font-size: 11px;
+        padding: 4px 10px;
+        margin: 0 auto 12px;
+      }
+      .hero-title {
+        font-size: 21px;
+        line-height: 1.35;
+        margin-bottom: 10px;
+      }
+      .hero-sub {
+        font-size: 13px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+        text-align: center;
+      }
+      
+      /* Mobile Hero Download Buttons: stacked 2 rows */
+      .download-bar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding-top: 14px;
+      }
+      .download-bar .action-btn {
+        padding: 9px 8px;
+        font-size: 12px;
+      }
+      .download-bar .action-btn:last-child {
+        grid-column: span 2;
+      }
+
+      /* Mobile Section Nav Slider */
+      .section-nav-wrap {
+        margin: 14px 0 16px;
+      }
+      .section-nav {
+        width: max-content;
+        margin: 0;
+        padding: 2px 4px;
+      }
+      .nav-pill {
+        padding: 6px 12px;
+        font-size: 11.5px;
+      }
+
+      /* Mobile KPI Grid: 2 columns x 2 rows */
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin: 14px 0 18px;
+      }
+      .kpi-card {
+        padding: 14px 10px;
+        border-radius: 12px;
+      }
+      .kpi-number {
+        font-size: 24px;
+      }
+      .kpi-label {
+        font-size: 11px;
+      }
+
+      /* Mobile Panels */
+      .panel-block {
+        padding: 18px 14px;
+        border-radius: 14px;
+        margin-bottom: 16px;
+      }
+      .panel-title {
+        font-size: 16.5px;
+      }
+      .panel-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 16px;
+      }
+
+      /* Mobile Specs */
+      .spec-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .spec-card {
+        padding: 12px 14px;
+      }
+
+      /* Mobile Timeline */
+      .timeline-node {
+        padding: 16px 14px;
+        border-radius: 12px;
+      }
+      .node-role {
+        font-size: 15px;
+      }
+      .node-company {
+        font-size: 12.5px;
+      }
+      .node-highlight {
+        padding: 8px 10px;
+        font-size: 12.5px;
+      }
+      .node-list li {
+        font-size: 12.5px;
+        line-height: 1.6;
+      }
+
+      /* Show Mobile Bottom Dock */
+      .mobile-command-bar {
+        display: flex;
+      }
+    }
+
+    /* Very small phones */
+    @media (max-width: 380px) {
+      .hero-title {
+        font-size: 19px;
+      }
+      .kpi-number {
+        font-size: 20px;
+      }
+      .download-bar {
+        grid-template-columns: 1fr;
+      }
+      .download-bar .action-btn:last-child {
+        grid-column: span 1;
+      }
+    }
+
+    @media print {
+      #preloader, #network-canvas, .topbar, .section-nav-wrap, .mobile-command-bar, .download-bar {
+        display: none !important;
+      }
+      body {
+        background: #fff !important;
+        color: #000 !important;
+      }
+      .command-shell {
+        max-width: 100% !important;
+        padding: 0 !important;
+      }
+      .hero-panel, .panel-block, .kpi-card, .spec-card, .timeline-node {
+        background: transparent !important;
+        border: 1px solid #ddd !important;
+        box-shadow: none !important;
+        color: #000 !important;
+      }
+      .hero-title, .panel-title, .kpi-number, .node-role {
+        color: #000 !important;
+      }
+      .cyan, .badge-cyan, .node-company {
+        color: #0f4c81 !important;
+      }
+      .node-list li {
+        color: #333 !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Luxury Preloader Screen with Company Logo -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo-wrap">
+        <img src="assets/logo-badge-256.png" alt="AU Al-Abd Unimed" class="preloader-logo">
+        <div class="preloader-ring-outer"></div>
+        <div class="preloader-orbit"></div>
+      </div>
+      <div class="preloader-brand">AL-ABD UNIMED</div>
+      <div class="preloader-tag">EXECUTIVE COMMAND CENTER • DR. MAHMOUD HAMMAM</div>
+      <div class="preloader-line">
+        <div class="preloader-line-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Living Technical Network Background (Enlarged nodes, pulses, and glowing links) -->
+  <canvas id="network-canvas"></canvas>
+
+  <div class="command-shell">
+
+    <!-- Top Command Bar with Company Logo -->
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="logo-frame">
+          <img src="assets/logo-badge-256.png" alt="AU Logo" class="brand-logo-img">
+        </div>
+        <div class="brand-meta">
+          <h2>د. محمود عبد الرحمن همام</h2>
+          <p>Executive Command Center</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <button class="glass-btn btn-cyan-edge" onclick="toggleLang()" id="lang-switch-btn">
+          🌐 Switch to English
+        </button>
+        <button class="glass-btn hide-mobile" onclick="window.print()">
+          🖨️ طباعة / PDF
+        </button>
+      </div>
+    </header>
+
+    <!-- Mobile Hero Emblem (Displays on Mobile View) -->
+    <!-- Executive Hero Panel -->
+    <section class="hero-panel">
+      <div class="hero-mobile-badge">
+        <img src="assets/logo-badge-256.png" alt="AU Logo" class="hero-mobile-logo">
+      </div>
+      <div class="hero-kicker">
+        <span class="cyan-indicator"></span>
+        <span id="kicker-text">مستشار الإدارة العليا للشئون التكنولوجية | مفتش هيئة الشراء الموحد (UPA)</span>
+      </div>
+      <h1 class="hero-title" id="hero-title">د. محمود عبد الرحمن همام عبد الرحمن</h1>
+      <p class="hero-sub" id="hero-sub">
+        استشاري تكنولوجيا الرعاية الصحية والأنظمة الذكية <span class="cyan">|</span> مستشار عميد المعهد ومدير الشئون التكنولوجية (NHTMRI)<br>
+        المدير العلمي لفرق الـ CDC للمسح الجيني <span class="cyan">|</span> مؤسس ورئيس مجموعة Al-Abd Unimed الصحية والتقنية
+      </p>
+
+      <!-- Direct Downloads with Clean Direct GitHub URLs -->
+      <div class="download-bar">
+        <a href="https://github.com/Drfifty/Drfifty/raw/main/CV_Dr_Mahmoud_Hammam_AR.docx" 
+           download="CV_Dr_Mahmoud_Hammam_AR.docx" 
+           class="action-btn btn-action-primary">
+          📥 تحميل سيرة ذاتية Word (عربي)
+        </a>
+        <a href="https://github.com/Drfifty/Drfifty/raw/main/CV_Dr_Mahmoud_Hammam_EN.docx" 
+           download="CV_Dr_Mahmoud_Hammam_EN.docx" 
+           class="action-btn btn-action-cyan">
+          📥 Download Executive Word (English)
+        </a>
+        <button onclick="window.print()" class="action-btn glass-btn">
+          🖨️ تصدير مباشر PDF
+        </button>
+      </div>
+    </section>
+
+    <!-- Section Navigator (Touch Slider on Mobile / Pill Navigator on Laptop) -->
+    <div class="section-nav-wrap">
+      <nav class="section-nav" id="section-nav-bar">
+        <a href="#sec-philosophy" class="nav-pill">⚖️ <span class="nav-text">فلسفة القيادة</span></a>
+        <a href="#role-nhtmri" class="nav-pill">⚡ <span class="nav-text">السيرفر والـ AI</span></a>
+        <a href="#role-cdc" class="nav-pill">🔬 <span class="nav-text">مسح CDC القومي</span></a>
+        <a href="#role-upa" class="nav-pill">🏛️ <span class="nav-text">الشراء الموحد (600M)</span></a>
+        <a href="#role-alabd" class="nav-pill">🏢 <span class="nav-text">مجموعة Al-Abd</span></a>
+        <a href="#sec-education" class="nav-pill">🎓 <span class="nav-text">المؤهلات والتسجيل</span></a>
+      </nav>
+    </div>
+
+    <!-- Key Metrics Command Grid -->
+    <div class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-number">600M<span class="cyan">+</span></div>
+        <div class="kpi-label" id="kpi-1">جنيه مصري تم حل أزمتها وتسويتها رقابياً في 10 ساعات</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-number">100<span class="cyan">%</span></div>
+        <div class="kpi-label" id="kpi-2">أمان سيبراني بخادم داخلي أوفلاين معزول ووكلاء ذكاء اصطناعي</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-number">1,000<span class="cyan">+</span></div>
+        <div class="kpi-label" id="kpi-3">عقد توريد ومناقصة تدار وتحلل آلياً بإنذار مسبق بـ 3 أشهر</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-number">0.00<span class="cyan">%</span></div>
+        <div class="kpi-label" id="kpi-4">نسبة خطأ أداة الأتمتة القومية للتقارير الجينية والمسح القومي</div>
+      </div>
+    </div>
+
+    <!-- Main Dynamic Content Block -->
+    <main id="command-content">
+      <!-- Populated via JavaScript for Instant Zero-Lag Language Switching -->
+    </main>
+
+  </div>
+
+  <!-- Mobile Bottom Floating Command Navigation (Thumb-friendly Dock) -->
+  <div class="mobile-command-bar">
+    <a href="https://github.com/Drfifty/Drfifty/raw/main/CV_Dr_Mahmoud_Hammam_AR.docx" 
+       download="CV_Dr_Mahmoud_Hammam_AR.docx" 
+       class="m-btn m-btn-ar">
+      📥 Word عربي
+    </a>
+    <a href="https://github.com/Drfifty/Drfifty/raw/main/CV_Dr_Mahmoud_Hammam_EN.docx" 
+       download="CV_Dr_Mahmoud_Hammam_EN.docx" 
+       class="m-btn m-btn-en">
+      📥 Word EN
+    </a>
+    <button onclick="window.print()" class="m-btn glass-btn">
+      📄 PDF
+    </button>
+  </div>
+
+  <script>
+    // Dismiss Preloader gracefully
+    function dismissPreloader() {
+      const p = document.getElementById('preloader');
+      if (p) {
+        p.classList.add('loaded');
+        setTimeout(() => p.remove(), 600);
+      }
+    }
+    window.addEventListener('load', () => setTimeout(dismissPreloader, 350));
+    setTimeout(dismissPreloader, 1100); // Safety fallback
+
+    // Dynamic Network Canvas with Enlarged Nodes, Traveling Energy Pulses & Interactive Mouse Tether
+    const canvas = document.getElementById('network-canvas');
+    const ctx = canvas.getContext('2d');
+    let w = canvas.width = window.innerWidth;
+    let h = canvas.height = window.innerHeight;
+
+    let mouse = { x: -2000, y: -2000, active: false };
+    window.addEventListener('mousemove', e => {
+      mouse.x = e.clientX;
+      mouse.y = e.clientY;
+      mouse.active = true;
+    });
+    window.addEventListener('mouseleave', () => {
+      mouse.active = false;
+    });
+
+    window.addEventListener('resize', () => {
+      w = canvas.width = window.innerWidth;
+      h = canvas.height = window.innerHeight;
+      initNodes();
+    });
+
+    let nodes = [];
+    let pulses = [];
+
+    function initNodes() {
+      nodes = [];
+      pulses = [];
+      const isMobile = w <= 768;
+      const count = isMobile ? 32 : 58;
+
+      for (let i = 0; i < count; i++) {
+        const isMajor = Math.random() < 0.25;
+        nodes.push({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * (isMobile ? 0.35 : 0.55),
+          vy: (Math.random() - 0.5) * (isMobile ? 0.35 : 0.55),
+          r: isMajor ? (Math.random() * 2.2 + 3.8) : (Math.random() * 1.6 + 2.0),
+          isMajor: isMajor,
+          phase: Math.random() * Math.PI * 2,
+          speed: 0.02 + Math.random() * 0.025
+        });
+      }
+    }
+    initNodes();
+
+    // Spawn traveling data pulses across links
+    setInterval(() => {
+      if (nodes.length < 2) return;
+      const i = Math.floor(Math.random() * nodes.length);
+      const maxD = w <= 768 ? 115 : 165;
+      for (let j = 0; j < nodes.length; j++) {
+        if (i === j) continue;
+        const dist = Math.hypot(nodes[i].x - nodes[j].x, nodes[i].y - nodes[j].y);
+        if (dist < maxD) {
+          pulses.push({
+            x1: nodes[i].x, y1: nodes[i].y,
+            x2: nodes[j].x, y2: nodes[j].y,
+            progress: 0,
+            step: 0.022 + Math.random() * 0.02
+          });
+          if (pulses.length > 25) pulses.shift();
+          break;
+        }
+      }
+    }, 280);
+
+    function drawNetwork() {
+      ctx.clearRect(0, 0, w, h);
+      const maxDist = w <= 768 ? 115 : 165;
+
+      // Draw connections
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        n.x += n.vx;
+        n.y += n.vy;
+        n.phase += n.speed;
+
+        if (n.x < 0 || n.x > w) n.vx *= -1;
+        if (n.y < 0 || n.y > h) n.vy *= -1;
+
+        for (let j = i + 1; j < nodes.length; j++) {
+          const n2 = nodes[j];
+          const dist = Math.hypot(n.x - n2.x, n.y - n2.y);
+          if (dist < maxDist) {
+            const alpha = (1 - (dist / maxDist)) * 0.32;
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(n2.x, n2.y);
+            ctx.strokeStyle = `rgba(34, 211, 238, ${alpha})`;
+            ctx.lineWidth = dist < maxDist * 0.4 ? 1.4 : 0.8;
+            ctx.stroke();
+          }
+        }
+
+        // Interactive mouse laser connection on desktop
+        if (mouse.active && w > 768) {
+          const mDist = Math.hypot(n.x - mouse.x, n.y - mouse.y);
+          if (mDist < 160) {
+            const mAlpha = (1 - (mDist / 160)) * 0.6;
+            ctx.beginPath();
+            ctx.moveTo(n.x, n.y);
+            ctx.lineTo(mouse.x, mouse.y);
+            ctx.strokeStyle = `rgba(34, 211, 238, ${mAlpha})`;
+            ctx.lineWidth = 1.6;
+            ctx.stroke();
+          }
+        }
+      }
+
+      // Draw traveling energy pulses
+      for (let p = pulses.length - 1; p >= 0; p--) {
+        const item = pulses[p];
+        item.progress += item.step;
+        if (item.progress >= 1) {
+          pulses.splice(p, 1);
+          continue;
+        }
+        const px = item.x1 + (item.x2 - item.x1) * item.progress;
+        const py = item.y1 + (item.y2 - item.y1) * item.progress;
+
+        ctx.beginPath();
+        ctx.arc(px, py, 2.8, 0, Math.PI * 2);
+        ctx.fillStyle = '#22D3EE';
+        ctx.shadowColor = '#22D3EE';
+        ctx.shadowBlur = 8;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+
+      // Draw nodes with pulse
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        const pulseScale = 1 + Math.sin(n.phase) * 0.22;
+        const r = n.r * pulseScale;
+
+        ctx.beginPath();
+        ctx.arc(n.x, n.y, r, 0, Math.PI * 2);
+
+        if (n.isMajor) {
+          ctx.fillStyle = '#22D3EE';
+          ctx.shadowColor = '#22D3EE';
+          ctx.shadowBlur = 12;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, r + 4, 0, Math.PI * 2);
+          ctx.strokeStyle = 'rgba(34, 211, 238, 0.35)';
+          ctx.lineWidth = 1;
+          ctx.stroke();
+        } else {
+          ctx.fillStyle = 'rgba(244, 247, 251, 0.75)';
+          ctx.shadowColor = 'rgba(244, 247, 251, 0.45)';
+          ctx.shadowBlur = 6;
+          ctx.fill();
+          ctx.shadowBlur = 0;
+        }
+      }
+
+      requestAnimationFrame(drawNetwork);
+    }
+    drawNetwork();
+
+    // Data Store (AU White Ink Identity)
+    const store = {
+      ar: {
+        kicker: "مستشار الإدارة العليا للشئون التكنولوجية | مفتش هيئة الشراء الموحد (UPA)",
+        heroTitle: "د. محمود عبد الرحمن همام عبد الرحمن",
+        heroSub: "استشاري تكنولوجيا الرعاية الصحية والأنظمة الذكية <span class='cyan'>|</span> مستشار عميد المعهد ومدير الشئون التكنولوجية (NHTMRI)<br>المدير العلمي لفرق الـ CDC للمسح الجيني <span class='cyan'>|</span> مؤسس ورئيس مجموعة Al-Abd Unimed الصحية والتقنية",
+        kpi1: "جنيه مصري تم حل أزمتها وتسويتها رقابياً في 10 ساعات",
+        kpi2: "أمان سيبراني بخادم داخلي أوفلاين معزول ووكلاء ذكاء اصطناعي",
+        kpi3: "عقد توريد ومناقصة تدار وتحلل آلياً بإنذار مسبق بـ 3 أشهر",
+        kpi4: "نسبة خطأ أداة الأتمتة القومية للتقارير الجينية والمسح القومي",
+        switchBtn: "🌐 Switch to English",
+        content: `
+          <!-- Summary & Philosophy -->
+          <section class="panel-block" id="sec-philosophy">
+            <div class="panel-head">
+              <div class="panel-icon">⚖️</div>
+              <h2 class="panel-title">فلسفة القيادة والملخص التنفيذي</h2>
+            </div>
+            <p style="font-size: 14.5px; color: var(--text-secondary); line-height: 1.85; text-align: justify; margin-bottom: 14px;">
+              قائد استراتيجي وخبير تحول رقمي صيدلي يتمتع بمسيرة مهنية استثنائية تمتد لأكثر من <strong>عشر سنوات</strong>، تجمع بتفرد نادر بين الرؤية الطبية والتشخيصية الدقيقة (الصيدلة الإكلينيكية والجينوميكس)، وحوكمة الامتثال والتفتيش الرقابي الصارم (مفتش بهيئة الشراء الموحد UPA)، وهندسة البرمجيات والأتمتة الذكية (Python & Custom ERP)، والإدارة التجارية لسلاسل الصيدليات الكبرى، وريادة الأعمال في قطاع التكنولوجيا الصحية (Health-Tech).
+            </p>
+            <div style="background: rgba(34, 211, 238, 0.04); border: 1px solid rgba(34, 211, 238, 0.2); padding: 14px 18px; border-radius: 10px; margin-bottom: 14px;">
+              <strong style="color: var(--neon-cyan); display: block; font-size: 13.5px; margin-bottom: 4px;">الفلسفة القيادية الراسخة:</strong>
+              <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 600;">«الإنجاز الحقيقي ليس تحقيق النتائج بأكبر الإمكانيات، بل استخراج أعظم النتائج وأعلى أثر بأقل الإمكانيات المتاحة وإعادة إحياء الموارد المهدرة».</p>
+            </div>
+            <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; text-align: justify;">
+              يمتلك سجلاً تاريخياً مشهوداً في إدارة الأزمات الحساسة رفيعة المستوى، أبرزها النجاح الفردي في فك وتسوية أزمة مخزنية ورقابية معقدة بقيمة <strong>600 مليون جنيه مصري</strong> في أقل من 10 ساعات متواصلة وحماية قيادات كبرى من تبعات قانونية وإدارية فادحة. مبتكر أداة الأتمتة القومية للفحص الجيني لحديثي الولادة بنسبة خطأ <strong>0.00%</strong> محولاً زمن رفع النتائج لبوابة وزارة الصحة من أيام إلى ثوانٍ معدودة. بناءً على هذه الإنجازات، تم تكليفه رسمياً بقرار مباشر من عميد المعهد القومي لأبحاث الكبد كمستشار رئيسي للإدارة العليا ومديراً للشئون التكنولوجية للمعهد بفروعه الثلاثة؛ حيث قاد طفرة غير مسبوقة بتحويل حواسيب مهدرة إلى خادم سحابي داخلي مؤمن بالكامل (100% Offline) يضم شات مشفر للمديرين ومستودع بيانات سحابي ووكلاء ذكاء اصطناعي محليين مخصصين، فضلاً عن برمجة نظام ذكي لتحليل 1,000 عقد توريد ومناقصة، ونظام قيادي لإدارة مهام القيادات وفق مصفوفة أيزنهاور وحل معضلة التوقيع الإلكتروني في القانون المصري.
+            </p>
+          </section>
+
+          <!-- Core Competencies -->
+          <section class="panel-block" id="sec-competencies">
+            <div class="panel-head">
+              <div class="panel-icon">⚡</div>
+              <h2 class="panel-title">الكفاءات والقدرات الجوهرية</h2>
+            </div>
+            <div class="spec-grid">
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> الاستشارات وحوكمة الموارد المهدرة</div>
+                <div class="spec-desc">تحويل أجهزة الحاسوب المهدرة لخوادم داخلية فائقة الكفاءة، تقليص النفقات، وتحقيق أعلى النتائج بأقل الإمكانيات المتاحة.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> هندسة خوادم الأوفلاين والأمان السيبراني</div>
+                <div class="spec-desc">بناء خوادم أوفلاين معزولة تماماً عن الإنترنت (Air-Gapped)، شات إداري مشفر، ومستودعات بيانات مركزية تحمي أسرار المؤسسة من التسريب.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> وكلاء الذكاء الاصطناعي الأوفلاين</div>
+                <div class="spec-desc">منظومة ذكاء اصطناعي مركزية تعمل محلياً دون إنترنت وتدريب وكلاء ذكاء اصطناعي مخصصين لكل موظف وفق مهامه (كالشئون القانونية).</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> برمجيات تحليل وإدارة العقود (ERP)</div>
+                <div class="spec-desc">برمجة أنظمة ذكية لإدارة وتحليل 1,000 عقد توريد فورياً، وتنبيه الإدارة بـ 3 أشهر قبل انتهاء العقود لطرح المناقصات.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> حوكمة المهام القيادية (أيزنهاور)</div>
+                <div class="spec-desc">تصنيف المهام آلياً (عاجل/مهم)، أتمتة تفويض المهام، تتبع تواجد واجتماعات المديرين، وحل أزمة التوقيع الإلكتروني حكومياً.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> إدارة الأزمات والامتثال الرقابي (UPA)</div>
+                <div class="spec-desc">تفتيش مخازن الأدوية والمعامل، الجرد الجنائي، ومطابقة السجلات الرقمية لحماية القيادات من المساءلات.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Executive Experience -->
+          <section class="panel-block">
+            <div class="panel-head">
+              <div class="panel-icon">🏢</div>
+              <h2 class="panel-title">الخبرات المهنية والتنفيذية</h2>
+            </div>
+            <div class="timeline-wrap">
+
+              <!-- Role 1: NHTMRI Advisor -->
+              <div class="timeline-node" id="role-nhtmri">
+                <div class="node-pin"></div>
+                <div class="node-role">مستشار عميد المعهد | مدير معهد الكبد للشئون التكنولوجية</div>
+                <div class="node-company">المعهد القومي لأبحاث الكبد والأمراض المتوطنة (NHTMRI) – الهيئة العامة للمستشفيات والمعاهد التعليمية (GOTHI)</div>
+                <div class="node-period">2026 – حتى الآن | القاهرة، مصر</div>
+                <div class="node-highlight">
+                  <span class="badge-cyan">★ طفرة البنية التحتية:</span> بناء خادم داخلي مؤمن واستصلاح الموارد المهدرة وحوكمة المنظومة الإدارية
+                </div>
+                <ul class="node-list">
+                  <li><strong>القيادة التكنولوجية المباشرة:</strong> التكليف المباشر بقرار من عميد المعهد لتولي قيادة وتنسيق الشئون التكنولوجية والتحول الرقمي للقطاع بالكامل والإشراف المباشر على فروعه الثلاثة، والعمل كمستشار تكنولوجي استراتيجي للإدارة العليا.</li>
+                  <li><strong>ابتكار الخادم الداخلي واستصلاح الموارد المهدرة (Hardware Repurposing):</strong> تحويل جهاز كمبيوتر مكتبي إلى سيرفر داخلي مؤسسي بدلاً من شراء خوادم خارجية بمبالغ طائلة؛ وجرد مخازن المعهد واستخراج مكونات متكهنة حيوية (هاردات تخزين متعددة بسعة 4 تيرابايت، وحدات RAM ضخمة، وكروت شاشة) وتجميعها لرفع قدرات السيرفر لطاقة تشغيلية هائلة محلياً.</li>
+                  <li><strong>منظومة الشات المشفر ومستودع البيانات الأوفلاين (Air-Gapped Architecture):</strong> تشغيل شات داخلي مشفر يربط جميع مديري المعهد ببعضهم أوفلاين دون إنترنت لضمان السرية التامة ومنع الهجمات السيبرانية والتسريب، مع بناء مستودع رقمي محلي لحفظ وتحديث كافة مستندات ومعلومات المعهد تلقائياً ومنع ضياعها، ونقل وتداول الملفات بين الحواسيب دون الحاجة للواتساب.</li>
+                  <li><strong>منظومة موظف الذكاء الاصطناعي الأوفلاين المركزي:</strong> ابتكار نموذج ذكاء اصطناعي رئيسي محلي (يعمل بالكامل دون إنترنت) يدير وكلاء ذكاء اصطناعي فرعيين على حواسيب الموظفين، مع تخصيص وتدريب كل وكيل وفق طبيعة عمل الموظف (كتغذية وكيل إدارة الشئون القانونية بكافة مراجع ونصوص القانون المصري لتقديم المشورة الفورية).</li>
+                  <li><strong>نظام ذكاء وتحليل العقود والمناقصات (Intelligent Contracts ERP):</strong> برمجة نظام يحلل وينظم عقود الشركات الموردة بالكامل؛ وتفعيل تنبيه ذكي للإدارة قبل انتهاء العقد بـ 3 أشهر لبدء طرح المناقصة وتجهيز كراسة الشروط، مع قدرة فورية على فحص وتحليل 1,000 عقد في لحظات، وحوكمة الصلاحيات (حساب كتابة للمشتريات، وحسابات مراقبة حية للعميد والمديرين تُظهر أي تعديل لحظياً).</li>
+                  <li><strong>نظام إدارة مهام العميد والمديرين بمصفوفة أيزنهاور (Eisenhower Matrix System):</strong> تنظيم كافة ملفات وطلبات القيادة وتصنيفها آلياً (عاجل ومهم كإنذار أحمر، عاجل غير مهم يُفوض تلقائياً، غير عاجل ومهم كركيزة للنجاح، وغير عاجل وغير مهم يُلغى فوراً)، مع حوكمة حضور وجدول مقابلات واجتماعات العميد والمديرين بشفافية، وابتكار حل إداري بديل متوافق قانونياً مع محددات القانون المصري لعدم الاعتراف بالتوقيع الإلكتروني.</li>
+                </ul>
+              </div>
+
+              <!-- Role 2: CDC -->
+              <div class="timeline-node" id="role-cdc">
+                <div class="node-pin"></div>
+                <div class="node-role">المدير العلمي – فرق المسح الجيني القومي والمبادرات الرئاسية</div>
+                <div class="node-company">مركز التحكم في الأمراض المصري (CDC) – المعهد القومي لأبحاث الكبد</div>
+                <div class="node-period">2026 – حتى الآن | القاهرة، مصر</div>
+                <ul class="node-list">
+                  <li><strong>قيادة البرامج القومية والرئاسية:</strong> إدارة وتوجيه الفريق العلمي المسؤول عن مكافحة الاضطرابات الوراثية لدى حديثي الولادة، منظومة الاكتشاف المبكر للأورام، ومبادرة فحص المقبلين على الزواج بالاعتماد على أحدث تقنيات الـ DNA.</li>
+                  <li><strong>استيعاب وحوكمة دورة العمل الفائقة في 72 ساعة:</strong> إتقان وحوكمة الدورة المعقدة لبرنامج المسح الجيني لحديثي الولادة على مستوى الجمهورية بالكامل خلال 3 أيام تدريب فقط.</li>
+                  <li><strong>ابتكار أداة الأتمتة القومية (إنجاز اليوم الرابع):</strong> برمجة وتطوير أداة أتمتة فائقة الذكاء والسرعة في اليوم الرابع لسد العجز الحاد في الكوادر الطبية، محولاً عملية توليد التقارير ورفع آلاف التحاليل الجينية إلى بوابة وزارة الصحة من عمل يدوي يستغرق أياماً إلى <strong>ثوانٍ معدودة بضغطة زر وبنسبة خطأ 0.00%</strong>.</li>
+                  <li><strong>الترقية الاستثنائية:</strong> تقديم الأداة لمساعد وزير الصحة (مدير الـ CDC) وعميد المعهد، مما أدى لترقية فورية لمنصب مستشار العميد ومدير الشئون التكنولوجية.</li>
+                </ul>
+              </div>
+
+              <!-- Role 3: UPA -->
+              <div class="timeline-node" id="role-upa">
+                <div class="node-pin"></div>
+                <div class="node-role">مفتش ومراجع الامتثال التنظيمي والمخزني (مخازن الأدوية والمعامل والتجهيزات)</div>
+                <div class="node-company">هيئة الشراء الموحد (UPA) / المعهد القومي لأبحاث الكبد</div>
+                <div class="node-period">فبراير 2026 – حتى الآن | القاهرة، مصر</div>
+                <div class="node-highlight">
+                  <span class="badge-cyan">★ إنجاز تاريخي:</span> إنهاء وتسوية أزمة مخزنية بقيمة 600 مليون جنيه مصري في أقل من 10 ساعات
+                </div>
+                <ul class="node-list">
+                  <li><strong>حل أزمة الـ 600 مليون جنيه:</strong> النجاح الفردي في تفكيك وإعادة مراجعة سجلات مخزنية معقدة بقيمة 600 مليون جنيه مصري كانت مسجلة بالخطأ كأصناف منتهية الصلاحية بمخازن المعامل والـ CDC، وفحص المستندات وحل المعضلة بالكامل في 10 ساعات عمل متواصلة.</li>
+                  <li><strong>تسوية البيانات والحماية القانونية:</strong> مطابقة السجلات الرقمية لهيئة الشراء الموحد مع الجرود الفعلية، مما وفّر حماية قانونية ورقابية كاملة لقيادات الهيئة العامة للمستشفيات والمعاهد التعليمية (GOTHI) وإدارة المعهد والـ CDC من عقوبات ومساءلات جسيمة.</li>
+                  <li><strong>الترقية المباشرة:</strong> النقل والترقية الفورية إلى الفريق العلمي بـ CDC تقديراً للدقة الاستثنائية وإدارة الأزمات في وقت قياسي.</li>
+                </ul>
+              </div>
+
+              <!-- Role 4: SEIF -->
+              <div class="timeline-node">
+                <div class="node-pin"></div>
+                <div class="node-role">عضو الإدارة التجارية وعمليات التطوير الاستراتيجي (Commercial Management)</div>
+                <div class="node-company">صيدليات سيف (SEIF Pharmacies) – الإدارة المركزية</div>
+                <div class="node-period">2026 – حتى الآن | القاهرة، مصر</div>
+                <ul class="node-list">
+                  <li>المساهمة في العمليات التجارية وصناعة القرارات الاستراتيجية لواحدة من كبرى سلاسل الصيدليات في مصر (تضم قرابة <strong>60 فرعاً</strong>).</li>
+                  <li>التفاوض التجاري مع الشركات الموردة، وتعظيم هوامش الربحية، وتحسين معدلات دوران المخزون السلعي عبر الفروع.</li>
+                </ul>
+              </div>
+
+              <!-- Role 5: Al-Abd Unimed -->
+              <div class="timeline-node">
+                <div class="node-pin"></div>
+                <div class="node-role">المؤسس والرئيس التنفيذي (Founder & CEO)</div>
+                <div class="node-company">مجموعة العبد يونيميد للخدمات الإدارية وتكنولوجيا الرعاية الصحية (Al-Abd Unimed)</div>
+                <div class="node-period">2020 – حتى الآن | المنيا / القاهرة، مصر</div>
+                <ul class="node-list">
+                  <li>تأسيس وقيادة مجموعة صحية وتقنية متكاملة تضم سلسلة صيدليات (5 فروع بالمنيا)، مستودع توزيع أدوية، مركزاً طبياً متطوراً، وحلولاً برمجية نوعية.</li>
+                  <li><strong>برمجة خوارزمية إعادة توزيع المخزون (Python):</strong> تطوير نظام برمجي بلغة Python لإعادة التوزيع الآلي للمخزون الدوائي عبر شبكة من 60 فرعاً لتقليص الأدوية الراكدة والتالفة وضمان وفرة الأصناف الحيوية.</li>
+                  <li>قيادة تطوير منصات وتطبيقات الرعاية الصحية الذكية (AU MED و AU Business) لتقديم خدمات طبية وإدارية مؤتمتة للمؤسسات وللجمهور.</li>
+                </ul>
+              </div>
+
+              <!-- Role 6: Clinical Pharmacist -->
+              <div class="timeline-node">
+                <div class="node-pin"></div>
+                <div class="node-role">صيدلي إكلينيكي ومؤسسي</div>
+                <div class="node-company">المعهد القومي لأبحاث الكبد (2017 – 2026) | معهد القلب القومي (2017)</div>
+                <div class="node-period">2017 – 2026 | القاهرة، مصر</div>
+                <ul class="node-list">
+                  <li>إدارة صرف وتدقيق البروتوكولات العلاجية التخصصية لمرضى الكبد والحالات القلبية الحرجة، والإشراف على الجرود المخزنية وسلاسل الإمداد الداخلية.</li>
+                  <li>خبرات صيدلية مبكرة: صيدلي بصيدليات د. شعبان بكر (2014 – 2017)، ومساعد صيدلي بصيدلية د. أدهم سيف (2013 – 2014).</li>
+                </ul>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- Research & Education -->
+          <section class="panel-block">
+            <div class="panel-head">
+              <div class="panel-icon">🔬</div>
+              <h2 class="panel-title">البحث العلمي والمؤهلات الأكاديمية</h2>
+            </div>
+            <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--glass-border); border-right: 3px solid var(--neon-cyan); padding: 16px; border-radius: 10px; margin-bottom: 16px;">
+              <h4 style="color: var(--neon-cyan); font-size: 14.5px; margin-bottom: 6px;">ورقة بحثية علمية أصلية قيد النشر في مجلات دولية محكمة (Peer-Reviewed Journals):</h4>
+              <p style="color: var(--text-secondary); font-size: 13.5px; line-height: 1.6;"><strong>«تطبيقات الاقتصاد الدائري في سلاسل الإمداد والتوزيع الدوائي»</strong><br>
+              دراسة منهجية مبتكرة لتطوير نماذج رقمية ولوجستية مستدامة تهدف إلى القضاء على الهدر الدوائي وإعادة تدوير الموارد وتحسين الكفاءة الاقتصادية في القطاع الصحي.</p>
+            </div>
+            <div style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.8;">
+              <p>🎓 <strong>بكالوريوس العلوم الصيدلية (الصيدلة الإكلينيكية):</strong> جامعة النهضة (NUB)، بني سويف (2013 – 2017).</p>
+              <p>📜 <strong>الشهادات المعتمدة:</strong> الرخصة الدولية لقيادة الحاسب الآلي (ICDL) | شهادة إدارة العلاقات والشراكات المؤسسية (Relationship Management).</p>
+              <p>💻 <strong>التقنيات:</strong> Python, Custom ERP Systems, Air-Gapped Offline AI Models, Batch Processing Pipelines, SQL.</p>
+            </div>
+          </section>
+        `
+      },
+      en: {
+        kicker: "Chief Technology Advisor | UPA Regulatory Inspector | Health-Tech Innovator",
+        heroTitle: "Dr. Mahmoud Abdelrahman Hammam Abdelrahman",
+        heroSub: "Healthcare Technology Consultant & Digital Health Transformation Leader <span class='cyan'>|</span> UPA Regulatory Inspector<br>Advisor to the Dean & Director of Technological Affairs (NHTMRI) <span class='cyan'>|</span> Scientific Director, Egyptian CDC <span class='cyan'>|</span> Founder & CEO, Al-Abd Unimed",
+        kpi1: "EGP Resolved & Reconciled in Under 10 Hours",
+        kpi2: "Cybersecurity with Air-Gapped Offline Server & AI Agents",
+        kpi3: "Vendor Contracts Managed with 90-Day Pre-Expiry Alerts",
+        kpi4: "Error Rate in National Diagnostic Automation Tool",
+        switchBtn: "🌐 التبديل إلى العربية",
+        content: `
+          <!-- Summary & Philosophy -->
+          <section class="panel-block" id="sec-philosophy">
+            <div class="panel-head">
+              <div class="panel-icon">⚖️</div>
+              <h2 class="panel-title">Core Leadership Philosophy & Executive Profile</h2>
+            </div>
+            <p style="font-size: 14.5px; color: var(--text-secondary); line-height: 1.85; text-align: justify; margin-bottom: 14px;">
+              Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over <strong>10 years of multi-disciplinary excellence</strong> spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.
+            </p>
+            <div style="background: rgba(34, 211, 238, 0.04); border: 1px solid rgba(34, 211, 238, 0.2); padding: 14px 18px; border-radius: 10px; margin-bottom: 14px;">
+              <strong style="color: var(--neon-cyan); display: block; font-size: 13.5px; margin-bottom: 4px;">Institutional Leadership Philosophy:</strong>
+              <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 600;">«True institutional achievement is not attaining outcomes with unlimited resources, but extracting maximum impact and scale from minimal resources while reclaiming dormant assets».</p>
+            </div>
+            <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; text-align: justify;">
+              Renowned for high-stakes crisis intervention, notably single-handedly auditing, reconciling, and resolving a <strong>600 Million EGP</strong> regulatory inventory crisis in less than 10 consecutive hours, legally protecting senior governmental healthcare executives from severe administrative and legal liabilities. Following breakthrough contributions, appointed by direct executive directive of the Dean as Senior Advisor to the Dean & Director of Technological Affairs across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks.
+            </p>
+          </section>
+
+          <!-- Core Competencies -->
+          <section class="panel-block" id="sec-competencies">
+            <div class="panel-head">
+              <div class="panel-icon">⚡</div>
+              <h2 class="panel-title">Core Competencies & Areas of Expertise</h2>
+            </div>
+            <div class="spec-grid">
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> Resource Optimization & Hardware Reclaiming</div>
+                <div class="spec-desc">Repurposing decommissioned enterprise hardware into high-throughput offline servers, cutting institutional capital expenditure.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> Air-Gapped Architecture & Cybersecurity</div>
+                <div class="spec-desc">Deploying 100% offline internal networks, encrypted C-suite messaging, and automated local data warehouses with zero leak vulnerability.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> Offline Centralized & Specialized AI Agents</div>
+                <div class="spec-desc">Engineering on-premise local AI models governing distributed role-specific employee agents (e.g., training legal agents on Egyptian jurisprudence).</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> Custom Procurement & Contract Analysis ERP</div>
+                <div class="spec-desc">Engineering algorithmic engines analyzing 1,000 vendor contracts in seconds, automated 90-day pre-expiry tender alerts, and RBAC governance.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> Executive Eisenhower Task & Governance Matrix</div>
+                <div class="spec-desc">Automated task prioritization (Urgent/Important), auto-delegation, C-suite presence tracking, and electronic signature legal compliance.</div>
+              </div>
+              <div class="spec-card">
+                <div class="spec-title"><span class="dot"></span> High-Stakes Crisis Management & Compliance</div>
+                <div class="spec-desc">Forensic warehouse auditing, digital-to-physical inventory reconciliation, and executive legal liability shielding.</div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Executive Experience -->
+          <section class="panel-block">
+            <div class="panel-head">
+              <div class="panel-icon">🏢</div>
+              <h2 class="panel-title">Executive & Professional Experience</h2>
+            </div>
+            <div class="timeline-wrap">
+
+              <!-- Role 1 -->
+              <div class="timeline-node" id="role-nhtmri">
+                <div class="node-pin"></div>
+                <div class="node-role">Advisor to the Dean | Director of Technological Affairs</div>
+                <div class="node-company">National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI</div>
+                <div class="node-period">2026 – Present | Cairo, Egypt</div>
+                <div class="node-highlight">
+                  <span class="badge-cyan">★ Infrastructure Breakthrough:</span> Air-gapped offline enterprise server, hardware reclaiming & executive governance ERPs
+                </div>
+                <ul class="node-list">
+                  <li><strong>Strategic C-Suite Advisory:</strong> Directly commissioned by the Dean to direct institutional technology strategy, drive multi-branch digital transformation across 3 branches, and serve as principal technology advisor to senior executive management.</li>
+                  <li><strong>Pioneered Hardware Reclamation & Air-Gapped Enterprise Server:</strong> Converted standard desktop hardware into a high-capacity internal enterprise server, avoiding multi-million EGP server procurement costs; personally audited institute salvage storage to reclaim hundreds of dormant components (multiple 4TB hard drives, enterprise RAM, and GPUs), engineering an ultra-robust offline server infrastructure.</li>
+                  <li><strong>Air-Gapped Encrypted Messaging & Central Data Vault:</strong> Deployed a 100% offline encrypted C-suite chat and departmental workgroups connecting all directors without internet access (eliminating external messaging risks like WhatsApp), built an auto-updating centralized digital repository securing all institutional documents against loss, and established secure on-premise high-speed file transfers.</li>
+                  <li><strong>Centralized & Distributed Offline AI Agent Ecosystem:</strong> Developed an on-premise master AI framework orchestrating specialized local AI assistants on employee workstations with zero external data exposure (e.g., ingested comprehensive Egyptian legal jurisprudence to empower legal department staff with automated contract reviews and regulatory intelligence).</li>
+                  <li><strong>Intelligent Procurement & Contract Analysis ERP:</strong> Coded a centralized software engine governing all institute vendor agreements, equipped with automated 90-day pre-expiry alerts to initiate new tenders and condition booklets; engineered rapid algorithmic analysis parsing 1,000 contracts in seconds, with role-based access control offering live read-only audit streams to the Dean and executive directors.</li>
+                  <li><strong>Eisenhower Task Matrix & Legal Signature Framework:</strong> Developed an executive task governance system mapping all leadership priorities (Urgent/Important alert protocol, automated delegation of urgent/non-important tasks), featuring transparent real-time availability tracking for the Dean and directors, and engineered a legally compliant operational alternative resolving public sector electronic signature constraints under Egyptian law.</li>
+                </ul>
+              </div>
+
+              <!-- Role 2 -->
+              <div class="timeline-node" id="role-cdc">
+                <div class="node-pin"></div>
+                <div class="node-role">Scientific Director – National Newborn Screening & Presidential Initiatives Teams</div>
+                <div class="node-company">Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI</div>
+                <div class="node-period">2026 – Present | Cairo, Egypt</div>
+                <ul class="node-list">
+                  <li><strong>National Program Oversight:</strong> Directing the scientific and operational teams responsible for controlling genetic disorders in newborns, early cancer detection programs, the Premarital Screening Initiative, and presidential health campaigns using advanced biotechnology and high-throughput DNA analysis platforms.</li>
+                  <li><strong>Mastered End-to-End National Workflow in 72 Hours:</strong> Audited, analyzed, and achieved total operational governance over Egypt’s nationwide newborn genetic screening program covering all governorates within just 3 training days.</li>
+                  <li><strong>Pioneered Nationwide Diagnostic Automation Tool (Day 4 Breakthrough):</strong> Developed and deployed an ultra-precise automated diagnostics engine on Day 4 to bridge a severe nationwide shortage of certified medical doctors, transforming days of manual entry into a single-click operation completed in <strong>seconds with 100% accuracy (0.00% error rate)</strong> directly uploaded to the Ministry of Health portal.</li>
+                  <li><strong>Accelerated Executive Promotion:</strong> Breakthrough presented directly to the Director of Egyptian CDC (Assistant Minister of Health) and the Dean, leading to an immediate executive directive promoting Dr. Hammam to Dean's Advisor and Tech Affairs Director.</li>
+                </ul>
+              </div>
+
+              <!-- Role 3 -->
+              <div class="timeline-node" id="role-upa">
+                <div class="node-pin"></div>
+                <div class="node-role">Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment</div>
+                <div class="node-company">Unified Procurement Authority (UPA) / NHTMRI</div>
+                <div class="node-period">Feb 2026 – Present | Cairo, Egypt</div>
+                <div class="node-highlight">
+                  <span class="badge-cyan">★ Historic Achievement:</span> Resolved 600 Million EGP regulatory inventory crisis in under 10 hours
+                </div>
+                <ul class="node-list">
+                  <li><strong>Resolved 600 Million EGP Regulatory Crisis:</strong> Spearheaded the forensic audit of critical inventory records totaling 600,000,000 EGP erroneously recorded as expired stock in central laboratory and CDC facilities, resolving the entire crisis in under 10 hours of non-stop forensic analysis.</li>
+                  <li><strong>Digital Reconciliation & Legal Protection:</strong> Reconciled physical warehouse counts with UPA digital registries, shielding senior executives across GOTHI, NHTMRI, and CDC from severe administrative penalties and legal investigations.</li>
+                  <li><strong>Merit Promotion:</strong> Immediately transferred and promoted to the CDC Scientific Team in recognition of unprecedented crisis mitigation and forensic rigor under extreme time pressure.</li>
+                </ul>
+              </div>
+
+              <!-- Role 4 -->
+              <div class="timeline-node">
+                <div class="node-pin"></div>
+                <div class="node-role">Commercial Management Department</div>
+                <div class="node-company">SEIF Pharmacies — Central Administration</div>
+                <div class="node-period">2026 – Present | Cairo, Egypt</div>
+                <ul class="node-list">
+                  <li>Contributing to commercial strategy, vendor negotiations, procurement planning, and retail decision-making for one of Egypt’s premier and largest retail pharmacy chains (~<strong>60 branches</strong>).</li>
+                  <li>Evaluating sales metrics, optimizing profit margins, and coordinating supply pipelines across high-volume retail outlets.</li>
+                </ul>
+              </div>
+
+              <!-- Role 5 -->
+              <div class="timeline-node" id="role-alabd">
+                <div class="node-pin"></div>
+                <div class="node-role">Founder & Chief Executive Officer (CEO)</div>
+                <div class="node-company">Al-Abd Unimed for Administrative Services & Health-Tech</div>
+                <div class="node-period">2020 – Present | Minya / Cairo, Egypt</div>
+                <ul class="node-list">
+                  <li>Founded and scaled an integrated health-tech group comprising a 5-branch pharmacy chain, a pharmaceutical distribution warehouse, a modern medical center, and healthcare software solutions.</li>
+                  <li>Owned and managed the Al-Abd pharmacy chain (5 branches in Minya), achieving consistent operational and commercial expansion.</li>
+                  <li><strong>Engineered Python-Based Inventory Redistribution Algorithm:</strong> Designed and deployed custom software to automate pharmaceutical inventory rebalancing across a 60-branch network, drastically cutting dead stock and preventing medication expiration.</li>
+                  <li>Leading the engineering and deployment of AU MED and AU Business cloud platforms for automated clinical and administrative services.</li>
+                </ul>
+              </div>
+
+              <!-- Role 6 -->
+              <div class="timeline-node">
+                <div class="node-pin"></div>
+                <div class="node-role">Clinical & Institutional Pharmacist</div>
+                <div class="node-company">National Hepatology & Tropical Medicine Research Institute (2017 – 2026) | National Heart Institute (2017)</div>
+                <div class="node-period">2017 – 2026 | Cairo, Egypt</div>
+                <ul class="node-list">
+                  <li>Managed clinical dispensing of specialized hepatology, oncology, and critical cardiac regimens; maintained strict oversight of cold chain, inventory registers, and Good Pharmacy Practice (GPP).</li>
+                  <li>Early community practice: Pharmacist at Dr. Shaaban Bakr Pharmacies (2014 – 2017), Assistant Pharmacist at Dr. Adham Seif Pharmacy (2013 – 2014).</li>
+                </ul>
+              </div>
+
+            </div>
+          </section>
+
+          <!-- Research & Education -->
+          <section class="panel-block">
+            <div class="panel-head">
+              <div class="panel-icon">🔬</div>
+              <h2 class="panel-title">Scientific Research & Education</h2>
+            </div>
+            <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--glass-border); border-left: 3px solid var(--neon-cyan); padding: 16px; border-radius: 10px; margin-bottom: 16px;">
+              <h4 style="color: var(--neon-cyan); font-size: 14.5px; margin-bottom: 6px;">Original Scientific Research Paper (In Preparation for Peer-Reviewed Journals):</h4>
+              <p style="color: var(--text-secondary); font-size: 13.5px; line-height: 1.6;"><strong>“Applications of the Circular Economy in Pharmaceutical Supply and Distribution Chains”</strong><br>
+              Investigating algorithmic, data-driven closed-loop frameworks to eliminate pharmaceutical waste, optimize dynamic multi-site inventory redistribution, and enhance resource recovery across supply chains.</p>
+            </div>
+            <div style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.8;">
+              <p>🎓 <strong>Bachelor of Pharmacy (B.Pharm) — Clinical Pharmacy Major:</strong> Nahda University (NUB), Beni Suef (2013 – 2017).</p>
+              <p>📜 <strong>Certifications:</strong> International Computer Driving Licence (ICDL) | Certified Relationship Management Specialist.</p>
+              <p>💻 <strong>Technical Stack:</strong> Python, Custom ERP Architecture, Air-Gapped Offline AI Models, Batch Processing Pipelines, SQL.</p>
+            </div>
+          </section>
+        `
+      }
+    };
+
+    
+
+    let current = 'ar';
+
+    const navTranslations = {
+      ar: [
+        { href: '#sec-philosophy', text: 'فلسفة القيادة', icon: '⚖️' },
+        { href: '#role-nhtmri', text: 'السيرفر والـ AI', icon: '⚡' },
+        { href: '#role-cdc', text: 'مسح CDC القومي', icon: '🔬' },
+        { href: '#role-upa', text: 'الشراء الموحد (600M)', icon: '🏛️' },
+        { href: '#role-alabd', text: 'مجموعة Al-Abd', icon: '🏢' },
+        { href: '#sec-education', text: 'المؤهلات والتسجيل', icon: '🎓' }
+      ],
+      en: [
+        { href: '#sec-philosophy', text: 'Leadership Philosophy', icon: '⚖️' },
+        { href: '#role-nhtmri', text: 'Air-Gapped AI & Server', icon: '⚡' },
+        { href: '#role-cdc', text: 'CDC National Screening', icon: '🔬' },
+        { href: '#role-upa', text: 'UPA Governance (600M)', icon: '🏛️' },
+        { href: '#role-alabd', text: 'Al-Abd Group', icon: '🏢' },
+        { href: '#sec-education', text: 'Credentials & Toolkit', icon: '🎓' }
+      ]
+    };
+
+    function renderCommandCenter() {
+      const d = store[current];
+      const root = document.getElementById('html-root');
+      root.setAttribute('dir', current === 'ar' ? 'rtl' : 'ltr');
+      root.setAttribute('lang', current);
+
+      document.getElementById('kicker-text').innerText = d.kicker;
+      document.getElementById('hero-title').innerText = d.heroTitle;
+      document.getElementById('hero-sub').innerHTML = d.heroSub;
+      document.getElementById('kpi-1').innerText = d.kpi1;
+      document.getElementById('kpi-2').innerText = d.kpi2;
+      document.getElementById('kpi-3').innerText = d.kpi3;
+      document.getElementById('kpi-4').innerText = d.kpi4;
+      document.getElementById('lang-switch-btn').innerText = d.switchBtn;
+      document.getElementById('command-content').innerHTML = d.content;
+
+      // Update nav items
+      const navItems = navTranslations[current];
+      const navBar = document.getElementById('section-nav-bar');
+      if (navBar && navItems) {
+        navBar.innerHTML = navItems.map(item => `
+          <a href="${item.href}" class="nav-pill">${item.icon} <span class="nav-text">${item.text}</span></a>
+        `).join('');
+      }
+
+      // Re-bind mouse spotlight glow to new cards
+      initSpotlightGlow();
+    }
+
+    function toggleLang() {
+      current = current === 'ar' ? 'en' : 'ar';
+      renderCommandCenter();
+    }
+
+    // Hidden Light Spotlight Tracking
+    function initSpotlightGlow() {
+      document.querySelectorAll('.panel-block, .kpi-card, .spec-card, .timeline-node').forEach(card => {
+        card.addEventListener('mousemove', e => {
+          const rect = card.getBoundingClientRect();
+          const x = e.clientX - rect.left;
+          const y = e.clientY - rect.top;
+          card.style.setProperty('--spot-x', `${x}px`);
+          card.style.setProperty('--spot-y', `${y}px`);
+        });
+      });
+    }
+
+    renderCommandCenter();
+  </script>
+</body>
+</html>
