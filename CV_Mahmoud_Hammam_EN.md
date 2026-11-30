@@ -1,6 +1,6 @@
 # Dr. Mahmoud Abdelrahman Hammam Abdelrahman
 ### Healthcare Technology Consultant & Digital Health Transformation Leader | UPA Regulatory Inspector
-### Advisor to the Dean & Director of Technological Affairs (NHTMRI) | Scientific Director, Egyptian CDC Teams | Founder & CEO, Al-Abd Unimed
+### Advisor to the Dean & Head of Digital Transformation & IT Team (National Hepatology & Digestive Disease Research Institute) | Scientific Director, Egyptian CDC Teams | Founder & CEO, Al-Abd Unimed
 
 Giza / Cairo, Egypt | Phone/WhatsApp: (+20) 01010436430 | Email: Drfifty.mido@gmail.com
 
@@ -13,7 +13,7 @@ Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Cli
 
 Possesses an unprecedented track record in high-level crisis management and executive risk mitigation—highlighted by single-handedly auditing, reconciling, and resolving a **600 Million EGP** regulatory inventory crisis in less than 10 consecutive hours, legally protecting executive leadership across governmental healthcare entities from severe liabilities. Architect of breakthrough automation platforms, notably developing a national diagnostic automation tool on Day 4 that transformed days of manual genetic reporting for nationwide newborn screening into seconds with **0.00% error rate** directly integrated into the Ministry of Health portal.
 
-Appointed by direct executive directive of the Dean as **Senior Advisor to the Dean & Director of Technological Affairs** across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks. Founder & CEO of Al-Abd Unimed health-tech group, key contributor to the commercial management of SEIF Pharmacies (60 branches), and primary author of pioneering research on circular economy applications in pharmaceutical supply chains targeted for top-tier international journals.
+Appointed by direct executive directive of the Dean as **Senior Advisor to the Dean & Head of Digital Transformation & IT Team** across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks. Founder & CEO of Al-Abd Unimed health-tech group, key contributor to the commercial management of SEIF Pharmacies (60 branches), and primary author of pioneering research on circular economy applications in pharmaceutical supply chains targeted for top-tier international journals.
 
 ---
 
@@ -32,7 +32,7 @@ Appointed by direct executive directive of the Dean as **Senior Advisor to the D
 ## Executive & Professional Experience
 
 ### National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI
-**Advisor to the Dean | Director of Technological Affairs**  
+**Advisor to the Dean | Head of Digital Transformation & Information Technology Team**  
 *2026 – Present | Cairo, Egypt*
 * **Strategic C-Suite Advisory:** Directly commissioned by the Dean to direct institutional technology strategy, drive multi-branch digital transformation across 3 branches, and serve as principal technology advisor to senior executive management.
 * **Pioneered Hardware Reclamation & Air-Gapped Enterprise Server:** Converted standard desktop hardware into a high-capacity internal enterprise server, avoiding multi-million EGP server procurement costs; personally audited institute salvage storage to reclaim hundreds of dormant components (multiple 4TB hard drives, enterprise RAM, and GPUs), engineering an ultra-robust offline server infrastructure.
@@ -49,7 +49,7 @@ Appointed by direct executive directive of the Dean as **Senior Advisor to the D
 * **National Program Oversight:** Directing the scientific and operational teams responsible for controlling genetic disorders in newborns, early cancer detection programs, the Premarital Screening Initiative, and presidential health campaigns using advanced biotechnology and high-throughput DNA analysis.
 * **Mastered End-to-End National Workflow in 72 Hours:** Audited, analyzed, and achieved total operational governance over Egypt’s nationwide newborn genetic screening program covering all governorates within just 3 training days.
 * **Pioneered Nationwide Diagnostic Automation Tool (Day 4 Breakthrough):** Developed and deployed an ultra-precise automated diagnostics engine on Day 4 to bridge a severe nationwide shortage of certified medical doctors, transforming days of manual entry into a single-click operation completed in seconds with **100% accuracy (0.00% error rate)** directly uploaded to the Ministry of Health portal.
-* **Accelerated Executive Promotion:** Breakthrough presented directly to the Director of Egyptian CDC (Assistant Minister of Health) and the Dean, leading to an immediate executive directive promoting Dr. Hammam to Dean's Advisor and Tech Affairs Director.
+* **Accelerated Executive Promotion:** Breakthrough presented directly to the Director of Egyptian CDC (Assistant Minister of Health) and the Dean, leading to an immediate executive directive promoting Dr. Hammam to Dean's Advisor and Head of Digital Transformation & IT Team.
 
 ---
 
