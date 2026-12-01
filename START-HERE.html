@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#07090E" />
+  <title>ابدأ من هنا | رِفد</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 24px; color: #F4F7FB; background: #07090E; font: 16px/1.8 Tahoma, Arial, sans-serif; }
+    main { width: min(720px, 100%); padding: 30px; border: 1px solid rgba(255,255,255,.16); border-radius: 22px; background: rgba(255,255,255,.035); box-shadow: 0 20px 60px rgba(0,0,0,.45); }
+    .tag { color: #22D3EE; font-size: 13px; }
+    h1 { margin: 8px 0; font-size: clamp(28px, 6vw, 42px); }
+    p, li { color: #AAB4C3; }
+    .note { margin: 22px 0; padding: 16px; border: 1px solid rgba(251,191,36,.3); border-radius: 14px; color: #FBBF24; background: rgba(251,191,36,.06); }
+    .actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin: 24px 0; }
+    a { display: block; padding: 14px 18px; border: 1px solid rgba(255,255,255,.2); border-radius: 12px; color: #F4F7FB; background: rgba(255,255,255,.04); text-align: center; text-decoration: none; font-weight: 600; }
+    a.primary { color: #22D3EE; border-color: rgba(34,211,238,.45); background: rgba(34,211,238,.08); }
+    a:hover { background: rgba(255,255,255,.09); }
+    small { color: #7C8595; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="tag">رِفد · تشغيل محلي بلا إنترنت</span>
+    <h1>ابدأ من هنا</h1>
+    <p>اختر طريقة فتح المشروع. لا يحتاج أيٌّ منهما إلى اتصال بالإنترنت بعد فك ضغط الحزمة.</p>
+    <div class="actions">
+      <a class="primary" href="./index.html">فتح المشروع الكامل</a>
+      <a href="./rifd-mobile.html">فتح النسخة المستقلة في ملف واحد</a>
+    </div>
+    <div class="note">هذه نسخة عرض محلية. البيانات تُحفظ في هذا المتصفح فقط ولا تنتقل إلى جهاز آخر. لا تدخل بيانات مرضى أو معلومات سرية.</div>
+    <ol>
+      <li>نزّل الحزمة ثم فكّ ضغطها بالكامل داخل مجلد المشروع.</li>
+      <li>يمكنك أيضاً تشغيل <b>OPEN-RIFD-OFFLINE.bat</b> لفتح هذه الصفحة مباشرة.</li>
+      <li>استخدم Edge أو Chrome. إذا منع المتصفح حفظ البيانات عند فتح ملف محلي، ستظل الواجهة قابلة للعرض، لكن قد لا يحتفظ المتصفح بالتعديلات بعد إغلاقه.</li>
+    </ol>
+    <small>ملفات الواجهة والصور والدليل مضمّنة محلياً؛ لا توجد خدمة خلفية أو مزامنة بين الأجهزة ضمن هذه الحزمة.</small>
+  </main>
+</body>
+</html>
