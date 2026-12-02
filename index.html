@@ -409,6 +409,119 @@
       flex: 1;
     }
     
+    
+    /* ==========================================================================
+       INTERACTIVE DRILL-DOWN TREE & DETAIL CARDS
+       ========================================================================== */
+    .view-control-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--glass-surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--glass-border);
+      padding: 10px 16px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+    .view-control-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--glass-border);
+      color: var(--text-white-ink);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .view-control-btn:hover {
+      border-color: var(--neon-cyan);
+      color: var(--neon-cyan);
+      box-shadow: 0 0 16px rgba(34, 211, 238, 0.3);
+    }
+
+    .drill-toggle-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(34, 211, 238, 0.05);
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin: 12px 0 6px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      user-select: none;
+    }
+    .drill-toggle-bar:hover {
+      background: rgba(34, 211, 238, 0.12);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.25);
+    }
+    .drill-toggle-text {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .drill-chevron {
+      font-size: 13px;
+      color: var(--neon-cyan);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drill-content {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, margin 0.3s ease;
+    }
+    .drill-content.open {
+      max-height: 3500px;
+      opacity: 1;
+      margin-top: 10px;
+      overflow: visible;
+    }
+    .drill-item.open .drill-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Certified Skill Progress Bars */
+    .skill-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-white-ink);
+      margin-bottom: 6px;
+    }
+    .skill-pct {
+      color: var(--neon-cyan);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .skill-track {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 99px;
+      overflow: hidden;
+      position: relative;
+    }
+    .skill-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #005C8A 0%, #22D3EE 100%);
+      border-radius: 99px;
+      box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+    }
+
     .hero-panel {
       background: var(--glass-surface);
       backdrop-filter: blur(16px) saturate(180%);
@@ -878,6 +991,119 @@
       flex: 1;
     }
     
+    
+    /* ==========================================================================
+       INTERACTIVE DRILL-DOWN TREE & DETAIL CARDS
+       ========================================================================== */
+    .view-control-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--glass-surface);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid var(--glass-border);
+      padding: 10px 16px;
+      border-radius: 12px;
+      margin-bottom: 20px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+    }
+    .view-control-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--glass-border);
+      color: var(--text-white-ink);
+      padding: 6px 14px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      font-family: inherit;
+    }
+    .view-control-btn:hover {
+      border-color: var(--neon-cyan);
+      color: var(--neon-cyan);
+      box-shadow: 0 0 16px rgba(34, 211, 238, 0.3);
+    }
+
+    .drill-toggle-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: rgba(34, 211, 238, 0.05);
+      border: 1px solid rgba(34, 211, 238, 0.22);
+      padding: 8px 14px;
+      border-radius: 8px;
+      margin: 12px 0 6px;
+      cursor: pointer;
+      transition: all 0.25s ease;
+      user-select: none;
+    }
+    .drill-toggle-bar:hover {
+      background: rgba(34, 211, 238, 0.12);
+      border-color: var(--neon-cyan);
+      box-shadow: 0 0 18px rgba(34, 211, 238, 0.25);
+    }
+    .drill-toggle-text {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--neon-cyan);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .drill-chevron {
+      font-size: 13px;
+      color: var(--neon-cyan);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .drill-content {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.35s ease, margin 0.3s ease;
+    }
+    .drill-content.open {
+      max-height: 3500px;
+      opacity: 1;
+      margin-top: 10px;
+      overflow: visible;
+    }
+    .drill-item.open .drill-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Certified Skill Progress Bars */
+    .skill-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-white-ink);
+      margin-bottom: 6px;
+    }
+    .skill-pct {
+      color: var(--neon-cyan);
+      font-family: 'Outfit', sans-serif;
+      font-weight: 800;
+      font-size: 13.5px;
+    }
+    .skill-track {
+      height: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 99px;
+      overflow: hidden;
+      position: relative;
+    }
+    .skill-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #005C8A 0%, #22D3EE 100%);
+      border-radius: 99px;
+      box-shadow: 0 0 10px rgba(34, 211, 238, 0.5);
+    }
+
     .hero-panel {
         padding: 22px 16px 20px;
         border-radius: 14px;
@@ -1101,7 +1327,7 @@
           <div class="hero-kicker">
             
         <span class="cyan-indicator"></span>
-        <span id="kicker-text">مستشار الإدارة العليا للشئون التكنولوجية | مفتش هيئة الشراء الموحد (UPA)</span>
+        <span id="kicker-text">قائد استراتيجي مبتكر وخبير في التحول الرقمي | مستشار عميد المعهد ورئيس فريق التحول الرقمي وتكنولوجيا المعلومات</span>
       
           </div>
           <h1 class="hero-title" id="hero-title">د. محمود عبد الرحمن همام عبد الرحمن</h1>
@@ -1368,7 +1594,7 @@
     // Data Store (AU White Ink Identity)
     const store = {
       ar: {
-        kicker: "مستشار الإدارة العليا للشئون التكنولوجية | مفتش هيئة الشراء الموحد (UPA)",
+        kicker: "قائد استراتيجي مبتكر وخبير في التحول الرقمي | مستشار عميد المعهد ورئيس فريق التحول الرقمي وتكنولوجيا المعلومات",
         heroTitle: "د. محمود عبد الرحمن همام عبد الرحمن",
         heroSub: "استشاري تكنولوجيا الرعاية الصحية والأنظمة الذكية <span class='cyan'>|</span> مستشار عميد المعهد ورئيس فريق التحول الرقمي وتكنولوجيا المعلومات (NHTMRI)<br>المدير العلمي لفرق الـ CDC للمسح الجيني <span class='cyan'>|</span> مؤسس ورئيس مجموعة Al-Abd Unimed الصحية والتقنية",
         kpi1: "جنيه مصري تم حل أزمتها وتسويتها رقابياً في 10 ساعات",
@@ -1377,175 +1603,289 @@
         kpi4: "نسبة خطأ أداة الأتمتة القومية للتقارير الجينية والمسح القومي",
         switchBtn: "🌐 Switch to English",
         content: `
-      <!-- 1. Leadership Philosophy & Executive Summary -->
+      <!-- Master View Control Bar (Expand / Collapse Trees) -->
+      <div class="view-control-bar">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <span style="font-size: 14px;">🎛️</span>
+          <span style="font-size: 12.5px; font-weight: 700; color: var(--text-white-ink);">غرفة التحكم التفاعلية:</span>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <button class="view-control-btn" onclick="toggleAllDrills(true)">📂 فتح وتوسيع جميع التفاصيل</button>
+          <button class="view-control-btn" onclick="toggleAllDrills(false)">📁 طي التفاصيل للملخص التنفيذي</button>
+        </div>
+      </div>
+
+      <!-- 1. Executive Summary & Leadership Philosophy -->
       <section class="panel-block" id="sec-philosophy">
         <div class="panel-head">
           <div class="panel-icon">⚖️</div>
           <h2 class="panel-title">فلسفة القيادة والملخص التنفيذي</h2>
         </div>
         <p style="font-size: 14.5px; color: var(--text-secondary); line-height: 1.85; text-align: justify; margin-bottom: 14px;">
-          قائد استراتيجي وخبير تحول رقمي صيدلي يتمتع بمسيرة مهنية استثنائية تمتد لأكثر من <strong>عشر سنوات</strong>، تجمع بتفرد نادر بين الرؤية الطبية والتشخيصية الدقيقة (الصيدلة الإكلينيكية والجينوميكس)، وحوكمة الامتثال والتفتيش الرقابي الصارم (مفتش بهيئة الشراء الموحد UPA)، وهندسة البرمجيات والأتمتة الذكية (Python & Custom ERP)، والإدارة التجارية لسلاسل الصيدليات الكبرى، وريادة الأعمال في قطاع التكنولوجيا الصحية (Health-Tech).
+          قائد استراتيجي مبتكر وخبير تحول رقمي صيدلي يتمتع بمسيرة مهنية استثنائية تمتد لأكثر من <strong>عشر سنوات من القيادة والإبداع المؤسسي</strong>، تجمع بتفرد نادر بين القيادة الطبية والتشخيصية الدقيقة (الصيدلة الإكلينيكية والجينوميكس)، وحوكمة الامتثال والتفتيش الرقابي الصارم (مفتش بهيئة الشراء الموحد UPA)، والقيادة التقنية المبتكرة في هندسة البرمجيات والأتمتة الذكية (Python & Custom ERP)، والإدارة التجارية وتطوير سلاسل الصيدليات الكبرى، وتأسيس وقيادة كبرى المنشآت الطبية والعقارية والتكنولوجية بمجموعة Al-Abd Unimed.
         </p>
         <div style="background: rgba(34, 211, 238, 0.05); border: 1px solid rgba(34, 211, 238, 0.25); padding: 14px 18px; border-radius: 12px; margin-bottom: 14px;">
           <strong style="color: var(--neon-cyan); display: block; font-size: 13.5px; margin-bottom: 4px;">الفلسفة القيادية الراسخة:</strong>
-          <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 700;">«الإنجاز الحقيقي ليس تحقيق النتائج بأكبر الإمكانيات، بل استخراج أعظم النتائج وأعلى أثر بأقل الإمكانيات المتاحة وإعادة إحياء الموارد المهدرة».</p>
+          <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 700;">«الإنجاز الحقيقي ليس تحقيق النتائج بأكبر الإمكانيات، بل قيادة استخراج أعظم النتائج وأعلى أثر بأقل الإمكانيات المتاحة وإعادة إحياء الموارد المهدرة وتحويل التحديات لفرص مؤسسية كبرى».</p>
         </div>
         <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; text-align: justify;">
-          يمتلك سجلاً تاريخياً مشهوداً في إدارة الأزمات الحساسة رفيعة المستوى، أبرزها النجاح الفردي في فك وتسوية أزمة مخزنية ورقابية معقدة بقيمة <strong>600 مليون جنيه مصري</strong> في أقل من 10 ساعات متواصلة وحماية قيادات كبرى من تبعات قانونية وإدارية فادحة. مبتكر أداة الأتمتة القومية للفحص الجيني لحديثي الولادة بنسبة خطأ <strong>0.00%</strong> محولاً زمن رفع النتائج لبوابة وزارة الصحة من أيام إلى ثوانٍ معدودة. بناءً على هذه الإنجازات، تم تكليفه رسمياً بقرار مباشر من عميد المعهد كمستشار رئيسي للإدارة العليا ورئيس فريق التحول الرقمي وتكنولوجيا المعلومات بالمعهد القومي للكبد والجهاز الهضمي بفروعه الثلاثة؛ حيث قاد طفرة غير مسبوقة بتحويل حواسيب مهدرة إلى خادم سحابي داخلي مؤمن بالكامل (100% Offline) يضم شات مشفر للمديرين ومستودع بيانات سحابي ووكلاء ذكاء اصطناعي محليين مخصصين، فضلاً عن برمجة نظام ذكي لتحليل 1,000 عقد توريد ومناقصة، ونظام قيادي لإدارة مهام القيادات وفق مصفوفة أيزنهاور وحل معضلة التوقيع الإلكتروني في القانون المصري، وتأسيس وقيادة 5 منصات رقمية مؤسسية كبرى بمجموعة Al-Abd Unimed.
+          قائد مشهود له بإدارة الأزمات الحساسة رفيعة المستوى وإنقاذ المؤسسات من مخاطر تنظيمية ومالية فادحة (إنهاء وتسوية أزمة مخزنية رقابية بقيمة <strong>600 مليون جنيه مصري</strong> في أقل من 10 ساعات متواصلة وحماية القيادات التنفيذية من عقوبات ومساءلات جسيمة). مبتكر أداة الأتمتة القومية للتشخيص الجيني لحديثي الولادة بمركز التحكم في الأمراض CDC بنسبة خطأ <strong>0.00%</strong> محولاً زمن رفع النتائج لبوابة وزارة الصحة من أيام إلى ثوانٍ معدودة. بناءً على هذه الإنجازات والقدرات القيادية المبتكرة، تم تكليفه رسمياً بقرار مباشر من عميد المعهد كمستشار رئيسي للإدارة العليا ورئيس فريق التحول الرقمي وتكنولوجيا المعلومات بالمعهد القومي للكبد والجهاز الهضمي بفروعه الثلاثة؛ حيث قاد طفرة غير مسبوقة بتحويل حواسيب مهدرة إلى خادم سحابي داخلي مؤمن بالكامل (100% Offline) يضم شات مشفر للمديرين ومستودع بيانات سحابي ووكلاء ذكاء اصطناعي محليين مخصصين، فضلاً عن برمجة نظام ذكي لتحليل 1,000 عقد توريد ومناقصة، ونظام قيادي لإدارة مهام القيادات وفق مصفوفة أيزنهاور وحل معضلة التوقيع الإلكتروني في القانون المصري، وتأسيس وقيادة صروح مجموعة Al-Abd Unimed الشاملة (مركز العبد الطبي، برج العبد التجاري والإداري، ترخيص مخزن الأدوية، وخمس منصات رقمية مستقلة).
         </p>
       </section>
 
-      <!-- 2. Core Strategic Competencies -->
-      <section class="panel-block" id="sec-competencies">
+      <!-- 2. Most Proud Of (أكثر ما أفتخر به) -->
+      <section class="panel-block" id="sec-proud">
         <div class="panel-head">
-          <div class="panel-icon">⚡</div>
-          <h2 class="panel-title">الكفاءات والقدرات الجوهرية والسمات القيادية</h2>
+          <div class="panel-icon">🌟</div>
+          <h2 class="panel-title">أكثر ما أفتخر به (Most Proud Of — أعظم الإنجازات الاستثنائية)</h2>
         </div>
-        <div class="spec-grid">
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> الاستشارات وحوكمة الموارد المهدرة</div>
-            <div class="spec-desc">تحويل أجهزة الحاسوب المهدرة لخوادم داخلية فائقة الكفاءة، تقليص النفقات، واستخراج أقصى أثر تشغيلي بأقل التكاليف.</div>
+        <div class="timeline-wrap">
+          <div class="timeline-node">
+            <div class="node-role">★ تسوية وفك أزمة الـ 600 مليون جنيه في أقل من 10 ساعات</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">النجاح القيادي والفردي في تفكيك وإعادة مراجعة سجلات مخزنية معقدة بـ 600,000,000 جنيه مصري كانت مسجلة بالخطأ كأصناف منتهية الصلاحية بمخازن المعامل والـ CDC في أقل من 10 ساعات متواصلة، وحماية قيادات كبرى بالهيئة العامة للمستشفيات والمعاهد التعليمية وإدارة المعهد من مساءلات فادحة.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> البرمجيات والذكاء الاصطناعي المؤسسي</div>
-            <div class="spec-desc">هندسة خوارزميات بايثون، بناء أنظمة ERP متخصصة، خوادم أوفلاين معزولة (Air-Gapped)، ونماذج ذكاء اصطناعي محلية.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ ابتكار أداة الأتمتة القومية للتشخيص الجيني بـ CDC بنسبة خطأ 0.00%</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">ابتكار وتطوير أداة أتمتة فائقة الذكاء في اليوم الرابع لقيادة برنامج المسح الجيني القومي، محولاً زمن رفع آلاف التحاليل الجينية لبوابة وزارة الصحة من أيام إلى ثوانٍ معدودة بضغطة زر وبنسبة دقة 100%، مما أدى لترقية استثنائية فورية.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> التفتيش الرقابي وإدارة المخزون (UPA)</div>
-            <div class="spec-desc">حوكمة مستودعات الأدوية والمعامل، مطابقة السجلات الرقمية بالجرود الفعلية، وحل الأزمات الرقابية الحساسة.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ استصلاح الموارد المهدرة وبناء السيرفر الأوفلاين المعزول والذكاء الاصطناعي</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">بناء بنية تحتية سحابية داخلية متكاملة (100% Offline Air-Gapped) من حواسيب وقطع متكهنة بمعهد الكبد دون أي ميزانية شراء خارجية، مع تفعيل شات مشفر للمديرين ومستودع بيانات سحابي ونموذج ذكاء اصطناعي محلي لإدارة وكلاء الموظفين.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> الجينوميكس والمسح القومي (CDC)</div>
-            <div class="spec-desc">قيادة فرق التشخيص الجيني للأمراض الوراثية والمبادرات الرئاسية، وأتمتة التقارير الطبية بنسبة خطأ 0.00%.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ تأسيس وقيادة صروح مجموعة Al-Abd Unimed الطبية والاستثمارية والتقنية</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">تأسيس وإدارة صرح متكامل يشمل مركز العبد الطبي المتخصص، تشييد برج العبد السكني والتجاري والإداري، ترخيص مخزن أدوية مؤسسي، وإطلاق 5 منصات رقمية كبرى (AU Business, AU Med, AU Deals, AU Invest, AU Serve).</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> الإدارة التجارية وسلاسل التجزئة</div>
-            <div class="spec-desc">إدارة سلاسل التجزئة الكبرى (60 فرعاً بسيف، وسلسلة د. محمود بالمنيا 5 فروع بزيادة مبيعات 50% سنوياً)، والتفاوض التجاري.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ ابتكار خوارزمية بايثون لإعادة موازنة وتدوير المخزون بين 60 فرعاً</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">برمجة خوارزمية ذكية وزعت الأدوية آلياً وفق معدلات الدوران الحقيقية، مما منع الركود والهدر الدوائي ووفر ملايين الجنيهات للمؤسسة.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> حوكمة الوقت بمصفوفة أيزنهاور</div>
-            <div class="spec-desc">تصنيف المهام آلياً (عاجل/مهم)، أتمتة التفويض، حوكمة جدول الاجتماعات، والبدائل المعتمدة للتوقيع الإلكتروني حكومياً.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ قفزة مبيعات سلسلة صيدليات د. محمود بنسبة 50% في أقل من عام</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">قيادة التوسع التجاري وتدريب الأطقم الصيدلانية والتفاوض المباشر مع الموردين لتحقيق زيادة مبيعات استثنائية بنسبة 50% في أقل من 12 شهراً.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> التخطيط والتنظيم المكاني والديكور</div>
-            <div class="spec-desc">قدرة استثنائية على التنظيم والتخطيط الاستراتيجي، حل المعضلات المعقدة، والتنسيق الديكوري والجمالي المبتكر للمنشآت.</div>
-          </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> التأليف والتوثيق والاعتماد التام على الذات</div>
-            <div class="spec-desc">كتابة وتوثيق الأدلة الإرشادية والأنظمة التقنية، مرونة ذهنية متقدمة، والقدرة الفائقة على تحمل ضغوط العمل وإنجاز المهام منفرداً.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ حوكمة مهام القيادات بمصفوفة أيزنهاور وبديل التوقيع الإلكتروني القانوني</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">برمجة نظام قيادي رتب ملفات العميد والمديرين آلياً، وابتكار حل إداري بديل متوافق تماماً مع القانون المصري لعدم الاعتراف بالتوقيع الرقمي.</p>
           </div>
         </div>
       </section>
 
-      <!-- 3. Five Standalone Platforms -->
-      <section class="panel-block" id="sec-platforms">
+      <!-- 3. Certified Skills & Competencies (with Interactive Glowing Bars) -->
+      <section class="panel-block" id="sec-skills">
         <div class="panel-head">
-          <div class="panel-icon">🚀</div>
-          <h2 class="panel-title">منظومة المشروعات والتطبيقات البرمجية المستقلة (مجموعة Al-Abd Unimed)</h2>
+          <div class="panel-icon">📊</div>
+          <h2 class="panel-title">المهارات الشخصية والتقنية والقدرات القيادية (النسب المعتمدة)</h2>
         </div>
-        <p style="font-size: 13.5px; color: var(--neon-cyan); margin-bottom: 18px; font-weight: 700;">
-          ★ تم تصميم وهندسة وتشغيل كل منصة من المنصات التالية كـ مشروع ومؤسسة رقمية متكاملة ومستقلة بذاتها، ذات قيمة تشغيلية وبنية تقنية منفصلة:
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;">
+          <div class="spec-card">
+            <div class="skill-meta"><span>التفكير الإبداعي والحلول الابتكارية</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>الثقة بالنفس والاعتماد التام على الذات</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>التنظيم المكاني والديكور المبتكر</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>القيادة الاستراتيجية والتنفيذية</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>التخطيط وإدارة المشاريع المعقدة</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>العمل الجماعي وبناء وتفويض الفرق</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>الحوسبة وهندسة البرمجيات والأتمتة</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>تأليف وتوثيق الكتب والأدلة والنظم</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>صناعة واتخاذ القرارات في الأزمات</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>مهارات البيع والتفاوض التجاري المتقدم</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>التواصل المؤسسي وإدارة العلاقات</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>الدافعية الذاتية والمرونة الذهنية</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Al-Abd Unimed Group: Physical Assets & 5 Standalone Platforms -->
+      <section class="panel-block" id="sec-alabd-group">
+        <div class="panel-head">
+          <div class="panel-icon">🏢</div>
+          <h2 class="panel-title">مجموعة Al-Abd Unimed: الصروح الطبية، الأصول الاستثمارية، والمنصات الخمس</h2>
+        </div>
+        <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; margin-bottom: 18px;">
+          بصفته المؤسس والرئيس التنفيذي لمجموعة Al-Abd Unimed، قاد د. محمود همام بناء صرح متكامل يجمع بين الرعاية الصحية الميدانية، الأصول العقارية والتجارية، وسلاسل الإمداد، وتطوير 5 منصات رقمية مستقلة تماماً:
         </p>
 
+        <!-- Sub-section: Physical Assets -->
+        <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px 20px; margin-bottom: 20px;">
+          <h3 style="font-size: 16px; color: var(--neon-cyan); margin-bottom: 12px; font-weight: 800;">🏛️ الأصول الميدانية والصروح التشغيلية للمجموعة:</h3>
+          <ul class="node-list">
+            <li><strong>مركز العبد الطبي المتخصص (Al-Abd Specialized Medical Center):</strong> إنشاء وإدارة مركز طبي تخصصي متطور تقنياً وإدارياً من الدرجة الأولى؛ تم تشغيل تطبيق AU Med فيه كنموذج أولي وتجريبي وتشغيلي حي لإدارة تدفق المرضى، العيادات، الطوابير، والروشتة الإلكترونية بنجاح باهر قبل تطوير نسخته النهائية.</li>
+            <li><strong>تشييد برج العبد يونيميد السكني والتجاري والإداري (Al-Abd Unimed Tower):</strong> قيادة تشييد وتطوير برج استثماري ضخم باسم الشركة يجمع بين الوحدات السكنية الراقية، المقرات والعيادات الإدارية، والمحلات التجارية، في إطار استراتيجية تنمية وإدارة الأصول العقارية والاستثمارية الكبرى والتكامل مع منصة AU Invest.</li>
+            <li><strong>ترخيص وتأسيس مخزن أدوية مؤسسي (Pharmaceutical Distribution Depot):</strong> استيفاء اشتراطات وتراخيص تأسيس مخزن توزيع دوائي باسم الشركة لدعم سلاسل الإمداد الدوائي وتأمين الاحتياجات الدوائية للمنشآت التابعة والقطاع الصحي.</li>
+            <li><strong>سلسلة صيدليات العبد المستقلة (5 فروع بمحافظة المنيا):</strong> تأسيس وإدارة سلسلة صيدليات كبرى تضم 5 فروع، وتطبيق أحدث أنظمة البيع والإدارة المؤسسية وحوكمة سلاسل التبريد والتوريد.</li>
+            <li><strong>ابتكار خوارزمية بايثون لإعادة تدوير وموازنة المخزون بين 60 فرعاً:</strong> برمجة خوارزمية ذكية وزعت الأدوية آلياً وفق معدلات الدوران الحقيقية، مما منع الركود والهدر الدوائي ووفر ملايين الجنيهات.</li>
+          </ul>
+        </div>
+
+        <h3 style="font-size: 16px; color: var(--neon-cyan); margin-bottom: 14px; font-weight: 800;">🚀 المنصات الرقمية الخمس المستقلة (Five Standalone Digital Platforms):</h3>
         <div class="timeline-wrap">
 
-          <!-- Platform 1: AU Business -->
-          <div class="timeline-node" id="proj-aubusiness">
+          <!-- Platform 1 -->
+          <div class="timeline-node drill-item" id="proj-aubusiness">
             <div class="node-role">1. منصة AU Business — منصة إدارة الأعمال المركزية وغرفة التحكم (B2B Core & Enterprise Hub)</div>
             <div class="node-company">Al-Abd Unimed Group | B2B Operations & Enterprise Resource Planning</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ القيمة التشغيلية:</span> منصة B2B مركزية لإدارة العمليات التجارية والتشغيلية للمؤسسات والشركات، وتعمل كمحرك يربط الموردين بالأسواق الرقمية مع أتمتة كاملة للمخزون والمالية والموظفين الرقميين.
             </div>
-            <ul class="node-list">
-              <li><strong>إدارة المخزون والصفقات متعددة الفئات (Multi-Category Inventory & Patch Deals):</strong> دعم كامل لإدارة المنتجات، الخدمات، العقارات، والمشاريع الاستثمارية مع تصنيف حالة المخزون (جديد، مستعمل، راكد، قريب انتهاء) وإدارة صفقات المجموعات.</li>
-              <li><strong>متجر الموظفين الرقميين (AI Digital Workforce):</strong> 13 وكيلاً ذكياً متخصصاً لأتمتة خدمة العملاء، المبيعات، التدقيق المالي، والعمليات اليومية دون تدخل بشري.</li>
-              <li><strong>محرك المعايرة التجارية والربحية (Tri-Stage Calibrator):</strong> بوابات فحص ذكية لضبط التسعير، هوامش الربح، وجودة الأداء التشغيلي للمنشآت.</li>
-              <li><strong>الإدارة المالية والضمان (Escrow Ledger & Wallet):</strong> سجل مالي رقمي ومحفظة مؤسسية تدعم الدفع المسبق، المؤجل، والتقسيط مع تسوية تلقائية للمستحقات.</li>
-              <li><strong>الحوكمة وعزل البيانات (Multi-Tenant Governance):</strong> لوحة تحكم Zero-Code لإدارة الصلاحيات وعزل بيانات كل منشأة (Tenant Isolation) مع نظام كشف تسريب البيانات.</li>
-              <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel 12, PHP 8.3+, React 19, TypeScript, MySQL 8.0 (Spatial), Redis, Clean Architecture / DDD</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة الموديولات والتفاصيل البرمجية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>إدارة المخزون والصفقات متعددة الفئات (Multi-Category Inventory & Patch Deals):</strong> دعم كامل لإدارة المنتجات، الخدمات، العقارات، والمشاريع الاستثمارية مع تصنيف حالة المخزون (جديد، مستعمل، راكد، قريب انتهاء) وإدارة صفقات المجموعات.</li>
+                <li><strong>متجر الموظفين الرقميين (AI Digital Workforce):</strong> 13 وكيلاً ذكياً متخصصاً لأتمتة خدمة العملاء، المبيعات، التدقيق المالي، والعمليات اليومية دون تدخل بشري.</li>
+                <li><strong>محرك المعايرة التجارية والربحية (Tri-Stage Calibrator):</strong> بوابات فحص ذكية لضبط التسعير، هوامش الربح، وجودة الأداء التشغيلي للمنشآت.</li>
+                <li><strong>الإدارة المالية والضمان (Escrow Ledger & Wallet):</strong> سجل مالي رقمي ومحفظة مؤسسية تدعم الدفع المسبق، المؤجل، والتقسيط مع تسوية تلقائية للمستحقات.</li>
+                <li><strong>الحوكمة وعزل البيانات (Multi-Tenant Governance):</strong> لوحة تحكم Zero-Code لإدارة الصلاحيات وعزل بيانات كل منشأة (Tenant Isolation) مع نظام كشف تسريب البيانات.</li>
+                <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel 12, PHP 8.3+, React 19, TypeScript, MySQL 8.0 (Spatial), Redis, Clean Architecture / DDD</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 2: AU Med -->
-          <div class="timeline-node" id="proj-aumed">
+          <!-- Platform 2 -->
+          <div class="timeline-node drill-item" id="proj-aumed">
             <div class="node-role">2. منصة AU Med — منظومة الرعاية الصحية المتكاملة وإدارة المؤسسات الطبية (Digital Healthcare Ecosystem)</div>
             <div class="node-company">Al-Abd Unimed Group | Clinical Infrastructure & Telemedicine</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ القيمة التشغيلية:</span> منصة طبية رقمية متكاملة تربط العيادات، المستشفيات، الصيدليات، معامل التحاليل، ومراكز الأشعة بالمرضى وشركات التأمين في دورة علاجية وتشخيصية مشفرة بالكامل.
             </div>
-            <ul class="node-list">
-              <li><strong>إدارة العيادات والمستشفيات وطوابير الانتظار:</strong> حجز مواعيد متعدد القنوات، تدفق المرضى، طوابير ذكية (Smart Queue Management)، واستشارات طبية عن بُعد (Telemedicine).</li>
-              <li><strong>الروشتة الإلكترونية المشفرة (E-Prescription):</strong> إصدار وصفات رقمية تتيح الصرف الفوري من أقرب صيدلية شريكة مع تتبع توافر الأدوية وتواريخ الصلاحية.</li>
-              <li><strong>إدارة المعامل وسحب العينات المنزلي:</strong> حجز التحاليل والأشعة مع خدمات الزيارات المنزلية وتتبع سلسلة سلامة العينات (Chain of Custody) رقمياً.</li>
-              <li><strong>الفرز الطبي الذكي (AI Medical Triage):</strong> مساعد ذكي لتقييم الأعراض الأولية وتوجيه المريض للتخصص الطبي المناسب.</li>
-              <li><strong>المحفظة الطبية والتأمين الصحي المشفر:</strong> بوابة ربط مع شركات التأمين وإدارة الموافقات الطبية، بتشفير شامل للسجلات (EHR) بمعايير HIPAA العالمية.</li>
-              <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, TypeScript, Spatial GIS, HIPAA-Compliant EHR Encryption, WebSockets</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة الموديولات والتفاصيل البرمجية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>إدارة العيادات والمستشفيات وطوابير الانتظار:</strong> حجز مواعيد متعدد القنوات، تدفق المرضى، طوابير ذكية (Smart Queue Management)، واستشارات طبية عن بُعد (Telemedicine).</li>
+                <li><strong>الروشتة الإلكترونية المشفرة (E-Prescription):</strong> إصدار وصفات رقمية تتيح الصرف الفوري من أقرب صيدلية شريكة مع تتبع توافر الأدوية وتواريخ الصلاحية.</li>
+                <li><strong>إدارة المعامل وسحب العينات المنزلي:</strong> حجز التحاليل والأشعة مع خدمات الزيارات المنزلية وتتبع سلسلة سلامة العينات (Chain of Custody) رقمياً.</li>
+                <li><strong>الفرز الطبي الذكي (AI Medical Triage):</strong> مساعد ذكي لتقييم الأعراض الأولية وتوجيه المريض للتخصص الطبي المناسب.</li>
+                <li><strong>المحفظة الطبية والتأمين الصحي المشفر:</strong> بوابة ربط مع شركات التأمين وإدارة الموافقات الطبية، بتشفير شامل للسجلات (EHR) بمعايير HIPAA العالمية.</li>
+                <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, TypeScript, Spatial GIS, HIPAA-Compliant EHR Encryption, WebSockets</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 3: AU Deals -->
-          <div class="timeline-node" id="proj-audeals">
+          <!-- Platform 3 -->
+          <div class="timeline-node drill-item" id="proj-audeals">
             <div class="node-role">3. منصة AU Deals — منصة التجارة الإلكترونية الذكية والصفقات التفاعلية (Next-Gen B2C Marketplace)</div>
             <div class="node-company">Al-Abd Unimed Group | Hyper-Local Interactive E-Commerce</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ القيمة التشغيلية:</span> منصة تجارة إلكترونية وتبادل تجاري تتيح الوصول الفوري للمنتجات والعروض عبر واجهة ذكية تجمع بين الشراء التقليدي والتفاوض والشراء الجماعي والمقايضة.
             </div>
-            <ul class="node-list">
-              <li><strong>التصفية الجغرافية الفورية (Spatial Geo-Filtering):</strong> محرك بحث وتصفية دقيق بـ GPS والمدينة لعرض أقرب المتاجر والمخزون المتاح لحظياً.</li>
-              <li><strong>آليات شراء مبتكرة ونظام المقايضة التفاعلية (Barter System):</strong> شراء مباشر، تأجير، ومقايضة تفاعلية بمحرك تقييم مالي ذكي لتسوية فروقات الأسعار بين الأطراف.</li>
-              <li><strong>الشراء الجماعي والمزادات الحية:</strong> نظام Group Buying لخفض التكاليف، ومزادات مباشرة بنظام حماية ضد القنص الآلي (Anti-Sniping Protection).</li>
-              <li><strong>الدفع الآمن بالضمان (Blind Escrow Wallet):</strong> حجز قيمة المعاملة حتى تأكيد الاستلام ومطابقة المواصفات مع حماية بيانات الأطراف.</li>
-              <li><strong>محرك التوصيات وكشف التلاعب:</strong> ذكاء اصطناعي لكشف التقييمات الوهمية (Fake Review Detection) وتخصيص العروض.</li>
-              <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">PHP/Laravel, React, Redis, Spatial MySQL, Anti-Sniping WebSockets, AI Recommendation Engine</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة الموديولات والتفاصيل البرمجية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>التصفية الجغرافية الفورية (Spatial Geo-Filtering):</strong> محرك بحث وتصفية دقيق بـ GPS والمدينة لعرض أقرب المتاجر والمخزون المتاح لحظياً.</li>
+                <li><strong>آليات شراء مبتكرة ونظام المقايضة التفاعلية (Barter System):</strong> شراء مباشر، تأجير، ومقايضة تفاعلية بمحرك تقييم مالي ذكي لتسوية فروقات الأسعار بين الأطراف.</li>
+                <li><strong>الشراء الجماعي والمزادات الحية:</strong> نظام Group Buying لخفض التكاليف، ومزادات مباشرة بنظام حماية ضد القنص الآلي (Anti-Sniping Protection).</li>
+                <li><strong>الدفع الآمن بالضمان (Blind Escrow Wallet):</strong> حجز قيمة المعاملة حتى تأكيد الاستلام ومطابقة المواصفات مع حماية بيانات الأطراف.</li>
+                <li><strong>محرك التوصيات وكشف التلاعب:</strong> ذكاء اصطناعي لكشف التقييمات الوهمية (Fake Review Detection) وتخصيص العروض.</li>
+                <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">PHP/Laravel, React, Redis, Spatial MySQL, Anti-Sniping WebSockets, AI Recommendation Engine</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 4: AU Invest -->
-          <div class="timeline-node" id="proj-auinvest">
+          <!-- Platform 4 -->
+          <div class="timeline-node drill-item" id="proj-auinvest">
             <div class="node-role">4. منصة AU Invest — منصة الاستثمار العقاري والتمويل الجماعي وإدارة الأصول (PropTech & FinTech)</div>
             <div class="node-company">Al-Abd Unimed Group | Fractional Equity & Asset Management</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ القيمة التشغيلية:</span> منصة تكنولوجيا مالية واستثمارية تتيح للأفراد والمستثمرين الدخول في فرص الاستثمار العقاري، حقوق الامتياز (Franchise)، والمشاريع بنماذج ملكية كلية أو جزئية.
             </div>
-            <ul class="node-list">
-              <li><strong>الملكية الجزئية والتمويل الجماعي (Fractional Ownership):</strong> تقسيم الأصول لحصص مرنة مع إيداعات مشروطة (Milestone Escrow) تُصرف فقط بمراحل التنفيذ الموثقة.</li>
-              <li><strong>حاسبة العائد الاستثماري والتوزيع التلقائي:</strong> حساب الـ ROI وجدولة توزيع أرباح الإيجارات والعوائد التشغيلية تلقائياً على المحافظ الرقمية للمستثمرين.</li>
-              <li><strong>السوق الثانوي والتخارج (Secondary Market):</strong> تداول وبيع الحصص الجزئية بين المستثمرين لتوفير سيولة سريعة ومرونة كاملة.</li>
-              <li><strong>التوثيق القانوني الرقمي:</strong> عقود استثمارية إلكترونية موثقة وسجلات ملكية رقمية تضمن الشفافية وحفظ الحقوق القانونية.</li>
-              <li><strong>مستشار المحافظ الذكي (AI Risk & Portfolio Engine):</strong> تقييم مخاطر الفرص الاستثمارية واقتراح التوزيع الأمثل للمحفظة الاستثمارية.</li>
-              <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, Milestone Escrow Engine, Financial Ledger, Risk Assessment AI</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة الموديولات والتفاصيل البرمجية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>الملكية الجزئية والتمويل الجماعي (Fractional Ownership):</strong> تقسيم الأصول لحصص مرنة مع إيداعات مشروطة (Milestone Escrow) تُصرف فقط بمراحل التنفيذ الموثقة.</li>
+                <li><strong>حاسبة العائد الاستثماري والتوزيع التلقائي:</strong> حساب الـ ROI وجدولة توزيع أرباح الإيجارات والعوائد التشغيلية تلقائياً على المحافظ الرقمية للمستثمرين.</li>
+                <li><strong>السوق الثانوي والتخارج (Secondary Market):</strong> تداول وبيع الحصص الجزئية بين المستثمرين لتوفير سيولة سريعة ومرونة كاملة.</li>
+                <li><strong>التوثيق القانوني الرقمي:</strong> عقود استثمارية إلكترونية موثقة وسجلات ملكية رقمية تضمن الشفافية وحفظ الحقوق القانونية.</li>
+                <li><strong>مستشار المحافظ الذكي (AI Risk & Portfolio Engine):</strong> تقييم مخاطر الفرص الاستثمارية واقتراح التوزيع الأمثل للمحفظة الاستثمارية.</li>
+                <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, Milestone Escrow Engine, Financial Ledger, Risk Assessment AI</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 5: AU Serve -->
-          <div class="timeline-node" id="proj-auserve">
+          <!-- Platform 5 -->
+          <div class="timeline-node drill-item" id="proj-auserve">
             <div class="node-role">5. منصة AU Serve — محرك الخدمات المهنية واللوجستية الشامل (Global On-Demand Services Engine)</div>
             <div class="node-company">Al-Abd Unimed Group | Logistics, Maintenance & Gig Economy</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ القيمة التشغيلية:</span> منصة شاملة لطلب وإدارة كافة الخدمات المهنية، الفنية، اللوجستية، والأعمال الحرة، تربط العملاء بمزودي الخدمات المعتمدين برادار جغرافي فوري ونظام مناقصات مرن.
             </div>
-            <ul class="node-list">
-              <li><strong>محرك تصنيفات ديناميكي (Dynamic Service Taxonomy):</strong> إنشاء وتخصيص أي قطاع خدمي (صيانة، مقاولات، نقل، تدريس، خدمات منزلية) من لوحة التحكم Zero-Code دون تعديل الكود.</li>
-              <li><strong>الرادار الجغرافي الفوري (Live Geo-Radar):</strong> مطابقة لحظية بين طلب العميل وأقرب مزودي الخدمة المتاحين جغرافياً.</li>
-              <li><strong>نماذج تعاقد متعددة:</strong> طلب فوري (On-Demand)، مواعيد مجدولة، ونظام المناقصات وطرح العروض (Bidding / Tenders) للمشاريع الكبيرة.</li>
-              <li><strong>التحقق الأمني المزدوج والضمان (Dual-OTP & Escrow):</strong> تأمين مالي عبر الضمان، مع كود تحقق ثنائي (OTP) عند بدء الخدمة وإنهائها لحماية الطرفين.</li>
-              <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, Geo-Radar WebSockets, Dual-OTP Engine, Escrow Smart Logic</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة الموديولات والتفاصيل البرمجية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>محرك تصنيفات ديناميكي (Dynamic Service Taxonomy):</strong> إنشاء وتخصيص أي قطاع خدمي (صيانة، مقاولات، نقل، تدريس، خدمات منزلية) من لوحة التحكم Zero-Code دون تعديل الكود.</li>
+                <li><strong>الرادار الجغرافي الفوري (Live Geo-Radar):</strong> مطابقة لحظية بين طلب العميل وأقرب مزودي الخدمة المتاحين جغرافياً.</li>
+                <li><strong>نماذج تعاقد متعددة:</strong> طلب فوري (On-Demand)، مواعيد مجدولة، ونظام المناقصات وطرح العروض (Bidding / Tenders) للمشاريع الكبيرة.</li>
+                <li><strong>التحقق الأمني المزدوج والضمان (Dual-OTP & Escrow):</strong> تأمين مالي عبر الضمان، مع كود تحقق ثنائي (OTP) عند بدء الخدمة وإنهائها لحماية الطرفين.</li>
+                <li><strong>البنية التقنية (Tech Stack):</strong> <span class="cyan">Laravel, React, Geo-Radar WebSockets, Dual-OTP Engine, Escrow Smart Logic</span>.</li>
+              </ul>
+            </div>
           </div>
 
         </div>
       </section>
 
-      <!-- 4. Comprehensive Professional Experience (All 10 Positions) -->
+      <!-- 5. Professional Experience (All 10 Positions, SEIF formerly) -->
       <section class="panel-block" id="sec-experience">
         <div class="panel-head">
-          <div class="panel-icon">🏢</div>
+          <div class="panel-icon">🏛️</div>
           <h2 class="panel-title">الخبرات المهنية والتنفيذية (المسار الوظيفي الشامل)</h2>
         </div>
         <div class="timeline-wrap">
 
-          <!-- Role 1: NHTMRI Advisor -->
-          <div class="timeline-node" id="role-nhtmri">
+          <!-- Role 1 -->
+          <div class="timeline-node drill-item" id="role-nhtmri">
             <div class="node-pin"></div>
             <div class="node-role">مستشار عميد المعهد | رئيس فريق التحول الرقمي وتكنولوجيا المعلومات بالمعهد القومي للكبد والجهاز الهضمي</div>
             <div class="node-company">المعهد القومي لأبحاث الكبد والأمراض المتوطنة (NHTMRI) – الهيئة العامة للمستشفيات والمعاهد التعليمية (GOTHI)</div>
@@ -1553,18 +1893,24 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ طفرة البنية التحتية:</span> بناء خادم داخلي مؤمن واستصلاح الموارد المهدرة وحوكمة المنظومة الإدارية والذكاء الاصطناعي
             </div>
-            <ul class="node-list">
-              <li><strong>القيادة التكنولوجية المباشرة:</strong> التكليف المباشر بقرار من عميد المعهد لتولي قيادة وتنسيق الشئون التكنولوجية والتحول الرقمي للقطاع بالكامل والإشراف المباشر على فروعه الثلاثة، والعمل كمستشار تكنولوجي استراتيجي للإدارة العليا.</li>
-              <li><strong>ابتكار الخادم الداخلي واستصلاح الموارد المهدرة (Hardware Repurposing):</strong> تحويل جهاز كمبيوتر مكتبي إلى سيرفر داخلي مؤسسي بدلاً من شراء خوادم خارجية بمبالغ طائلة؛ وجرد مخازن المعهد واستخراج مكونات متكهنة حيوية (هاردات تخزين متعددة بسعة 4 تيرابايت، وحدات RAM ضخمة، وكروت شاشة) وتجميعها لرفع قدرات السيرفر لطاقة تشغيلية هائلة محلياً.</li>
-              <li><strong>منظومة الشات المشفر ومستودع البيانات الأوفلاين (Air-Gapped Architecture):</strong> تشغيل شات داخلي مشفر يربط جميع مديري المعهد ببعضهم أوفلاين دون إنترنت لضمان السرية التامة ومنع الهجمات السيبرانية والتسريب، مع بناء مستودع رقمي محلي لحفظ وتحديث كافة مستندات ومعلومات المعهد تلقائياً ومنع ضياعها، ونقل وتداول الملفات بين الحواسيب دون الحاجة للواتساب.</li>
-              <li><strong>منظومة موظف الذكاء الاصطناعي الأوفلاين المركزي:</strong> ابتكار نموذج ذكاء اصطناعي رئيسي محلي (يعمل بالكامل دون إنترنت) يدير وكلاء ذكاء اصطناعي فرعيين على حواسيب الموظفين، مع تخصيص وتدريب كل وكيل وفق طبيعة عمل الموظف (كتغذية وكيل إدارة الشئون القانونية بكافة مراجع ونصوص القانون المصري لتقديم المشورة الفورية).</li>
-              <li><strong>نظام ذكاء وتحليل العقود والمناقصات (Intelligent Contracts ERP):</strong> برمجة نظام يحلل وينظم عقود الشركات الموردة بالكامل؛ وتفعيل تنبيه ذكي للإدارة قبل انتهاء العقد بـ 3 أشهر لبدء طرح المناقصة وتجهيز كراسة الشروط، مع قدرة فورية على فحص وتحليل 1,000 عقد في لحظات، وحوكمة الصلاحيات (حساب كتابة للمشتريات، وحسابات مراقبة حية للعميد والمديرين تُظهر أي تعديل لحظياً).</li>
-              <li><strong>نظام إدارة مهام العميد والمديرين بمصفوفة أيزنهاور (Eisenhower Matrix System):</strong> تنظيم كافة ملفات وطلبات القيادة وتصنيفها آلياً (عاجل ومهم كإنذار أحمر، عاجل غير مهم يُفوض تلقائياً، غير عاجل ومهم كركيزة للنجاح، وغير عاجل وغير مهم يُلغى فوراً)، مع حوكمة حضور وجدول مقابلات واجتماعات العميد والمديرين بشفافية، وابتكار حل إداري بديل متوافق قانونياً مع محددات القانون المصري لعدم الاعتراف بالتوقيع الإلكتروني.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة المنجزات والتفاصيل المؤسسية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>القيادة التكنولوجية المباشرة:</strong> التكليف المباشر بقرار من عميد المعهد لتولي قيادة وتنسيق الشئون التكنولوجية والتحول الرقمي للقطاع بالكامل والإشراف المباشر على فروعه الثلاثة، والعمل كمستشار تكنولوجي استراتيجي للإدارة العليا.</li>
+                <li><strong>ابتكار الخادم الداخلي واستصلاح الموارد المهدرة (Hardware Repurposing):</strong> تحويل جهاز كمبيوتر مكتبي إلى سيرفر داخلي مؤسسي بدلاً من شراء خوادم خارجية بمبالغ طائلة؛ وجرد مخازن المعهد واستخراج مكونات متكهنة حيوية (هاردات تخزين متعددة بسعة 4 تيرابايت، وحدات RAM ضخمة، وكروت شاشة) وتجميعها لرفع قدرات السيرفر لطاقة تشغيلية هائلة محلياً.</li>
+                <li><strong>منظومة الشات المشفر ومستودع البيانات الأوفلاين (Air-Gapped Architecture):</strong> تشغيل شات داخلي مشفر يربط جميع مديري المعهد ببعضهم أوفلاين دون إنترنت لضمان السرية التامة ومنع الهجمات السيبرانية والتسريب، مع بناء مستودع رقمي محلي لحفظ وتحديث كافة مستندات ومعلومات المعهد تلقائياً ومنع ضياعها، ونقل وتداول الملفات بين الحواسيب دون الحاجة للواتساب.</li>
+                <li><strong>منظومة موظف الذكاء الاصطناعي الأوفلاين المركزي:</strong> ابتكار نموذج ذكاء اصطناعي رئيسي محلي (يعمل بالكامل دون إنترنت) يدير وكلاء ذكاء اصطناعي فرعيين على حواسيب الموظفين، مع تخصيص وتدريب كل وكيل وفق طبيعة عمل الموظف (كتغذية وكيل إدارة الشئون القانونية بكافة مراجع ونصوص القانون المصري لتقديم المشورة الفورية).</li>
+                <li><strong>نظام ذكاء وتحليل العقود والمناقصات (Intelligent Contracts ERP):</strong> برمجة نظام يحلل وينظم عقود الشركات الموردة بالكامل؛ وتفعيل تنبيه ذكي للإدارة قبل انتهاء العقد بـ 3 أشهر لبدء طرح المناقصة وتجهيز كراسة الشروط، مع قدرة فورية على فحص وتحليل 1,000 عقد في لحظات، وحوكمة الصلاحيات (حساب كتابة للمشتريات، وحسابات مراقبة حية للعميد والمديرين تُظهر أي تعديل لحظياً).</li>
+                <li><strong>نظام إدارة مهام العميد والمديرين بمصفوفة أيزنهاور (Eisenhower Matrix System):</strong> تنظيم كافة ملفات وطلبات القيادة وتصنيفها آلياً (عاجل ومهم كإنذار أحمر، عاجل غير مهم يُفوض تلقائياً، غير عاجل ومهم كركيزة للنجاح، وغير عاجل وغير مهم يُلغى فوراً)، مع حوكمة حضور وجدول مقابلات واجتماعات العميد والمديرين بشفافية، وابتكار حل إداري بديل متوافق قانونياً مع محددات القانون المصري لعدم الاعتراف بالتوقيع الإلكتروني.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Role 2: CDC -->
-          <div class="timeline-node" id="role-cdc">
+          <!-- Role 2 -->
+          <div class="timeline-node drill-item" id="role-cdc">
             <div class="node-pin"></div>
             <div class="node-role">المدير العلمي – فرق المسح الجيني القومي والمبادرات الرئاسية</div>
             <div class="node-company">مركز التحكم في الأمراض المصري (CDC) – المعهد القومي لأبحاث الكبد</div>
@@ -1572,16 +1918,22 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ إنجاز اليوم الرابع:</span> ابتكار أداة الأتمتة القومية للتشخيص الجيني بدقة 100% ونسبة خطأ 0.00%
             </div>
-            <ul class="node-list">
-              <li><strong>قيادة البرامج القومية والرئاسية:</strong> إدارة وتوجيه الفريق العلمي المسؤول عن مكافحة الاضطرابات الوراثية لدى حديثي الولادة، منظومة الاكتشاف المبكر للأورام، ومبادرة فحص المقبلين على الزواج بالاعتماد على أحدث تقنيات الـ DNA.</li>
-              <li><strong>استيعاب وحوكمة دورة العمل الفائقة في 72 ساعة:</strong> إتقان وحوكمة الدورة المعقدة لبرنامج المسح الجيني لحديثي الولادة على مستوى الجمهورية بالكامل خلال 3 أيام تدريب فقط.</li>
-              <li><strong>ابتكار أداة الأتمتة القومية:</strong> برمجة وتطوير أداة أتمتة فائقة الذكاء والسرعة في اليوم الرابع لسد العجز الحاد في الكوادر الطبية، محولاً عملية توليد التقارير ورفع آلاف التحاليل الجينية إلى بوابة وزارة الصحة من عمل يدوي يستغرق أياماً إلى <strong>ثوانٍ معدودة بضغطة زر وبنسبة خطأ 0.00%</strong>.</li>
-              <li><strong>الترقية الاستثنائية:</strong> تقديم الأداة لمساعد وزير الصحة (مدير الـ CDC) وعميد المعهد، مما أدى لترقية فورية لمنصب مستشار العميد ورئيس فريق التحول الرقمي.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة المنجزات والتفاصيل المؤسسية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>قيادة البرامج القومية والرئاسية:</strong> إدارة وتوجيه الفريق العلمي المسؤول عن مكافحة الاضطرابات الوراثية لدى حديثي الولادة، منظومة الاكتشاف المبكر للأورام، ومبادرة فحص المقبلين على الزواج بالاعتماد على أحدث تقنيات الـ DNA.</li>
+                <li><strong>استيعاب وحوكمة دورة العمل الفائقة في 72 ساعة:</strong> إتقان وحوكمة الدورة المعقدة لبرنامج المسح الجيني لحديثي الولادة على مستوى الجمهورية بالكامل خلال 3 أيام تدريب فقط.</li>
+                <li><strong>ابتكار أداة الأتمتة القومية:</strong> برمجة وتطوير أداة أتمتة فائقة الذكاء والسرعة في اليوم الرابع لسد العجز الحاد في الكوادر الطبية، محولاً عملية توليد التقارير ورفع آلاف التحاليل الجينية إلى بوابة وزارة الصحة من عمل يدوي يستغرق أياماً إلى <strong>ثوانٍ معدودة بضغطة زر وبنسبة خطأ 0.00%</strong>.</li>
+                <li><strong>الترقية الاستثنائية:</strong> تقديم الأداة لمساعد وزير الصحة (مدير الـ CDC) وعميد المعهد، مما أدى لترقية فورية لمنصب مستشار العميد ورئيس فريق التحول الرقمي.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Role 3: UPA -->
-          <div class="timeline-node" id="role-upa">
+          <!-- Role 3 -->
+          <div class="timeline-node drill-item" id="role-upa">
             <div class="node-pin"></div>
             <div class="node-role">مفتش ومراجع الامتثال التنظيمي والمخزني (مخازن الأدوية والمعامل والتجهيزات)</div>
             <div class="node-company">هيئة الشراء الموحد (UPA) / المعهد القومي لأبحاث الكبد</div>
@@ -1589,39 +1941,32 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ إنجاز تاريخي:</span> إنهاء وتسوية أزمة مخزنية بقيمة 600 مليون جنيه مصري في أقل من 10 ساعات
             </div>
-            <ul class="node-list">
-              <li><strong>حل أزمة الـ 600 مليون جنيه:</strong> النجاح الفردي في تفكيك وإعادة مراجعة سجلات مخزنية معقدة بقيمة 600 مليون جنيه مصري كانت مسجلة بالخطأ كأصناف منتهية الصلاحية بمخازن المعامل والـ CDC، وفحص المستندات وحل المعضلة بالكامل في 10 ساعات عمل متواصلة.</li>
-              <li><strong>تسوية البيانات والحماية القانونية:</strong> مطابقة السجلات الرقمية لهيئة الشراء الموحد مع الجرود الفعلية، مما وفّر حماية قانونية ورقابية كاملة لقيادات الهيئة العامة للمستشفيات والمعاهد التعليمية (GOTHI) وإدارة المعهد والـ CDC من عقوبات ومساءلات جسيمة.</li>
-              <li><strong>الترقية المباشرة:</strong> النقل والترقية الفورية إلى الفريق العلمي بـ CDC تقديراً للدقة الاستثنائية وإدارة الأزمات في وقت قياسي.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 استكشاف شجرة المنجزات والتفاصيل المؤسسية</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>حل أزمة الـ 600 مليون جنيه:</strong> النجاح الفردي في تفكيك وإعادة مراجعة سجلات مخزنية معقدة بقيمة 600 مليون جنيه مصري كانت مسجلة بالخطأ كأصناف منتهية الصلاحية بمخازن المعامل والـ CDC، وفحص المستندات وحل المعضلة بالكامل في 10 ساعات عمل متواصلة.</li>
+                <li><strong>تسوية البيانات والحماية القانونية:</strong> مطابقة السجلات الرقمية لهيئة الشراء الموحد مع الجرود الفعلية، مما وفّر حماية قانونية ورقابية كاملة لقيادات الهيئة العامة للمستشفيات والمعاهد التعليمية (GOTHI) وإدارة المعهد والـ CDC من عقوبات ومساءلات جسيمة.</li>
+                <li><strong>الترقية المباشرة:</strong> النقل والترقية الفورية إلى الفريق العلمي بـ CDC تقديراً للدقة الاستثنائية وإدارة الأزمات في وقت قياسي.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Role 4: SEIF -->
+          <!-- Role 4: SEIF (Formerly) -->
           <div class="timeline-node" id="role-seif">
             <div class="node-pin"></div>
-            <div class="node-role">عضو الإدارة التجارية وعمليات التطوير الاستراتيجي (Commercial Management)</div>
+            <div class="node-role">عضو الإدارة التجارية وعمليات التطوير الاستراتيجي (سابقاً)</div>
             <div class="node-company">صيدليات سيف (SEIF Pharmacies) – الإدارة المركزية</div>
-            <div class="node-period">2026 – حتى الآن | القاهرة، مصر</div>
+            <div class="node-period">القاهرة، مصر</div>
             <ul class="node-list">
               <li>المساهمة في العمليات التجارية وصناعة القرارات الاستراتيجية لواحدة من كبرى سلاسل الصيدليات في مصر (تضم قرابة <strong>60 فرعاً</strong>).</li>
               <li>التفاوض التجاري مع الشركات الموردة، وتعظيم هوامش الربحية، وتحسين معدلات دوران المخزون السلعي عبر الفروع.</li>
             </ul>
           </div>
 
-          <!-- Role 5: Al-Abd -->
-          <div class="timeline-node" id="role-alabd">
-            <div class="node-pin"></div>
-            <div class="node-role">المؤسس والرئيس التنفيذي (Founder & CEO)</div>
-            <div class="node-company">مجموعة Al-Abd Unimed للخدمات الإدارية والتكنولوجيا الصحية</div>
-            <div class="node-period">2020 – حتى الآن | المنيا / القاهرة، مصر</div>
-            <ul class="node-list">
-              <li>تأسيس وقيادة مجموعة متكاملة تضم سلسلة صيدليات، مركزاً طبياً تخصصياً، مستودع توزيع أدوية، وحلولاً برمجية صحية وتجارية متطورة.</li>
-              <li><strong>ابتكار خوارزمية ذكية بلغة Python لإعادة توزيع المخزون:</strong> تصميم خوارزمية مؤتمتة لتحليل وتدوير المخزون بين شبكة صيدليات تضم 60 فرعاً، مما قضى على الركود ومنع انتهاء صلاحية الأدوية ووفّر ملايين الجنيهات.</li>
-              <li>قيادة الهندسة البرمجية والتشغيلية للمنصات الرقمية الخمس المستقلة (AU Business, AU Med, AU Deals, AU Invest, AU Serve).</li>
-            </ul>
-          </div>
-
-          <!-- Role 6: Dr. Mahmoud Pharmacies -->
+          <!-- Role 5 -->
           <div class="timeline-node" id="role-drpharm">
             <div class="node-pin"></div>
             <div class="node-role">مدير صيدليات د. محمود عبد الرحمن (Pharmacy Manager)</div>
@@ -1637,7 +1982,7 @@
             </ul>
           </div>
 
-          <!-- Role 7: Imbaba & Liver Hospital -->
+          <!-- Role 6 -->
           <div class="timeline-node" id="role-imbaba">
             <div class="node-pin"></div>
             <div class="node-role">مدير صيدليات الهيئة – مستشفى حميات إمبابة ومعهد الكبد</div>
@@ -1649,7 +1994,7 @@
             </ul>
           </div>
 
-          <!-- Role 8: National Heart Institute -->
+          <!-- Role 7 -->
           <div class="timeline-node" id="role-heart">
             <div class="node-pin"></div>
             <div class="node-role">مدير صيدلية المعهد القومي للقلب</div>
@@ -1661,7 +2006,7 @@
             </ul>
           </div>
 
-          <!-- Role 9: Dr. Shaaban -->
+          <!-- Role 8 -->
           <div class="timeline-node" id="role-shaaban">
             <div class="node-pin"></div>
             <div class="node-role">صيدلي ممارس (Community Pharmacist)</div>
@@ -1672,7 +2017,7 @@
             </ul>
           </div>
 
-          <!-- Role 10: Dr. Adham -->
+          <!-- Role 9 -->
           <div class="timeline-node" id="role-adham">
             <div class="node-pin"></div>
             <div class="node-role">مساعد صيدلي (Pharmacist Assistant)</div>
@@ -1686,7 +2031,7 @@
         </div>
       </section>
 
-      <!-- 5. Education & Credentials -->
+      <!-- 6. Education & Credentials -->
       <section class="panel-block" id="sec-education">
         <div class="panel-head">
           <div class="panel-icon">🎓</div>
@@ -1718,7 +2063,7 @@
             <div class="spec-desc">اللغة العربية: اللغة الأم (★★★★★)  |  اللغة الإنجليزية: كفاءة مهنية متقدمة كاملة (★★★★☆).</div>
           </div>
           <div class="spec-card" style="grid-column: span 2;">
-            <div class="spec-title"><span class="dot"></span> منظومة حوكمة الوقت والانضباط الذاتي</div>
+            <div class="spec-title"><span class="dot"></span> منظومة حوكمة الوقت والانضباط الذاتي الأسبوعية</div>
             <div class="spec-desc">تطبيق مصفوفة وقتية قيادية محكمة أسبوعياً لضمان أعلى إنتاجية: 35% عمل وتشغيل تنفيذي، 20% تنسيق استراتيجي، 15% عائلة، 15% تجديد وصفاء ذهني، 15% راحة واستشفاء.</div>
           </div>
         </div>
@@ -1726,7 +2071,7 @@
 `
       },
       en: {
-        kicker: "Executive C-Suite Tech Advisor | Unified Procurement Authority (UPA) Inspector",
+        kicker: "Innovative Strategic Leader & Digital Health Transformation Expert | Advisor to the Dean & IT Team Head",
         heroTitle: "Dr. Mahmoud Abdelrahman Hammam Abdelrahman",
         heroSub: "Healthcare Technology & Intelligent Systems Consultant <span class='cyan'>|</span> Advisor to the Dean & Head of Digital Transformation & IT (NHTMRI)<br>Scientific Director, Egyptian CDC Genomic Teams <span class='cyan'>|</span> Founder & CEO, Al-Abd Unimed Health-Tech Group",
         kpi1: "EGP Inventory Crisis Forensically Reconciled in 10 Hours",
@@ -1735,175 +2080,289 @@
         kpi4: "Error Rate of Nationwide Genomic Diagnostic Automation Tool",
         switchBtn: "🌐 التحويل إلى العربية",
         content: `
-      <!-- 1. Leadership Philosophy & Executive Summary -->
+      <!-- Master View Control Bar (Expand / Collapse Trees) -->
+      <div class="view-control-bar">
+        <div style="display: flex; align-items: center; gap: 8px;">
+          <span style="font-size: 14px;">🎛️</span>
+          <span style="font-size: 12.5px; font-weight: 700; color: var(--text-white-ink);">Interactive Executive Console:</span>
+        </div>
+        <div style="display: flex; gap: 8px;">
+          <button class="view-control-btn" onclick="toggleAllDrills(true)">📂 Expand All Deep Dive Trees</button>
+          <button class="view-control-btn" onclick="toggleAllDrills(false)">📁 Collapse to Executive Overview</button>
+        </div>
+      </div>
+
+      <!-- 1. Executive Summary & Leadership Philosophy -->
       <section class="panel-block" id="sec-philosophy">
         <div class="panel-head">
           <div class="panel-icon">⚖️</div>
           <h2 class="panel-title">Executive Summary & Leadership Philosophy</h2>
         </div>
         <p style="font-size: 14.5px; color: var(--text-secondary); line-height: 1.85; text-align: justify; margin-bottom: 14px;">
-          Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over <strong>10 years</strong> of multi-disciplinary excellence spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.
+          Innovative Strategic Leader, Healthcare Technology Visionary, and Regulatory Inspector with over <strong>10 years of transformative executive leadership</strong>, spanning clinical pharmacogenomics, rigorous regulatory governance (Unified Procurement Authority - UPA), advanced automation engineering (Python & Custom ERP), national genomic screening leadership, retail commercial chain management, and founding comprehensive health-tech, medical, and capital development ventures under the Al-Abd Unimed Group.
         </p>
         <div style="background: rgba(34, 211, 238, 0.05); border: 1px solid rgba(34, 211, 238, 0.25); padding: 14px 18px; border-radius: 12px; margin-bottom: 14px;">
           <strong style="color: var(--neon-cyan); display: block; font-size: 13.5px; margin-bottom: 4px;">Core Leadership Philosophy:</strong>
-          <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 700;">«True institutional achievement is not attaining outcomes with unlimited resources, but extracting maximum impact and scale from minimal resources while reclaiming dormant assets».</p>
+          <p style="color: var(--text-white-ink); font-size: 14px; font-weight: 700;">«True institutional leadership is not attaining outcomes with unlimited resources, but extracting maximum impact and exponential scale from minimal resources while reclaiming dormant assets and engineering innovative solutions».</p>
         </div>
         <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; text-align: justify;">
-          Renowned for high-stakes crisis intervention, notably single-handedly auditing, reconciling, and resolving a <strong>600 Million EGP</strong> regulatory inventory crisis in less than <strong>10 consecutive hours</strong>, legally protecting senior governmental healthcare executives from severe administrative and legal liabilities. Invented the nationwide newborn genomic screening automation engine at the Egyptian CDC with a <strong>0.00% error rate</strong>, compressing days of diagnostic reporting into seconds directly uploaded to the Ministry of Health portal. Following breakthrough contributions, appointed by direct executive directive of the Dean as Senior Advisor to the Dean & Head of Digital Transformation & Information Technology Team across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks, alongside founding and scaling 5 major independent software platforms under the Al-Abd Unimed Group.
+          Renowned for high-stakes crisis leadership, notably single-handedly auditing, reconciling, and resolving a <strong>600 Million EGP</strong> regulatory inventory crisis in less than <strong>10 consecutive hours</strong>, legally protecting senior governmental healthcare executives from severe administrative liabilities. Invented the nationwide newborn genomic screening automation engine at the Egyptian CDC with a <strong>0.00% error rate</strong>, compressing days of diagnostic reporting into seconds directly uploaded to the Ministry of Health portal. Following breakthrough contributions, appointed by direct executive directive of the Dean as Senior Advisor to the Dean & Head of Digital Transformation & IT Team across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks, alongside founding and directing Al-Abd Unimed Group's diversified assets (Al-Abd Specialized Medical Center, Al-Abd Commercial Tower, Pharmaceutical Distribution Depot, and 5 standalone enterprise platforms).
         </p>
       </section>
 
-      <!-- 2. Core Strategic Competencies -->
-      <section class="panel-block" id="sec-competencies">
+      <!-- 2. Most Proud Of -->
+      <section class="panel-block" id="sec-proud">
         <div class="panel-head">
-          <div class="panel-icon">⚡</div>
-          <h2 class="panel-title">Core Strategic Competencies & Leadership Vectors</h2>
+          <div class="panel-icon">🌟</div>
+          <h2 class="panel-title">Most Proud Of — Exceptional Career Milestones</h2>
         </div>
-        <div class="spec-grid">
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Resource Reclaiming & Infrastructure Engineering</div>
-            <div class="spec-desc">Repurposing decommissioned hardware into enterprise-grade offline servers, drastically cutting operational budgets and maximizing existing institutional assets.</div>
+        <div class="timeline-wrap">
+          <div class="timeline-node">
+            <div class="node-role">★ Resolving 600M EGP Inventory Crisis in Under 10 Hours</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Single-handedly auditing, reconciling, and resolving a 600,000,000 EGP inventory crisis erroneously classified as expired across central CDC and research labs within 10 non-stop hours, legally protecting executive leadership from severe liability.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Applied AI & Custom ERP Engineering</div>
-            <div class="spec-desc">Python algorithm architecture, air-gapped LLM deployment, batch processing pipelines, and spatial MySQL/Redis scalable architectures.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ Nationwide Genomic Diagnostic Automation Tool (0.00% Error Rate)</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Invented an automated software engine on Day 4 of directing the national screening program, reducing diagnostic entry from days to seconds with 100% precision and a 0.00% error rate, triggering an immediate accelerated promotion.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Regulatory Inspection & Forensic Audit (UPA)</div>
-            <div class="spec-desc">Oversight of central pharmaceutical and lab warehouses, digital-to-physical inventory reconciliation, and high-stakes regulatory mitigation.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ Resource Reclaiming, Air-Gapped Server & On-Premise AI Ecosystem</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Constructed a 100% offline air-gapped enterprise infrastructure from reclaimed salvage hardware with zero external procurement capital, hosting encrypted C-suite messaging, automated data repositories, and localized employee AI agents.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Clinical Genomics & National CDC Screening</div>
-            <div class="spec-desc">Directing high-throughput DNA diagnostic teams, newborn genetic disorder screening, presidential health initiatives, and zero-error automation.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ Founding & Directing Al-Abd Unimed Group Corporate Assets</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Founded and scaled an enterprise ecosystem comprising Al-Abd Specialized Medical Center, construction of Al-Abd Commercial/Residential Tower, establishing a pharmaceutical distribution warehouse, and 5 independent digital platforms.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Retail Pharmacy Chain & Commercial Operations</div>
-            <div class="spec-desc">Strategic commercial management for 60-branch chains (SEIF) and scaling 5-branch chains with 50% annual revenue growth and inventory optimization.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ Python Multi-Branch Inventory Redistribution Algorithm</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Engineered custom Python software rebalancing pharmaceuticals across 60 branches according to true velocity, eliminating dead stock and saving millions in expired medications.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Executive Task Governance & Eisenhower Matrix</div>
-            <div class="spec-desc">Algorithmic task triage (urgent/important), automated delegation, executive availability tracking, and public sector electronic signature compliance.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ 50% Chain Sales Surge in Under 12 Months</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Directed commercial operations for Dr. Mahmoud Abd El-Rahman Pharmacies, training pharmacy staff and securing premier distributor terms to boost annual sales by 50% in less than one year.</p>
           </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Strategic Planning, Spatial Design & Problem Solving</div>
-            <div class="spec-desc">Superior strategic planning, problem-solving under extreme crisis conditions, and architectural/interior aesthetic organization.</div>
-          </div>
-          <div class="spec-card">
-            <div class="spec-title"><span class="dot"></span> Authoring, Documentation & Extreme Self-Reliance</div>
-            <div class="spec-desc">Authoring comprehensive SOPs, technical architecture blueprints, high autonomous execution, and exceptional pressure tolerance.</div>
+          <div class="timeline-node">
+            <div class="node-role">★ Executive Eisenhower Task Governance & Legal E-Signature Solution</div>
+            <p style="font-size: 13.5px; color: var(--text-secondary); line-height: 1.7;">Programmed an automated C-suite task triage engine tracking director availability and developed a legally compliant administrative alternative resolving Egyptian public sector electronic signature constraints.</p>
           </div>
         </div>
       </section>
 
-      <!-- 3. Five Standalone Platforms -->
-      <section class="panel-block" id="sec-platforms">
+      <!-- 3. Certified Skills & Competencies (Glowing Bars) -->
+      <section class="panel-block" id="sec-skills">
         <div class="panel-head">
-          <div class="panel-icon">🚀</div>
-          <h2 class="panel-title">Major Standalone Software Platforms (Al-Abd Unimed Group)</h2>
+          <div class="panel-icon">📊</div>
+          <h2 class="panel-title">Personal & Technical Skills (Certified Metrics)</h2>
         </div>
-        <p style="font-size: 13.5px; color: var(--neon-cyan); margin-bottom: 18px; font-weight: 700;">
-          ★ Each of the following 5 enterprise platforms was architected, engineered, and scaled as an independent digital venture with dedicated operational models and tech stacks:
+        <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;">
+          <div class="spec-card">
+            <div class="skill-meta"><span>Creative Thinking & Innovative Solutions</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Self-Reliance, Autonomy & Executive Confidence</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Creative Spatial & Aesthetic Organization</span><span class="skill-pct">100%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Strategic Leadership & C-Suite Governance</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Project Planning & Enterprise Strategy</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Team Leadership, Collaboration & Delegation</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Computing, Systems Engineering & Automation</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Technical Authoring, Blueprints & SOPs</span><span class="skill-pct">90%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 90%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>High-Stakes Crisis Decision Making</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Sales Leadership & Commercial Negotiation</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Institutional Communication & Stakeholder Governance</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+          <div class="spec-card">
+            <div class="skill-meta"><span>Self-Motivation, Endurance & Drive</span><span class="skill-pct">80%</span></div>
+            <div class="skill-track"><div class="skill-fill" style="width: 80%;"></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Al-Abd Unimed Group: Physical Assets & 5 Platforms -->
+      <section class="panel-block" id="sec-alabd-group">
+        <div class="panel-head">
+          <div class="panel-icon">🏢</div>
+          <h2 class="panel-title">Al-Abd Unimed Group: Corporate Assets & 5 Platforms</h2>
+        </div>
+        <p style="font-size: 14px; color: var(--text-secondary); line-height: 1.8; margin-bottom: 18px;">
+          As Founder & CEO of Al-Abd Unimed Group, Dr. Mahmoud Hammam orchestrated a multidisciplinary corporate ecosystem integrating clinical operations, prime real estate assets, pharmaceutical supply chain infrastructure, and 5 independent enterprise software platforms:
         </p>
 
+        <!-- Sub-section: Physical Assets -->
+        <div style="background: rgba(255, 255, 255, 0.02); border: 1px solid var(--glass-border); border-radius: 14px; padding: 18px 20px; margin-bottom: 20px;">
+          <h3 style="font-size: 16px; color: var(--neon-cyan); margin-bottom: 12px; font-weight: 800;">🏛️ Physical Assets & Healthcare Infrastructure:</h3>
+          <ul class="node-list">
+            <li><strong>Al-Abd Specialized Medical Center:</strong> Founded and directed a premier technology-driven multi-specialty clinical facility; deployed AU Med as an operational prototype to orchestrate patient queueing, physician scheduling, telemedicine, and digital prescribing prior to final platform release.</li>
+            <li><strong>Construction of Al-Abd Unimed Commercial & Residential Tower:</strong> Spearheaded the capital development and construction of a major multi-story tower under the corporate brand, integrating executive administrative offices, clinical suites, and retail storefronts as part of strategic asset growth and synergy with AU Invest.</li>
+            <li><strong>Pharmaceutical Distribution Depot Licensing:</strong> Completed regulatory licensure and establishment of a corporate pharmaceutical distribution depot, fortifying regional supply chain resilience and procurement continuity.</li>
+            <li><strong>Independent Al-Abd Pharmacy Chain (5 Branches in El Minya):</strong> Founded and scaled a 5-branch retail chain equipped with automated inventory management, cold-chain governance, and clinical dispensing excellence.</li>
+            <li><strong>Python Multi-Branch Inventory Redistribution Algorithm:</strong> Engineered an algorithmic software engine rebalancing inventory across 60 pharmacies based on real velocity, eliminating dead stock and saving millions in waste.</li>
+          </ul>
+        </div>
+
+        <h3 style="font-size: 16px; color: var(--neon-cyan); margin-bottom: 14px; font-weight: 800;">🚀 Five Independent Enterprise Software Platforms:</h3>
         <div class="timeline-wrap">
 
-          <!-- Platform 1: AU Business -->
-          <div class="timeline-node" id="proj-aubusiness">
+          <!-- Platform 1 -->
+          <div class="timeline-node drill-item" id="proj-aubusiness">
             <div class="node-role">1. AU Business — B2B Core & Enterprise Operations Hub</div>
             <div class="node-company">Al-Abd Unimed Group | B2B Operations & Enterprise Resource Planning</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ Business Value:</span> Central B2B operations engine orchestrating multi-enterprise workflows, supplier-to-market pipelines, automated inventory classification, financial escrow, and digital workforce automation.
             </div>
-            <ul class="node-list">
-              <li><strong>Multi-Category Inventory & Patch Deals:</strong> Unified management of physical goods, services, real estate, and investments with lifecycle classification (new, used, dormant, expiring) and bulk group deals.</li>
-              <li><strong>AI Digital Workforce Hub:</strong> 13 specialized autonomous AI agents handling customer success, sales pipelines, continuous financial audits, and operational orchestration with zero human friction.</li>
-              <li><strong>Tri-Stage Calibrator Engine:</strong> Algorithmic validation gates governing dynamic pricing thresholds, gross profit margins, and supplier SLA compliance.</li>
-              <li><strong>Institutional Escrow Ledger & Wallet:</strong> Multi-currency digital ledger supporting prepaid, deferred, and milestone escrow disbursements with automated reconciliations.</li>
-              <li><strong>Multi-Tenant Zero-Code Governance:</strong> Granular RBAC, total data isolation per tenant, and proactive data leak detection algorithms.</li>
-              <li><strong>Tech Stack:</strong> <span class="cyan">Laravel 12, PHP 8.3+, React 19, TypeScript, MySQL 8.0 (Spatial), Redis, Clean Architecture / DDD</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Modules & Technical Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>Multi-Category Inventory & Patch Deals:</strong> Unified management of physical goods, services, real estate, and investments with lifecycle classification (new, used, dormant, expiring) and bulk group deals.</li>
+                <li><strong>AI Digital Workforce Hub:</strong> 13 specialized autonomous AI agents handling customer success, sales pipelines, continuous financial audits, and operational orchestration with zero human friction.</li>
+                <li><strong>Tri-Stage Calibrator Engine:</strong> Algorithmic validation gates governing dynamic pricing thresholds, gross profit margins, and supplier SLA compliance.</li>
+                <li><strong>Institutional Escrow Ledger & Wallet:</strong> Multi-currency digital ledger supporting prepaid, deferred, and milestone escrow disbursements with automated reconciliations.</li>
+                <li><strong>Multi-Tenant Zero-Code Governance:</strong> Granular RBAC, total data isolation per tenant, and proactive data leak detection algorithms.</li>
+                <li><strong>Tech Stack:</strong> <span class="cyan">Laravel 12, PHP 8.3+, React 19, TypeScript, MySQL 8.0 (Spatial), Redis, Clean Architecture / DDD</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 2: AU Med -->
-          <div class="timeline-node" id="proj-aumed">
+          <!-- Platform 2 -->
+          <div class="timeline-node drill-item" id="proj-aumed">
             <div class="node-role">2. AU Med — Digital Healthcare & Clinical Ecosystem</div>
             <div class="node-company">Al-Abd Unimed Group | Clinical Infrastructure & Telemedicine</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ Business Value:</span> Comprehensive digital healthcare platform bridging clinics, hospitals, pharmacies, diagnostic laboratories, radiology centers, patients, and insurance providers in an encrypted clinical loop.
             </div>
-            <ul class="node-list">
-              <li><strong>Clinical Flow & Smart Queueing:</strong> Multi-channel scheduling, dynamic patient flow optimization, and WebRTC-powered telemedicine consultations.</li>
-              <li><strong>End-to-End Encrypted E-Prescriptions:</strong> Digitally signed prescriptions routing to nearest partner pharmacies with real-time inventory validation.</li>
-              <li><strong>Diagnostic Lab & Home Sample Logistics:</strong> Lab/radiology dispatch with biometric chain-of-custody tracking from patient bedside to verified digital report.</li>
-              <li><strong>AI Medical Triage Assistant:</strong> Intelligent symptom evaluation engine directing patients to appropriate subspecialties based on clinical protocols.</li>
-              <li><strong>Insurance Gateway & Encrypted EHR:</strong> Seamless insurance claim pre-authorization and HIPAA-compliant electronic health records.</li>
-              <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, TypeScript, Spatial GIS, HIPAA-Compliant EHR Encryption, WebSockets</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Modules & Technical Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>Clinical Flow & Smart Queueing:</strong> Multi-channel scheduling, dynamic patient flow optimization, and WebRTC-powered telemedicine consultations.</li>
+                <li><strong>End-to-End Encrypted E-Prescriptions:</strong> Digitally signed prescriptions routing to nearest partner pharmacies with real-time inventory validation.</li>
+                <li><strong>Diagnostic Lab & Home Sample Logistics:</strong> Lab/radiology dispatch with biometric chain-of-custody tracking from patient bedside to verified digital report.</li>
+                <li><strong>AI Medical Triage Assistant:</strong> Intelligent symptom evaluation engine directing patients to appropriate subspecialties based on clinical protocols.</li>
+                <li><strong>Insurance Gateway & Encrypted EHR:</strong> Seamless insurance claim pre-authorization and HIPAA-compliant electronic health records.</li>
+                <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, TypeScript, Spatial GIS, HIPAA-Compliant EHR Encryption, WebSockets</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 3: AU Deals -->
-          <div class="timeline-node" id="proj-audeals">
+          <!-- Platform 3 -->
+          <div class="timeline-node drill-item" id="proj-audeals">
             <div class="node-role">3. AU Deals — Next-Gen B2C E-Commerce & Interactive Marketplace</div>
             <div class="node-company">Al-Abd Unimed Group | Hyper-Local Interactive E-Commerce</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ Business Value:</span> Hyper-local consumer commerce platform merging traditional e-commerce with algorithmic barter exchange, live group buying, and anti-sniping auction mechanics.
             </div>
-            <ul class="node-list">
-              <li><strong>Spatial Geo-Filtering Engine:</strong> Sub-second GPS and territorial filtering connecting consumers to immediate nearest available inventory.</li>
-              <li><strong>Algorithmic Barter System:</strong> Multi-party goods/services exchange with dynamic AI price-differential balancing and cash settlements.</li>
-              <li><strong>Live Auctions with Anti-Sniping Protection:</strong> Real-time bidding engine equipped with automated anti-sniping protection and group-buying thresholds.</li>
-              <li><strong>Blind Escrow Wallet:</strong> Two-sided fund protection releasing payments only upon verified delivery and buyer inspection sign-off.</li>
-              <li><strong>Fraud Prevention & Fake Review Detection:</strong> Machine learning models screening anomalous purchasing patterns and synthetic merchant ratings.</li>
-              <li><strong>Tech Stack:</strong> <span class="cyan">PHP/Laravel, React, Redis, Spatial MySQL, Anti-Sniping WebSockets, AI Recommendation Engine</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Modules & Technical Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>Spatial Geo-Filtering Engine:</strong> Sub-second GPS and territorial filtering connecting consumers to immediate nearest available inventory.</li>
+                <li><strong>Algorithmic Barter System:</strong> Multi-party goods/services exchange with dynamic AI price-differential balancing and cash settlements.</li>
+                <li><strong>Live Auctions with Anti-Sniping Protection:</strong> Real-time bidding engine equipped with automated anti-sniping protection and group-buying thresholds.</li>
+                <li><strong>Blind Escrow Wallet:</strong> Two-sided fund protection releasing payments only upon verified delivery and buyer inspection sign-off.</li>
+                <li><strong>Fraud Prevention & Fake Review Detection:</strong> Machine learning models screening anomalous purchasing patterns and synthetic merchant ratings.</li>
+                <li><strong>Tech Stack:</strong> <span class="cyan">PHP/Laravel, React, Redis, Spatial MySQL, Anti-Sniping WebSockets, AI Recommendation Engine</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 4: AU Invest -->
-          <div class="timeline-node" id="proj-auinvest">
+          <!-- Platform 4 -->
+          <div class="timeline-node drill-item" id="proj-auinvest">
             <div class="node-role">4. AU Invest — PropTech & Fractional Investment Platform</div>
             <div class="node-company">Al-Abd Unimed Group | Fractional Equity & Asset Management</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ Business Value:</span> FinTech and PropTech investment infrastructure democratizing commercial real estate, franchise ventures, and enterprise assets via full or fractional equity models.
             </div>
-            <ul class="node-list">
-              <li><strong>Fractional Ownership & Crowdfunding:</strong> Asset fractionalization paired with milestone-based escrow releasing funds strictly upon verified construction/operating stages.</li>
-              <li><strong>Automated Yield & Dividend Distribution:</strong> Real-time ROI modeling and algorithmic distribution of rental yields directly into investor digital wallets.</li>
-              <li><strong>Secondary Liquidity Market:</strong> Secure peer-to-peer exchange for trading fractional ownership shares, providing instant exit flexibility.</li>
-              <li><strong>Digital Legal Verification:</strong> Digitally signed investment agreements and immutable ownership registers providing comprehensive transparency.</li>
-              <li><strong>AI Portfolio & Risk Engine:</strong> Quantitative risk modeling matching investor risk profiles with curated investment tranches.</li>
-              <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, Milestone Escrow Engine, Financial Ledger, Risk Assessment AI</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Modules & Technical Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>Fractional Ownership & Crowdfunding:</strong> Asset fractionalization paired with milestone-based escrow releasing funds strictly upon verified construction/operating stages.</li>
+                <li><strong>Automated Yield & Dividend Distribution:</strong> Real-time ROI modeling and algorithmic distribution of rental yields directly into investor digital wallets.</li>
+                <li><strong>Secondary Liquidity Market:</strong> Secure peer-to-peer exchange for trading fractional ownership shares, providing instant exit flexibility.</li>
+                <li><strong>Digital Legal Verification:</strong> Digitally signed investment agreements and immutable ownership registers providing comprehensive transparency.</li>
+                <li><strong>AI Portfolio & Risk Engine:</strong> Quantitative risk modeling matching investor risk profiles with curated investment tranches.</li>
+                <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, Milestone Escrow Engine, Financial Ledger, Risk Assessment AI</span>.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Platform 5: AU Serve -->
-          <div class="timeline-node" id="proj-auserve">
+          <!-- Platform 5 -->
+          <div class="timeline-node drill-item" id="proj-auserve">
             <div class="node-role">5. AU Serve — Global On-Demand Services & Gig Economy Engine</div>
             <div class="node-company">Al-Abd Unimed Group | Logistics, Maintenance & Gig Economy</div>
             <div class="node-highlight">
               <span class="badge-cyan">★ Business Value:</span> Scalable on-demand services platform connecting consumers and enterprises with certified technicians, logistics providers, and professional freelancers via real-time geo-matching.
             </div>
-            <ul class="node-list">
-              <li><strong>Dynamic Service Taxonomy:</strong> Zero-code administrative schema generator allowing instant launch of new service verticals (maintenance, contracting, logistics, homecare).</li>
-              <li><strong>Live Geo-Radar Matching:</strong> Sub-second spatial proximity matching assigning job requests to optimal nearby service providers.</li>
-              <li><strong>Hybrid Engagement Models:</strong> Instant on-demand dispatch, scheduled recurring services, and competitive request-for-proposal (RFP) bidding.</li>
-              <li><strong>Dual-OTP Security & Escrow Protection:</strong> Financial escrow holding funds until verification via two-factor OTP handshakes at service commencement and completion.</li>
-              <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, Geo-Radar WebSockets, Dual-OTP Engine, Escrow Smart Logic</span>.</li>
-            </ul>
+            
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Modules & Technical Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>Dynamic Service Taxonomy:</strong> Zero-code administrative schema generator allowing instant launch of new service verticals (maintenance, contracting, logistics, homecare).</li>
+                <li><strong>Live Geo-Radar Matching:</strong> Sub-second spatial proximity matching assigning job requests to optimal nearby service providers.</li>
+                <li><strong>Hybrid Engagement Models:</strong> Instant on-demand dispatch, scheduled recurring services, and competitive request-for-proposal (RFP) bidding.</li>
+                <li><strong>Dual-OTP Security & Escrow Protection:</strong> Financial escrow holding funds until verification via two-factor OTP handshakes at service commencement and completion.</li>
+                <li><strong>Tech Stack:</strong> <span class="cyan">Laravel, React, Geo-Radar WebSockets, Dual-OTP Engine, Escrow Smart Logic</span>.</li>
+              </ul>
+            </div>
           </div>
 
         </div>
       </section>
 
-      <!-- 4. Comprehensive Professional Experience (All 10 Positions) -->
+      <!-- 5. Professional Experience -->
       <section class="panel-block" id="sec-experience">
         <div class="panel-head">
-          <div class="panel-icon">🏢</div>
+          <div class="panel-icon">🏛️</div>
           <h2 class="panel-title">Professional & Executive Experience (Comprehensive Career Trajectory)</h2>
         </div>
         <div class="timeline-wrap">
 
           <!-- Role 1 -->
-          <div class="timeline-node" id="role-nhtmri">
+          <div class="timeline-node drill-item" id="role-nhtmri">
             <div class="node-pin"></div>
             <div class="node-role">Advisor to the Dean | Head of Digital Transformation & Information Technology Team</div>
             <div class="node-company">National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI</div>
@@ -1911,18 +2370,24 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ Infrastructure Breakthrough:</span> Air-gapped offline server, reclaimed hardware, and leadership AI governance systems
             </div>
-            <ul class="node-list">
-              <li><strong>C-Suite Technology Direction:</strong> Commissioned by direct executive decree of the Dean to oversee multi-branch digital transformation across 3 branches.</li>
-              <li><strong>Hardware Reclaiming & Enterprise Server:</strong> Repurposed standard office desktops into a central enterprise server; audited institute salvage to reclaim multiple 4TB HDDs, high-density RAM, and GPUs, building massive computing capacity with zero external capital expenditure.</li>
-              <li><strong>Air-Gapped Encrypted Messaging & Cloud Data Vault:</strong> Deployed an entirely offline encrypted communications platform connecting all institute directors without internet risk, alongside an automated local repository ensuring zero institutional document loss.</li>
-              <li><strong>Offline AI Agent Ecosystem:</strong> Architected an on-premise master AI framework managing localized workstation assistants, including training a specialized Legal AI on Egyptian jurisprudence to automate regulatory analysis.</li>
-              <li><strong>Intelligent Contract Analysis ERP:</strong> Coded an algorithmic engine auditing 1,000 vendor agreements in seconds with automated 90-day pre-expiry alerts and real-time read-only governance dashboards for executive leadership.</li>
-              <li><strong>Eisenhower Task Governance System:</strong> Programmed a priority triage system (urgent/important alert protocol) tracking director availability and resolving public sector electronic signature constraints under Egyptian legal frameworks.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Achievements & Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li><strong>C-Suite Technology Leadership:</strong> Commissioned by direct executive decree of the Dean to oversee multi-branch digital transformation across 3 branches.</li>
+                <li><strong>Hardware Reclaiming & Enterprise Server:</strong> Repurposed standard office desktops into a central enterprise server; audited institute salvage to reclaim multiple 4TB HDDs, high-density RAM, and GPUs, building massive computing capacity with zero external capital expenditure.</li>
+                <li><strong>Air-Gapped Encrypted Messaging & Cloud Data Vault:</strong> Deployed an entirely offline encrypted communications platform connecting all institute directors without internet risk, alongside an automated local repository ensuring zero institutional document loss.</li>
+                <li><strong>Offline AI Agent Ecosystem:</strong> Architected an on-premise master AI framework managing localized workstation assistants, including training a specialized Legal AI on Egyptian jurisprudence to automate regulatory analysis.</li>
+                <li><strong>Intelligent Contract Analysis ERP:</strong> Coded an algorithmic engine auditing 1,000 vendor agreements in seconds with automated 90-day pre-expiry alerts and real-time read-only governance dashboards for executive leadership.</li>
+                <li><strong>Eisenhower Task Governance System:</strong> Programmed a priority triage system (urgent/important alert protocol) tracking director availability and resolving public sector electronic signature constraints under Egyptian legal frameworks.</li>
+              </ul>
+            </div>
           </div>
 
           <!-- Role 2 -->
-          <div class="timeline-node" id="role-cdc">
+          <div class="timeline-node drill-item" id="role-cdc">
             <div class="node-pin"></div>
             <div class="node-role">Scientific Director – National Newborn Screening & Presidential Initiatives Teams</div>
             <div class="node-company">Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI</div>
@@ -1930,16 +2395,22 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ Day 4 Breakthrough:</span> Invented National Genomic Automation Tool with 100% precision and 0.00% error rate
             </div>
-            <ul class="node-list">
-              <li>Leading multidisciplinary scientific teams executing national newborn genetic screening, oncology discovery, and premarital genomic initiatives.</li>
-              <li>Mastered complex nationwide newborn screening workflows spanning all Egyptian governorates in just 3 training days.</li>
-              <li>Invented an automated reporting software engine on Day 4 to resolve severe physician staffing shortages, turning days of manual reporting into a single-click upload to the Ministry of Health portal with 0.00% error rate.</li>
-              <li>Awarded immediate executive promotion to Dean's Advisor & Head of Digital Transformation following formal presentation to the Assistant Minister of Health and the Dean.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Achievements & Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li>Leading multidisciplinary scientific teams executing national newborn genetic screening, oncology discovery, and premarital genomic initiatives.</li>
+                <li>Mastered complex nationwide newborn screening workflows spanning all Egyptian governorates in just 3 training days.</li>
+                <li>Invented an automated reporting software engine on Day 4 to resolve severe physician staffing shortages, turning days of manual reporting into a single-click upload to the Ministry of Health portal with 0.00% error rate.</li>
+                <li>Awarded immediate executive promotion to Dean's Advisor & Head of Digital Transformation following formal presentation to the Assistant Minister of Health and the Dean.</li>
+              </ul>
+            </div>
           </div>
 
           <!-- Role 3 -->
-          <div class="timeline-node" id="role-upa">
+          <div class="timeline-node drill-item" id="role-upa">
             <div class="node-pin"></div>
             <div class="node-role">Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment</div>
             <div class="node-company">Unified Procurement Authority (UPA) / NHTMRI</div>
@@ -1947,39 +2418,32 @@
             <div class="node-highlight">
               <span class="badge-cyan">★ Historic Crisis Resolution:</span> Reconciled and resolved 600 Million EGP regulatory inventory crisis in under 10 hours
             </div>
-            <ul class="node-list">
-              <li>Single-handedly audited and reconciled forensic records for 600,000,000 EGP in inventory erroneously classified as expired across central CDC and research laboratories within 10 non-stop hours.</li>
-              <li>Reconciled physical stock with UPA digital databases, legally shielding senior executives across GOTHI, NHTMRI, and CDC from catastrophic administrative penalties.</li>
-              <li>Directly transferred and promoted to the Egyptian CDC Scientific Team in recognition of unprecedented forensic crisis resolution.</li>
-            </ul>
+            <div class="drill-toggle-bar" onclick="toggleDrill(this)">
+              <span class="drill-toggle-text"><span>🔍 Deep Dive Achievements & Architecture</span></span>
+              <span class="drill-chevron">▼</span>
+            </div>
+            <div class="drill-content">
+              <ul class="node-list">
+                <li>Single-handedly audited and reconciled forensic records for 600,000,000 EGP in inventory erroneously classified as expired across central CDC and research laboratories within 10 non-stop hours.</li>
+                <li>Reconciled physical stock with UPA digital databases, legally shielding senior executives across GOTHI, NHTMRI, and CDC from catastrophic administrative penalties.</li>
+                <li>Directly transferred and promoted to the Egyptian CDC Scientific Team in recognition of unprecedented forensic crisis resolution.</li>
+              </ul>
+            </div>
           </div>
 
-          <!-- Role 4 -->
+          <!-- Role 4: SEIF (Formerly) -->
           <div class="timeline-node" id="role-seif">
             <div class="node-pin"></div>
-            <div class="node-role">Commercial Management Department</div>
+            <div class="node-role">Commercial Management Department (Formerly)</div>
             <div class="node-company">SEIF Pharmacies — Central Administration</div>
-            <div class="node-period">2026 – Present | Cairo, Egypt</div>
+            <div class="node-period">Cairo, Egypt</div>
             <ul class="node-list">
-              <li>Contributing to commercial strategy, vendor terms negotiation, and margin optimization for one of Egypt's largest retail pharmacy networks (~<strong>60 branches</strong>).</li>
-              <li>Enhancing inventory turnover velocity and supply chain synchronization across high-volume nationwide outlets.</li>
+              <li>Contributed to commercial strategy, vendor terms negotiation, and margin optimization for a major retail pharmacy network (~<strong>60 branches</strong>).</li>
+              <li>Enhanced inventory turnover velocity and supply chain synchronization across high-volume nationwide outlets.</li>
             </ul>
           </div>
 
           <!-- Role 5 -->
-          <div class="timeline-node" id="role-alabd">
-            <div class="node-pin"></div>
-            <div class="node-role">Founder & Chief Executive Officer (CEO)</div>
-            <div class="node-company">Al-Abd Unimed for Administrative Services & Health-Tech</div>
-            <div class="node-period">2020 – Present | Cairo / Minya, Egypt</div>
-            <ul class="node-list">
-              <li>Founded and scaled an enterprise healthcare ecosystem comprising a 5-branch pharmacy chain, distribution warehouse, medical center, and technology platforms.</li>
-              <li>Engineered a Python inventory redistribution algorithm rebalancing pharmaceuticals across 60 branches, saving millions in dead stock and preventing medication expiration.</li>
-              <li>Directed the architecture and launch of 5 independent software ventures: AU Business, AU Med, AU Deals, AU Invest, and AU Serve.</li>
-            </ul>
-          </div>
-
-          <!-- Role 6 -->
           <div class="timeline-node" id="role-drpharm">
             <div class="node-pin"></div>
             <div class="node-role">Pharmacy Manager</div>
@@ -1994,7 +2458,7 @@
             </ul>
           </div>
 
-          <!-- Role 7 -->
+          <!-- Role 6 -->
           <div class="timeline-node" id="role-imbaba">
             <div class="node-pin"></div>
             <div class="node-role">Institutional Pharmacy Manager – Imbaba Fever Hospital & National Liver Institute</div>
@@ -2005,7 +2469,7 @@
             </ul>
           </div>
 
-          <!-- Role 8 -->
+          <!-- Role 7 -->
           <div class="timeline-node" id="role-heart">
             <div class="node-pin"></div>
             <div class="node-role">Pharmacy Manager – Emergency & Intensive Care Units</div>
@@ -2016,7 +2480,7 @@
             </ul>
           </div>
 
-          <!-- Role 9 -->
+          <!-- Role 8 -->
           <div class="timeline-node" id="role-shaaban">
             <div class="node-pin"></div>
             <div class="node-role">Community Pharmacist</div>
@@ -2027,21 +2491,21 @@
             </ul>
           </div>
 
-          <!-- Role 10 -->
+          <!-- Role 9 -->
           <div class="timeline-node" id="role-adham">
             <div class="node-pin"></div>
             <div class="node-role">Pharmacist Assistant</div>
             <div class="node-company">Dr. Adham Saif Pharmacy</div>
             <div class="node-period">2013 – 2014 | Beni Suef, Egypt</div>
             <ul class="node-list">
-              <li>Hands-on experience in pharmaceutical classification, inventory stocking, and retail dispensing operations.</li>
+              <li>Early clinical practice during undergraduate studies; hands-on experience in pharmaceutical classification and retail dispensing.</li>
             </ul>
           </div>
 
         </div>
       </section>
 
-      <!-- 5. Education & Credentials -->
+      <!-- 6. Education & Credentials -->
       <section class="panel-block" id="sec-education">
         <div class="panel-head">
           <div class="panel-icon">🎓</div>
@@ -2086,9 +2550,10 @@
     const navTranslations = {
       ar: [
         { href: '#sec-philosophy', text: 'فلسفة القيادة', icon: '⚖️' },
-        { href: '#sec-competencies', text: 'الكفاءات والسمات', icon: '⚡' },
-        { href: '#sec-platforms', text: 'المنصات الخمس المستقلة', icon: '🚀' },
-        { href: '#sec-experience', text: 'المسار المهني الشامل', icon: '🏢' },
+        { href: '#sec-proud', text: 'أكثر ما أفتخر به', icon: '🌟' },
+        { href: '#sec-skills', text: 'المهارات المعتمدة', icon: '📊' },
+        { href: '#sec-alabd-group', text: 'مجموعة Al-Abd والمنصات الخمس', icon: '🏢' },
+        { href: '#sec-experience', text: 'المسار المهني الشامل', icon: '🏛️' },
         { href: '#role-nhtmri', text: 'السيرفر والـ AI', icon: '⚡' },
         { href: '#role-cdc', text: 'مسح CDC القومي', icon: '🔬' },
         { href: '#role-upa', text: 'الشراء الموحد (600M)', icon: '🏛️' },
@@ -2096,9 +2561,10 @@
       ],
       en: [
         { href: '#sec-philosophy', text: 'Leadership Philosophy', icon: '⚖️' },
-        { href: '#sec-competencies', text: 'Core Competencies', icon: '⚡' },
-        { href: '#sec-platforms', text: '5 Standalone Platforms', icon: '🚀' },
-        { href: '#sec-experience', text: 'Career Trajectory', icon: '🏢' },
+        { href: '#sec-proud', text: 'Most Proud Of', icon: '🌟' },
+        { href: '#sec-skills', text: 'Certified Skills', icon: '📊' },
+        { href: '#sec-alabd-group', text: 'Al-Abd Group & 5 Platforms', icon: '🏢' },
+        { href: '#sec-experience', text: 'Career Trajectory', icon: '🏛️' },
         { href: '#role-nhtmri', text: 'Air-Gapped AI & Server', icon: '⚡' },
         { href: '#role-cdc', text: 'CDC National Screening', icon: '🔬' },
         { href: '#role-upa', text: 'UPA Governance (600M)', icon: '🏛️' },
@@ -2106,6 +2572,31 @@
       ]
     };
 
+    // Interactive Drill-Down Toggle Functions
+    function toggleDrill(el) {
+      const parent = el.closest('.drill-item');
+      if (!parent) return;
+      const content = parent.querySelector('.drill-content');
+      if (content) {
+        content.classList.toggle('open');
+        parent.classList.toggle('open');
+      }
+    }
+
+    function toggleAllDrills(expand) {
+      document.querySelectorAll('.drill-item').forEach(item => {
+        const content = item.querySelector('.drill-content');
+        if (content) {
+          if (expand) {
+            content.classList.add('open');
+            item.classList.add('open');
+          } else {
+            content.classList.remove('open');
+            item.classList.remove('open');
+          }
+        }
+      });
+    }
     function renderCommandCenter() {
       const d = store[current];
       const root = document.getElementById('html-root');
