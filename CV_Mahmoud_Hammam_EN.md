@@ -1,100 +1,168 @@
 # Dr. Mahmoud Abdelrahman Hammam Abdelrahman
-### Healthcare Technology Consultant & Digital Health Transformation Leader | UPA Regulatory Inspector
-### Advisor to the Dean & Head of Digital Transformation & IT Team (National Hepatology & Digestive Disease Research Institute) | Scientific Director, Egyptian CDC Teams | Founder & CEO, Al-Abd Unimed
-
-Giza / Cairo, Egypt | Phone/WhatsApp: (+20) 01010436430 | Email: Drfifty.mido@gmail.com
-
----
-
-## Executive Profile & Core Philosophy
-Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over **10 years of multi-disciplinary excellence** spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.
-
-**Core Philosophy:** «True institutional achievement is not attaining outcomes with unlimited resources, but extracting maximum impact and scale from minimal resources while reclaiming dormant assets».
-
-Possesses an unprecedented track record in high-level crisis management and executive risk mitigation—highlighted by single-handedly auditing, reconciling, and resolving a **600 Million EGP** regulatory inventory crisis in less than 10 consecutive hours, legally protecting executive leadership across governmental healthcare entities from severe liabilities. Architect of breakthrough automation platforms, notably developing a national diagnostic automation tool on Day 4 that transformed days of manual genetic reporting for nationwide newborn screening into seconds with **0.00% error rate** directly integrated into the Ministry of Health portal.
-
-Appointed by direct executive directive of the Dean as **Senior Advisor to the Dean & Head of Digital Transformation & IT Team** across all 3 branches of NHTMRI. Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks. Founder & CEO of Al-Abd Unimed health-tech group, key contributor to the commercial management of SEIF Pharmacies (60 branches), and primary author of pioneering research on circular economy applications in pharmaceutical supply chains targeted for top-tier international journals.
+### Advisor to the Dean | Head of Digital Transformation & Information Technology Team
+**Unified Procurement Authority (UPA) Regulatory Inspector | Scientific Director, Egyptian CDC | Founder & CEO, Al-Abd Unimed**  
+*Cairo / Giza / El Minya, Egypt | Phone: +20 101 043 6430 | Email: Drfifty.mido@gmail.com | DOB: April 1, 1995*
 
 ---
 
-## Core Competencies & Areas of Expertise
-* **Resource Optimization & Hardware Reclaiming:** Repurposing decommissioned enterprise hardware into high-throughput offline servers, cutting institutional capital expenditure.
-* **Air-Gapped Offline Architecture & Cybersecurity:** Deploying 100% offline internal networks, encrypted C-suite messaging, and automated local data warehouses with zero leak vulnerability.
-* **Offline Centralized & Specialized AI Agents:** Engineering on-premise local AI models governing distributed role-specific employee agents (e.g., training legal agents on Egyptian jurisprudence).
-* **Custom Procurement & Contract Analysis ERP:** Engineering algorithmic engines analyzing 1,000 vendor contracts in seconds, automated 90-day pre-expiry tender alerts, and RBAC governance.
-* **Executive Eisenhower Task & Governance Matrix:** Automated task prioritization (Urgent/Important), auto-delegation, C-suite presence tracking, and electronic signature legal compliance.
-* **High-Stakes Crisis Management & UPA Compliance:** Forensic warehouse auditing, digital-to-physical inventory reconciliation, and executive legal liability shielding.
-* **Genomic Diagnostics Governance & Egyptian CDC Presidential Initiatives:** Nationwide newborn genetic screening, early oncology detection programs, and automated diagnostic tool with 0.00% error rate.
-* **Pharma Supply Chain Optimization & Circular Economy:** Python automated redistribution algorithms across large networks (60 branches), eliminating pharmaceutical waste.
+## ⚖️ Executive Summary & Leadership Philosophy
+Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over **10 years** of multi-disciplinary excellence spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.
+
+> **Core Leadership Philosophy:**  
+> «True institutional achievement is not attaining outcomes with unlimited resources, but extracting maximum impact and scale from minimal resources while reclaiming dormant assets».
+
+Renowned for high-stakes crisis intervention, notably single-handedly auditing, reconciling, and resolving a **600 Million EGP** regulatory inventory crisis in less than **10 consecutive hours**, legally protecting senior governmental healthcare executives across GOTHI, NHTMRI, and the CDC from severe administrative and legal liabilities. Invented the nationwide newborn genomic screening automation engine at the Egyptian CDC with a **0.00% error rate**, compressing days of diagnostic reporting into seconds directly uploaded to the Ministry of Health portal.
+
+Following breakthrough contributions, appointed by direct executive directive of the Dean as Senior Advisor to the Dean & Head of Digital Transformation & Information Technology Team across all 3 branches of the National Hepatology & Digestive Disease Research Institute (NHTMRI). Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks, alongside founding and scaling 5 major independent software platforms under the Al-Abd Unimed Group.
 
 ---
 
-## Executive & Professional Experience
-
-### National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI
-**Advisor to the Dean | Head of Digital Transformation & Information Technology Team**  
-*2026 – Present | Cairo, Egypt*
-* **Strategic C-Suite Advisory:** Directly commissioned by the Dean to direct institutional technology strategy, drive multi-branch digital transformation across 3 branches, and serve as principal technology advisor to senior executive management.
-* **Pioneered Hardware Reclamation & Air-Gapped Enterprise Server:** Converted standard desktop hardware into a high-capacity internal enterprise server, avoiding multi-million EGP server procurement costs; personally audited institute salvage storage to reclaim hundreds of dormant components (multiple 4TB hard drives, enterprise RAM, and GPUs), engineering an ultra-robust offline server infrastructure.
-* **Air-Gapped Encrypted Messaging & Central Data Vault:** Deployed a 100% offline encrypted C-suite chat and departmental workgroups connecting all directors without internet access (eliminating external messaging risks like WhatsApp), built an auto-updating centralized digital repository securing all institutional documents against loss, and established secure on-premise high-speed file transfers.
-* **Centralized & Distributed Offline AI Agent Ecosystem:** Developed an on-premise master AI framework orchestrating specialized local AI assistants on employee workstations with zero external data exposure (e.g., ingested comprehensive Egyptian legal jurisprudence to empower legal department staff with automated contract reviews and regulatory intelligence).
-* **Intelligent Procurement & Contract Analysis ERP:** Coded a centralized software engine governing all institute vendor agreements, equipped with automated 90-day pre-expiry alerts to initiate new tenders and condition booklets; engineered rapid algorithmic analysis parsing 1,000 contracts in seconds, with role-based access control offering live read-only audit streams to the Dean and executive directors.
-* **Eisenhower Task Matrix & Legal Signature Framework:** Developed an executive task governance system mapping all leadership priorities (Urgent/Important alert protocol, automated delegation of urgent/non-important tasks), featuring transparent real-time availability tracking for the Dean and directors, and engineered a legally compliant operational alternative resolving public sector electronic signature constraints under Egyptian law.
+## ⚡ Core Strategic Competencies & Leadership Vectors
+* **Resource Reclaiming & Infrastructure Engineering:** Repurposing decommissioned hardware into enterprise-grade offline servers, drastically cutting operational budgets and maximizing existing assets.
+* **Applied AI & Custom ERP Engineering:** Python algorithm architecture, air-gapped LLM deployment, batch processing pipelines, and spatial MySQL/Redis systems.
+* **Regulatory Inspection & Forensic Audit (UPA):** Oversight of central pharmaceutical and lab warehouses, digital-to-physical inventory reconciliation, and crisis mitigation.
+* **Clinical Genomics & National CDC Screening:** Directing high-throughput DNA diagnostic teams, newborn genetic disorder screening, and zero-error automation.
+* **Retail Pharmacy Chain & Commercial Operations:** Strategic commercial management for 60-branch chains (SEIF) and scaling 5-branch chains with 50% annual revenue growth.
+* **Executive Task Governance & Eisenhower Matrix:** Algorithmic task triage (urgent/important), automated delegation, executive availability tracking, and legal compliance.
+* **Strategic Planning, Spatial Organization & Design:** Superior strategic planning, problem-solving under extreme pressure, and architectural/interior aesthetic organization.
+* **Authoring, Documentation & Extreme Self-Reliance:** Authoring comprehensive SOPs, technical architecture blueprints, and high autonomous execution capability.
 
 ---
 
-### Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI
-**Scientific Director – National Newborn Screening & Presidential Initiatives Teams**  
-*2026 – Present | Cairo, Egypt*
-* **National Program Oversight:** Directing the scientific and operational teams responsible for controlling genetic disorders in newborns, early cancer detection programs, the Premarital Screening Initiative, and presidential health campaigns using advanced biotechnology and high-throughput DNA analysis.
-* **Mastered End-to-End National Workflow in 72 Hours:** Audited, analyzed, and achieved total operational governance over Egypt’s nationwide newborn genetic screening program covering all governorates within just 3 training days.
-* **Pioneered Nationwide Diagnostic Automation Tool (Day 4 Breakthrough):** Developed and deployed an ultra-precise automated diagnostics engine on Day 4 to bridge a severe nationwide shortage of certified medical doctors, transforming days of manual entry into a single-click operation completed in seconds with **100% accuracy (0.00% error rate)** directly uploaded to the Ministry of Health portal.
-* **Accelerated Executive Promotion:** Breakthrough presented directly to the Director of Egyptian CDC (Assistant Minister of Health) and the Dean, leading to an immediate executive directive promoting Dr. Hammam to Dean's Advisor and Head of Digital Transformation & IT Team.
+## 🏢 Major Standalone Software Platforms (Al-Abd Unimed Group)
+*Each of the following 5 enterprise platforms was architected, engineered, and scaled as an independent digital venture with dedicated operational models and tech stacks:*
+
+### 1. AU Business — B2B Core & Enterprise Operations Hub
+* **Business Value:** Central B2B operations engine orchestrating multi-enterprise workflows, supplier-to-market pipelines, automated inventory classification, financial escrow, and digital workforce automation.
+* **Key Features & Modules:**
+  * **Multi-Category Inventory & Patch Deals:** Unified management of physical goods, services, real estate, and investments with lifecycle classification (new, used, dormant, expiring) and bulk group deals.
+  * **AI Digital Workforce Hub:** 13 specialized autonomous AI agents handling customer success, sales pipelines, continuous financial audits, and operational orchestration with zero human friction.
+  * **Tri-Stage Calibrator Engine:** Algorithmic validation gates governing dynamic pricing thresholds, gross profit margins, and supplier SLA compliance.
+  * **Institutional Escrow Ledger & Wallet:** Multi-currency digital ledger supporting prepaid, deferred, and milestone escrow disbursements with automated reconciliations.
+  * **Multi-Tenant Zero-Code Governance:** Granular RBAC, total data isolation per tenant, and proactive data leak detection algorithms.
+* **Tech Stack:** `Laravel 12`, `PHP 8.3+`, `React 19`, `TypeScript`, `MySQL 8.0 (Spatial)`, `Redis`, `Clean Architecture / DDD`.
+
+### 2. AU Med — Digital Healthcare & Clinical Ecosystem
+* **Business Value:** Comprehensive digital healthcare platform bridging clinics, hospitals, pharmacies, diagnostic laboratories, radiology centers, patients, and insurance providers in an encrypted clinical loop.
+* **Key Features & Modules:**
+  * **Clinical Flow & Smart Queueing:** Multi-channel scheduling, dynamic patient flow optimization, and WebRTC-powered telemedicine consultations.
+  * **End-to-End Encrypted E-Prescriptions:** Digitally signed prescriptions routing to nearest partner pharmacies with real-time inventory validation.
+  * **Diagnostic Lab & Home Sample Logistics:** Lab/radiology dispatch with biometric chain-of-custody tracking from patient bedside to verified digital report.
+  * **AI Medical Triage Assistant:** Intelligent symptom evaluation engine directing patients to appropriate subspecialties based on clinical protocols.
+  * **Insurance Gateway & Encrypted EHR:** Seamless insurance claim pre-authorization and HIPAA-compliant electronic health records.
+* **Tech Stack:** `Laravel`, `React`, `TypeScript`, `Spatial GIS`, `HIPAA-Compliant EHR Encryption`, `WebSockets`.
+
+### 3. AU Deals — Next-Gen B2C E-Commerce & Interactive Marketplace
+* **Business Value:** Hyper-local consumer commerce platform merging traditional e-commerce with algorithmic barter exchange, live group buying, and anti-sniping auction mechanics.
+* **Key Features & Modules:**
+  * **Spatial Geo-Filtering Engine:** Sub-second GPS and territorial filtering connecting consumers to immediate nearest available inventory.
+  * **Algorithmic Barter System:** Multi-party goods/services exchange with dynamic AI price-differential balancing and cash settlements.
+  * **Live Auctions with Anti-Sniping Protection:** Real-time bidding engine equipped with automated anti-sniping protection and group-buying thresholds.
+  * **Blind Escrow Wallet:** Two-sided fund protection releasing payments only upon verified delivery and buyer inspection sign-off.
+  * **Fraud Prevention & Fake Review Detection:** Machine learning models screening anomalous purchasing patterns and synthetic merchant ratings.
+* **Tech Stack:** `PHP/Laravel`, `React`, `Redis`, `Spatial MySQL`, `Anti-Sniping WebSockets`, `AI Recommendation Engine`.
+
+### 4. AU Invest — PropTech & Fractional Investment Platform
+* **Business Value:** FinTech and PropTech investment infrastructure democratizing commercial real estate, franchise ventures, and enterprise assets via full or fractional equity models.
+* **Key Features & Modules:**
+  * **Fractional Ownership & Crowdfunding:** Asset fractionalization paired with milestone-based escrow releasing funds strictly upon verified construction/operating stages.
+  * **Automated Yield & Dividend Distribution:** Real-time ROI modeling and algorithmic distribution of rental yields directly into investor digital wallets.
+  * **Secondary Liquidity Market:** Secure peer-to-peer exchange for trading fractional ownership shares, providing instant exit flexibility.
+  * **Digital Legal Verification:** Digitally signed investment agreements and immutable ownership registers providing comprehensive transparency.
+  * **AI Portfolio & Risk Engine:** Quantitative risk modeling matching investor risk profiles with curated investment tranches.
+* **Tech Stack:** `Laravel`, `React`, `Milestone Escrow Engine`, `Financial Ledger`, `Risk Assessment AI`.
+
+### 5. AU Serve — Global On-Demand Services & Gig Economy Engine
+* **Business Value:** Scalable on-demand services platform connecting consumers and enterprises with certified technicians, logistics providers, and professional freelancers via real-time geo-matching.
+* **Key Features & Modules:**
+  * **Dynamic Service Taxonomy:** Zero-code administrative schema generator allowing instant launch of new service verticals (maintenance, contracting, logistics, homecare).
+  * **Live Geo-Radar Matching:** Sub-second spatial proximity matching assigning job requests to optimal nearby service providers.
+  * **Hybrid Engagement Models:** Instant on-demand dispatch, scheduled recurring services, and competitive request-for-proposal (RFP) bidding.
+  * **Dual-OTP Security & Escrow Protection:** Financial escrow holding funds until verification via two-factor OTP handshakes at service commencement and completion.
+* **Tech Stack:** `Laravel`, `React`, `Geo-Radar WebSockets`, `Dual-OTP Engine`, `Escrow Smart Logic`.
 
 ---
 
-### Unified Procurement Authority (UPA) / NHTMRI
-**Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment**  
-*Feb 2026 – Present | Cairo, Egypt*
-* **Resolved 600 Million EGP Regulatory Crisis in Under 10 Hours:** Spearheaded the forensic audit of critical inventory records totaling 600,000,000 EGP erroneously recorded as expired stock in central laboratory and CDC facilities, resolving the entire crisis in under 10 hours of non-stop forensic analysis.
-* **Digital Reconciliation & Legal Protection:** Reconciled physical warehouse counts with UPA digital registries, shielding senior executives across GOTHI, NHTMRI, and CDC from severe administrative penalties and legal investigations.
-* **Merit Promotion:** Immediately transferred and promoted to the CDC Scientific Team in recognition of unprecedented crisis mitigation and forensic rigor under extreme time pressure.
+## 💼 Professional & Executive Experience (Comprehensive Career Trajectory)
+
+### 1. Advisor to the Dean | Head of Digital Transformation & Information Technology Team
+**National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI**  
+*2026 – Present | Cairo, Egypt*  
+*★ Infrastructure Breakthrough: Air-gapped offline server, reclaimed hardware, and leadership AI governance systems*
+* **C-Suite Technology Direction:** Commissioned by direct executive decree of the Dean to oversee multi-branch digital transformation across 3 branches.
+* **Hardware Reclaiming & Enterprise Server:** Repurposed standard office desktops into a central enterprise server; audited institute salvage to reclaim multiple 4TB HDDs, high-density RAM, and GPUs, building massive computing capacity with zero external capital expenditure.
+* **Air-Gapped Encrypted Messaging & Cloud Data Vault:** Deployed an entirely offline encrypted communications platform connecting all institute directors without internet risk, alongside an automated local repository ensuring zero institutional document loss.
+* **Offline AI Agent Ecosystem:** Architected an on-premise master AI framework managing localized workstation assistants, including training a specialized Legal AI on Egyptian jurisprudence to automate regulatory analysis.
+* **Intelligent Contract Analysis ERP:** Coded an algorithmic engine auditing 1,000 vendor agreements in seconds with automated 90-day pre-expiry alerts and real-time read-only governance dashboards for executive leadership.
+* **Eisenhower Task Governance System:** Programmed a priority triage system (urgent/important alert protocol) tracking director availability and resolving public sector electronic signature constraints under Egyptian legal frameworks.
+
+### 2. Scientific Director – National Newborn Screening & Presidential Initiatives Teams
+**Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI**  
+*2026 – Present | Cairo, Egypt*  
+*★ Day 4 Breakthrough: Invented National Genomic Automation Tool with 100% precision and 0.00% error rate*
+* Leading multidisciplinary scientific teams executing national newborn genetic screening, oncology discovery, and premarital genomic initiatives.
+* Mastered complex nationwide newborn screening workflows spanning all Egyptian governorates in just 3 training days.
+* Invented an automated reporting software engine on Day 4 to resolve severe physician staffing shortages, turning days of manual reporting into a single-click upload to the Ministry of Health portal with 0.00% error rate.
+* Awarded immediate executive promotion to Dean's Advisor & Head of Digital Transformation following formal presentation to the Assistant Minister of Health and the Dean.
+
+### 3. Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment
+**Unified Procurement Authority (UPA) / NHTMRI**  
+*Feb 2026 – Present | Cairo, Egypt*  
+*★ Historic Crisis Resolution: Reconciled and resolved 600 Million EGP regulatory inventory crisis in under 10 hours*
+* Single-handedly audited and reconciled forensic records for 600,000,000 EGP in inventory erroneously classified as expired across central CDC and research laboratories within 10 non-stop hours.
+* Reconciled physical stock with UPA digital databases, legally shielding senior executives across GOTHI, NHTMRI, and CDC from catastrophic administrative penalties.
+* Directly transferred and promoted to the Egyptian CDC Scientific Team in recognition of unprecedented forensic crisis resolution.
+
+### 4. Commercial Management Department
+**SEIF Pharmacies — Central Administration**  
+*2026 – Present | Cairo, Egypt*  
+* Contributing to commercial strategy, vendor terms negotiation, and margin optimization for one of Egypt's largest retail pharmacy networks (~**60 branches**).
+* Enhancing inventory turnover velocity and supply chain synchronization across high-volume nationwide outlets.
+
+### 5. Founder & Chief Executive Officer (CEO)
+**Al-Abd Unimed for Administrative Services & Health-Tech**  
+*2020 – Present | Cairo / Minya, Egypt*  
+* Founded and scaled an enterprise healthcare ecosystem comprising a 5-branch pharmacy chain, distribution warehouse, medical center, and technology platforms.
+* Engineered a Python inventory redistribution algorithm rebalancing pharmaceuticals across 60 branches, saving millions in dead stock and preventing medication expiration.
+* Directed the architecture and launch of 5 independent software ventures: AU Business, AU Med, AU Deals, AU Invest, and AU Serve.
+
+### 6. Pharmacy Manager
+**Dr. Mahmoud Abd El-Rahman Pharmacies**  
+*Sep 2016 – Present | Maghagha, El Minya, Egypt*  
+*★ Commercial Growth: Achieved 50% chain sales growth in under 12 months*
+* Directed retail pharmacy operations, established high-impact staff training programs, and negotiated premier wholesale distributor discounts.
+* Generated a 50% revenue surge across the pharmacy chain within less than one year through proactive customer care and stock rebalancing.
+
+### 7. Institutional Pharmacy Manager – Imbaba Fever Hospital & National Liver Institute
+**The General Organization for Educational Hospitals and Institutes (GOTHI)**  
+*2018 – 2019 | Giza, Egypt*  
+* Directed clinical medication supply for infectious diseases and hepatic inpatient wards; enforced strict Good Pharmacy Practice (GPP) standards.
+
+### 8. Pharmacy Manager – Emergency & Intensive Care Units
+**The General Organization for Educational Hospitals and Institutes (GOTHI) – National Heart Institute**  
+*2016 – 2018 | Giza, Egypt*  
+* Managed clinical dispensing of high-alert cardiac surgical and ICU protocols; oversaw cold chain compliance and emergency pharmacy readiness.
+
+### 9. Community Pharmacist
+**Dr. Sha'aban Baker Pharmacies**  
+*2014 – 2016 | El Minya, Egypt*  
+* Provided clinical drug consultations, prescription dispensing, chronic disease follow-up, and inventory management.
+
+### 10. Pharmacist Assistant
+**Dr. Adham Saif Pharmacy**  
+*2013 – 2014 | Beni Suef, Egypt*  
+* Hands-on experience in pharmaceutical classification, inventory stocking, and retail dispensing operations.
 
 ---
 
-### SEIF Pharmacies — Central Administration
-**Commercial Management Department**  
-*2026 – Present | Cairo, Egypt*
-* **Strategic Commercial Operations:** Contributing to commercial strategy, vendor negotiations, procurement planning, and retail decision-making for one of Egypt’s premier and largest retail pharmacy chains (~60 branches).
-* **Profitability & Category Management:** Evaluating sales metrics, optimizing profit margins, and coordinating supply pipelines across high-volume retail outlets.
-
----
-
-### Al-Abd Unimed for Administrative Services & Health-Tech
-**Founder & Chief Executive Officer (CEO)**  
-*2020 – Present | Minya / Cairo, Egypt*
-* **Built an Integrated Healthcare Group:** Founded and scaled an enterprise comprising a 5-branch pharmacy chain, a pharmaceutical distribution warehouse, a modern medical center, and healthcare software solutions.
-* **Engineered Python-Based Inventory Redistribution Algorithm:** Designed and deployed custom software to automate pharmaceutical inventory rebalancing across a 60-branch network, drastically cutting dead stock and preventing medication expiration.
-* **Health Platforms Development:** Spearheading the development of AU MED and AU Business cloud platforms for automated medical and administrative workflows.
-
----
-
-### National Hepatology & Tropical Medicine Research Institute (2017 – 2026) | National Heart Institute (2017)
-**Clinical & Institutional Pharmacist**  
-* Managed clinical dispensing of specialized hepatology, oncology, and critical cardiac regimens; maintained strict oversight of cold chain, inventory registers, and Good Pharmacy Practice (GPP).
-* Early community practice: Pharmacist at Dr. Shaaban Bakr Pharmacies (2014 – 2017), Assistant Pharmacist at Dr. Adham Seif Pharmacy (2013 – 2014).
-
----
-
-## Scientific Research & Publications
-* Lead Author & Researcher: Currently authoring an original scientific research paper for submission to leading peer-reviewed international journals:
-“Applications of the Circular Economy in Pharmaceutical Supply and Distribution Chains”.
-
----
-
-## Education & Certifications
-* Bachelor of Pharmacy (B.Pharm) — Clinical Pharmacy Major, Nahda University (NUB), Beni Suef (2013 – 2017).
-* International Computer Driving Licence (ICDL).
-* Certified Relationship Management Specialist.
-* UPA Regulatory Standards & Quality Inspection Protocols.
-* Languages: Arabic (Native), English (Advanced Professional).
+## 🎓 Academic Credentials, Licensure & Professional Development
+* **Bachelor of Clinical Pharmacy (B.Pharm. Clin.):** Nahda University – Beni Suef, Egypt (2013 – 2017).
+* **General Secondary Certificate (High School - Science Track):** Amirya Secondary School – El Minya, Egypt (2011 – 2013).
+* **Professional Licensure & Syndicate Registration:** Egyptian Syndicate of Pharmacists (Registration No. 81137).
+* **Ministry of Health Practice License:** Egyptian Ministry of Health and Population (License No. 89632).
+* **Certifications & Technical Training:**
+  * International Computer Driving License (ICDL).
+  * Professional Healthcare Relationships & Team Governance.
+  * Clinical Pharmacogenomics & Health-Tech Digital Transformation.
+* **Languages:** Arabic (Native Proficiency ★★★★★) | English (Full Professional Proficiency ★★★★☆).
+* **Executive Discipline & Time Allocation:** Adherence to structured weekly governance matrix (35% Operations, 20% Strategic Coordination, 15% Family, 15% Mental Acuity, 15% Recovery).

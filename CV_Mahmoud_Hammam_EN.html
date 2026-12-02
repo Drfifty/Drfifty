@@ -3,509 +3,232 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Executive CV | Dr. Mahmoud Abdelrahman Hammam</title>
+  <title>Dr. Mahmoud Abdelrahman Hammam Abdelrahman</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
-    :root {
-      --primary: #0f2c59;
-      --primary-light: #1e4b85;
-      --accent: #b45309;
-      --accent-soft: #fef3c7;
-      --text-main: #1f2937;
-      --text-muted: #4b5563;
-      --border-color: #e5e7eb;
-      --bg-card: #f8fafc;
-      --metric-bg: #ecfdf5;
-      --metric-border: #10b981;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: #f1f5f9;
-      color: var(--text-main);
+      font-family: Inter, -apple-system, sans-serif;
+      background: #FFFFFF;
+      color: #1A1A1A;
       line-height: 1.6;
-      font-size: 13.5px;
-      padding: 30px 15px;
-    }
-
-    .cv-container {
+      padding: 30px 40px;
       max-width: 900px;
       margin: 0 auto;
-      background: #ffffff;
-      padding: 45px 50px;
-      border-radius: 8px;
-      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
-      border-top: 6px solid var(--primary);
     }
-
-    /* Header */
-    .header {
-      border-bottom: 2px solid var(--border-color);
-      padding-bottom: 25px;
-      margin-bottom: 25px;
-    }
-
-    .header h1 {
-      font-size: 28px;
-      font-weight: 900;
-      color: var(--primary);
-      margin-bottom: 6px;
-      letter-spacing: -0.5px;
-    }
-
-    .header .titles {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--primary-light);
-      line-height: 1.5;
-      margin-bottom: 12px;
-    }
-
-    .header .titles span {
-      color: var(--accent);
-      margin: 0 6px;
-    }
-
-    .contact-bar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-      font-size: 12.8px;
-      color: var(--text-muted);
-      background: var(--bg-card);
-      padding: 10px 16px;
-      border-radius: 6px;
-      border: 1px solid var(--border-color);
-    }
-
-    .contact-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .contact-item strong {
-      color: var(--primary);
-    }
-
-    /* Sections */
-    .section {
-      margin-bottom: 25px;
-    }
-
-    .section-title {
-      font-size: 16px;
-      font-weight: 800;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      border-bottom: 2px solid var(--primary);
-      padding-bottom: 6px;
-      margin-bottom: 15px;
-      letter-spacing: 0.5px;
-      text-transform: uppercase;
-    }
-
-    .section-title::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--border-color);
-    }
-
-    /* Summary */
-    .summary-text {
-      text-align: justify;
-      color: var(--text-main);
-      font-size: 13.5px;
-      line-height: 1.7;
-      background: #fafbfc;
-      padding: 14px 18px;
-      border-left: 4px solid var(--accent);
-      border-radius: 4px;
-    }
-
-    .highlight {
-      font-weight: 700;
-      color: var(--primary);
-    }
-
-    /* Competencies Grid */
-    .skills-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-    }
-
-    .skill-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-left: 3px solid var(--primary-light);
-      padding: 9px 12px;
-      border-radius: 4px;
-      font-size: 12.5px;
-      line-height: 1.45;
-    }
-
-    .skill-card strong {
-      color: var(--primary);
-      display: block;
-      margin-bottom: 2px;
-      font-size: 13px;
-    }
-
-    /* Experience Items */
-    .exp-item {
-      margin-bottom: 22px;
-      position: relative;
-    }
-
-    .exp-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      flex-wrap: wrap;
-      margin-bottom: 4px;
-    }
-
-    .exp-role {
+    h1 { font-size: 24px; font-weight: 900; color: #0A0D12; margin-bottom: 4px; }
+    h2 {
       font-size: 15px;
       font-weight: 800;
-      color: var(--primary);
-    }
-
-    .exp-company {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--primary-light);
-    }
-
-    .exp-date {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--accent);
-      background: var(--accent-soft);
-      padding: 2px 8px;
-      border-radius: 12px;
-      border: 1px solid #fde68a;
-    }
-
-    .exp-bullets {
-      list-style-type: none;
-      padding-left: 0;
-      margin-top: 6px;
-    }
-
-    .exp-bullets li {
-      position: relative;
-      padding-left: 18px;
-      margin-bottom: 6px;
-      font-size: 13px;
-      line-height: 1.55;
-      color: var(--text-main);
-      text-align: justify;
-    }
-
-    .exp-bullets li::before {
-      content: '■';
-      position: absolute;
-      left: 0;
-      color: var(--accent);
-      font-size: 9px;
-      top: 4px;
-    }
-
-    /* Metric Badge */
-    .metric-box {
-      background: #f0fdf4;
-      border: 1px solid #86efac;
-      color: #166534;
+      color: #0A0D12;
+      background: #F4F7FB;
+      border-left: 4px solid #005C8A;
       padding: 6px 12px;
+      margin: 22px 0 12px;
       border-radius: 4px;
-      font-weight: 700;
-      font-size: 12.5px;
-      margin: 6px 0;
-      display: inline-block;
     }
-
-    /* Research Box */
-    .research-card {
-      background: linear-gradient(135deg, #f8fafc 0%, #edf2f7 100%);
-      border: 1px solid #cbd5e1;
-      border-left: 4px solid var(--accent);
-      padding: 14px 18px;
-      border-radius: 6px;
+    h3 { font-size: 14px; font-weight: 800; color: #005C8A; margin: 14px 0 6px; }
+    p { font-size: 13px; color: #333333; margin-bottom: 8px; text-align: justify; }
+    blockquote {
+      background: #F0F9FF;
+      border-left: 3px solid #22D3EE;
+      padding: 8px 14px;
+      margin: 10px 0;
+      font-size: 13px;
+      color: #034863;
+      border-radius: 4px;
     }
-
-    .research-card h4 {
-      font-size: 14px;
-      color: var(--primary);
-      margin-bottom: 4px;
-      font-weight: 800;
-    }
-
-    /* Two Columns */
-    .two-cols {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 15px;
-    }
-
-    .list-unstyled {
-      list-style: none;
-    }
-
-    .list-unstyled li {
-      padding: 5px 0;
-      font-size: 12.8px;
-      border-bottom: 1px dashed var(--border-color);
-    }
-
-    .list-unstyled li:last-child {
-      border-bottom: none;
-    }
-
-    /* Print settings */
+    ul { margin-left: 20px; margin-bottom: 12px; }
+    li { font-size: 12.5px; color: #333333; margin-bottom: 4px; line-height: 1.55; }
+    strong { color: #0A0D12; font-weight: 700; }
+    hr { border: none; border-top: 1px solid #E2E8F0; margin: 16px 0; }
+    .kicker { font-size: 13px; font-weight: 700; color: #005C8A; margin-bottom: 4px; }
+    .subkicker { font-size: 12px; font-weight: 600; color: #4A5568; margin-bottom: 4px; }
+    .contact-line { font-size: 11.5px; color: #718096; margin-bottom: 12px; }
+    .tech-tag { display: inline-block; background: #EDF2F7; padding: 2px 8px; border-radius: 4px; font-size: 11px; color: #2D3748; font-family: monospace; font-weight: 600; margin-top: 4px; }
     @media print {
-      body {
-        background: transparent;
-        padding: 0;
-        font-size: 12px;
-      }
-      .cv-container {
-        box-shadow: none;
-        padding: 20px 25px;
-        max-width: 100%;
-        border-top: none;
-      }
-      .section {
-        page-break-inside: avoid;
-        margin-bottom: 18px;
-      }
-      .exp-item {
-        page-break-inside: avoid;
-      }
+      body { padding: 0; max-width: 100%; }
+      h2 { background: #eee !important; -webkit-print-color-adjust: exact; }
+      blockquote { background: #f0f0f0 !important; -webkit-print-color-adjust: exact; }
     }
   </style>
 </head>
 <body>
-
-  <div class="cv-container">
-
-    <!-- Header -->
-    <header class="header">
-      <h1>Dr. Mahmoud Abdelrahman Hammam Abdelrahman</h1>
-      <div class="titles">
-        Healthcare Technology Consultant & Digital Health Transformation Leader <span>|</span> UPA Regulatory Inspector<br>
-        Advisor to the Dean & Head of Digital Transformation & IT Team (National Hepatology & Digestive Disease Research Institute) <span>|</span> Scientific Director, Egyptian CDC <span>|</span> Founder & CEO, Al-Abd Unimed
-      </div>
-      <div class="contact-bar">
-        <div class="contact-item"><strong>Location:</strong> Giza / Cairo, Egypt</div>
-        <div class="contact-item"><strong>Phone / WhatsApp:</strong> (+20) 01010436430</div>
-        <div class="contact-item"><strong>Email:</strong> Drfifty.mido@gmail.com</div>
-        <div class="contact-item"><strong>Degree:</strong> B.Pharm (Clinical Pharmacy)</div>
-      </div>
-    </header>
-
-    <!-- Executive Summary -->
-    <section class="section">
-      <h2 class="section-title">Executive Profile</h2>
-      <div class="summary-text">
-        Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over <span class="highlight">10 years of multi-disciplinary excellence</span> spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.<br><br>
-        Possesses an unprecedented track record in high-level crisis management and executive risk mitigation—highlighted by single-handedly auditing, reconciling, and resolving a <span class="highlight">600 Million EGP</span> regulatory inventory crisis in less than 10 consecutive hours, legally protecting executive leadership across governmental healthcare entities from severe liabilities. Architect of breakthrough automation platforms, notably developing a national diagnostic automation tool on Day 4 that transformed days of manual genetic reporting for nationwide newborn screening into seconds with <span class="highlight">0.00% error rate</span> directly integrated into the Ministry of Health portal, and engineering a full-lifecycle Custom Contract & Vendor ERP. These achievements led to an executive directive from the Dean of NHTMRI appointing Dr. Hammam as <span class="highlight">Senior Advisor to the Dean & Head of Digital Transformation & IT Team</span> across all 3 branches.
-      </div>
-    </section>
-
-    <!-- Core Competencies -->
-    <section class="section">
-      <h2 class="section-title">Core Competencies & Areas of Expertise</h2>
-      <div class="skills-grid">
-        <div class="skill-card">
-          <strong>Strategic Digital Health Leadership</strong>
-          Formulating enterprise digital transformation roadmaps, executive & ministerial decision support, and multi-site healthcare operations governance.
-        </div>
-        <div class="skill-card">
-          <strong>Custom ERP & Automation Architecture</strong>
-          Architecting Contract & Vendor Management Systems, automated batch processing engines, and real-time clinical data pipelines.
-        </div>
-        <div class="skill-card">
-          <strong>High-Stakes Crisis Management & Compliance</strong>
-          UPA regulatory inspections, forensic warehouse auditing, digital-to-physical inventory reconciliation, and executive legal liability shielding.
-        </div>
-        <div class="skill-card">
-          <strong>Genomic Diagnostics & CDC Governance</strong>
-          Managing nationwide newborn genetic screening, early oncology detection programs, and automated Ministry of Health database synchronization.
-        </div>
-        <div class="skill-card">
-          <strong>Pharma Supply Chain & Circular Economy</strong>
-          Engineering Python-based automated redistribution engines across large networks (60 branches), eliminating pharmaceutical waste.
-        </div>
-        <div class="skill-card">
-          <strong>Commercial Retail & Health-Tech Startups</strong>
-          Commercial management of large-scale pharmacy chains, startup leadership, and scaling proprietary healthcare SaaS platforms (AU MED & AU Business).
-        </div>
-      </div>
-    </section>
-
-    <!-- Professional Experience -->
-    <section class="section">
-      <h2 class="section-title">Executive & Professional Experience</h2>
-
-      <!-- Role 1 -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Advisor to the Dean | Head of Digital Transformation & Information Technology Team</span>
-            <div class="exp-company">National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI</div>
-          </div>
-          <span class="exp-date">2026 – Present</span>
-        </div>
-                <ul class="exp-bullets">
-          <li><strong>Strategic C-Suite Advisory:</strong> Directly commissioned by the Dean to direct institutional technology strategy, drive multi-branch digital transformation across 3 branches, and serve as principal technology advisor to senior executive management.</li>
-          <li><strong>Pioneered Hardware Reclamation & Air-Gapped Enterprise Server:</strong> Converted standard desktop hardware into a high-capacity internal enterprise server, avoiding multi-million EGP server procurement costs; personally audited institute salvage storage to reclaim hundreds of dormant components (multiple 4TB hard drives, enterprise RAM, and GPUs), engineering an ultra-robust offline server infrastructure.</li>
-          <li><strong>Air-Gapped Encrypted Messaging & Central Data Vault:</strong> Deployed a 100% offline encrypted C-suite chat and departmental workgroups connecting all directors without internet access (eliminating external messaging risks like WhatsApp), built an auto-updating centralized digital repository securing all institutional documents against loss, and established secure on-premise high-speed file transfers.</li>
-          <li><strong>Centralized & Distributed Offline AI Agent Ecosystem:</strong> Developed an on-premise master AI framework orchestrating specialized local AI assistants on employee workstations with zero external data exposure (e.g., ingested comprehensive Egyptian legal jurisprudence to empower legal department staff with automated contract reviews and regulatory intelligence).</li>
-          <li><strong>Intelligent Procurement & Contract Analysis ERP:</strong> Coded a centralized software engine governing all institute vendor agreements, equipped with automated 90-day pre-expiry alerts to initiate new tenders and condition booklets; engineered rapid algorithmic analysis parsing 1,000 contracts in seconds, with role-based access control offering live read-only audit streams to the Dean and executive directors.</li>
-          <li><strong>Eisenhower Task Matrix & Legal Signature Framework:</strong> Developed an executive task governance system mapping all leadership priorities (Urgent/Important alert protocol, automated delegation of urgent/non-important tasks), featuring transparent real-time availability tracking for the Dean and directors, and engineered a legally compliant operational alternative resolving public sector electronic signature constraints under Egyptian law.</li>
-        </ul>
-      </div>
-
-      <!-- Role 2 -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Scientific Director – National Newborn Screening & Presidential Initiatives Teams</span>
-            <div class="exp-company">Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI</div>
-          </div>
-          <span class="exp-date">2026 – Present</span>
-        </div>
-        <ul class="exp-bullets">
-          <li><strong>National Program Oversight:</strong> Directing the scientific and operational teams responsible for controlling genetic disorders in newborns, early cancer detection programs, the Premarital Screening Initiative, and presidential health campaigns utilizing cutting-edge biotechnology and high-throughput DNA analysis.</li>
-          <li><strong>Mastered End-to-End National Workflow in 72 Hours:</strong> Audited, analyzed, and achieved total operational governance over Egypt’s nationwide newborn genetic screening program covering all governorates within just 3 training days.</li>
-          <li><strong>Pioneered Nationwide Diagnostic Automation Tool (Day 4 Breakthrough):</strong> Developed and deployed an ultra-precise automated diagnostics engine on Day 4 to bridge a severe nationwide shortage of certified medical doctors, transforming days of manual entry into a single-click operation completed in <strong>seconds with 100% accuracy (0.00% error rate)</strong> directly uploaded to the Ministry of Health portal.</li>
-          <li><strong>Accelerated Executive Promotion:</strong> Breakthrough presented directly to the Director of Egyptian CDC (Assistant Minister of Health) and the Dean, leading to an immediate executive directive promoting Dr. Hammam to Dean's Advisor and Head of Digital Transformation & IT Team.</li>
-        </ul>
-      </div>
-
-      <!-- Role 3 -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment</span>
-            <div class="exp-company">Unified Procurement Authority (UPA) / NHTMRI</div>
-          </div>
-          <span class="exp-date">Feb 2026 – Present</span>
-        </div>
-        <div class="metric-box">★ Historic Achievement: Resolved 600 Million EGP inventory crisis in under 10 consecutive hours</div>
-        <ul class="exp-bullets">
-          <li><strong>Resolved 600 Million EGP Regulatory Crisis:</strong> Spearheaded the forensic audit of critical inventory records totaling 600M EGP erroneously recorded as expired stock in central laboratory and CDC facilities, resolving the entire crisis in under 10 hours of non-stop investigation.</li>
-          <li><strong>Digital Reconciliation & Legal Protection:</strong> Reconciled physical warehouse counts with UPA digital registries, shielding senior executives across GOTHI, NHTMRI, and CDC from severe administrative penalties and legal investigations.</li>
-          <li><strong>Merit Promotion:</strong> Immediately transferred and promoted to the CDC Scientific Team in recognition of unprecedented crisis mitigation and forensic rigor under extreme time pressure.</li>
-        </ul>
-      </div>
-
-      <!-- Role 4 -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Commercial Management Department</span>
-            <div class="exp-company">SEIF Pharmacies — Central Administration</div>
-          </div>
-          <span class="exp-date">2026 – Present</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Contributing to commercial strategy, vendor negotiations, procurement planning, and retail decision-making for one of Egypt’s premier and largest retail pharmacy chains (~<strong>60 branches</strong>).</li>
-          <li>Evaluating sales metrics, optimizing profit margins, and coordinating supply pipelines across high-volume retail outlets to maximize inventory turns and operational ROI.</li>
-        </ul>
-      </div>
-
-      <!-- Role 5 -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Founder & Chief Executive Officer (CEO)</span>
-            <div class="exp-company">Al-Abd Unimed for Administrative Services & Health-Tech</div>
-          </div>
-          <span class="exp-date">2020 – Present</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Founded and scaled an integrated health-tech group comprising a 5-branch pharmacy chain, a pharmaceutical distribution warehouse, a modern medical center, and healthcare software solutions.</li>
-          <li>Owned and managed the Al-Abd pharmacy chain (5 branches in Minya), achieving consistent operational and commercial expansion.</li>
-          <li><strong>Engineered Python-Based Inventory Redistribution Algorithm:</strong> Designed and deployed custom software to automate pharmaceutical inventory rebalancing across a 60-branch network, drastically cutting dead stock and preventing medication expiration.</li>
-          <li>Leading the engineering and deployment of <strong>AU MED</strong> and <strong>AU Business</strong> cloud platforms for automated clinical and administrative services.</li>
-        </ul>
-      </div>
-
-      <!-- Earlier Roles -->
-      <div class="exp-item">
-        <div class="exp-header">
-          <div>
-            <span class="exp-role">Clinical & Institutional Pharmacist</span>
-            <div class="exp-company">National Hepatology & Tropical Medicine Research Institute (2017 – 2026) <span>|</span> National Heart Institute (2017)</div>
-          </div>
-          <span class="exp-date">2017 – 2026</span>
-        </div>
-        <ul class="exp-bullets">
-          <li>Managed dispensing of specialized hepatology, oncology, and critical cardiac regimens; maintained strict oversight of cold chain, inventory registers, and Good Pharmacy Practice (GPP).</li>
-          <li>Early community practice: Pharmacist at Dr. Shaaban Bakr Pharmacies (2014 – 2017), Assistant Pharmacist at Dr. Adham Seif Pharmacy (2013 – 2014).</li>
-        </ul>
-      </div>
-
-    </section>
-
-    <!-- Research -->
-    <section class="section">
-      <h2 class="section-title">Scientific Research & Publications</h2>
-      <div class="research-card">
-        <h4>Original Scientific Research Paper (In Preparation for Peer-Reviewed International Journals):</h4>
-        <p><strong>“Applications of the Circular Economy in Pharmaceutical Supply and Distribution Chains”</strong><br>
-        Investigating algorithmic, data-driven closed-loop frameworks to eliminate pharmaceutical waste, optimize dynamic multi-site inventory redistribution, and enhance resource recovery across supply chains.</p>
-      </div>
-    </section>
-
-    <!-- Education & Skills -->
-    <section class="section">
-      <div class="two-cols">
-        <div>
-          <h2 class="section-title">Education & Certifications</h2>
-          <ul class="list-unstyled">
-            <li>
-              <strong>Bachelor of Pharmacy (B.Pharm) — Clinical Pharmacy Major</strong><br>
-              Nahda University (NUB), Beni Suef | 2013 – 2017
-            </li>
-            <li>
-              <strong>International Computer Driving Licence (ICDL)</strong>
-            </li>
-            <li>
-              <strong>Certified Relationship Management Specialist</strong>
-            </li>
-            <li>
-              <strong>Healthcare Quality & Regulatory Inspection (UPA Standards)</strong>
-            </li>
-          </ul>
-        </div>
-        <div>
-          <h2 class="section-title">Technical Stack & Languages</h2>
-          <ul class="list-unstyled">
-            <li><strong>Programming & ERP:</strong> Python, Custom ERP Systems, Batch Processing Pipelines, SQL.</li>
-            <li><strong>Health Informatics:</strong> LIS, HIS, Ministry of Health Portal Integration, Genomic Automation.</li>
-            <li><strong>Executive Strengths:</strong> Creative Thinking (100%), Crisis Mitigation, Planning & Strategic Thinking (90%), Delegation & Teamwork.</li>
-            <li><strong>Languages:</strong> Arabic (Native), English (Advanced Professional).</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-  </div>
-
+<h1>Dr. Mahmoud Abdelrahman Hammam Abdelrahman</h1>
+<div class="kicker">Advisor to the Dean | Head of Digital Transformation & Information Technology Team</div>
+<div class="subkicker">Unified Procurement Authority (UPA) Regulatory Inspector | Scientific Director, Egyptian CDC | Founder & CEO, Al-Abd Unimed</div>
+<div class="contact-line">Cairo / Giza / El Minya, Egypt | Phone: +20 101 043 6430 | Email: Drfifty.mido@gmail.com | DOB: April 1, 1995</div>
+<hr>
+<h2>⚖️ Executive Summary & Leadership Philosophy</h2>
+<p>Visionary Healthcare Technology Leader, Regulatory Inspector, and Innovative Clinical Pharmacist with over <strong>10 years</strong> of multi-disciplinary excellence spanning digital health transformation, high-stakes regulatory compliance (Unified Procurement Authority - UPA), custom ERP and automation engineering (Python), national genomic screening program leadership, commercial pharmacy chain management, and health-tech entrepreneurship.</p>
+<blockquote><strong>Core Leadership Philosophy:<strong></blockquote>
+<blockquote>«True institutional achievement is not attaining outcomes with unlimited resources, but extracting maximum impact and scale from minimal resources while reclaiming dormant assets».</blockquote>
+<p>Renowned for high-stakes crisis intervention, notably single-handedly auditing, reconciling, and resolving a <strong>600 Million EGP</strong> regulatory inventory crisis in less than <strong>10 consecutive hours</strong>, legally protecting senior governmental healthcare executives across GOTHI, NHTMRI, and the CDC from severe administrative and legal liabilities. Invented the nationwide newborn genomic screening automation engine at the Egyptian CDC with a <strong>0.00% error rate</strong>, compressing days of diagnostic reporting into seconds directly uploaded to the Ministry of Health portal.</p>
+<p>Following breakthrough contributions, appointed by direct executive directive of the Dean as Senior Advisor to the Dean & Head of Digital Transformation & Information Technology Team across all 3 branches of the National Hepatology & Digestive Disease Research Institute (NHTMRI). Revolutionized institutional infrastructure by reclaiming decommissioned hardware to construct a massive 100% offline air-gapped enterprise server, hosting encrypted C-suite communications, automated data vaults, custom offline AI agents, an intelligent 1,000-contract procurement analysis ERP, and an executive Eisenhower task management system compliant with Egyptian public-sector electronic signature legal frameworks, alongside founding and scaling 5 major independent software platforms under the Al-Abd Unimed Group.</p>
+<hr>
+<h2>⚡ Core Strategic Competencies & Leadership Vectors</h2>
+<ul>
+<li><strong>Resource Reclaiming & Infrastructure Engineering:</strong> Repurposing decommissioned hardware into enterprise-grade offline servers, drastically cutting operational budgets and maximizing existing assets.</li>
+<li><strong>Applied AI & Custom ERP Engineering:</strong> Python algorithm architecture, air-gapped LLM deployment, batch processing pipelines, and spatial MySQL/Redis systems.</li>
+<li><strong>Regulatory Inspection & Forensic Audit (UPA):</strong> Oversight of central pharmaceutical and lab warehouses, digital-to-physical inventory reconciliation, and crisis mitigation.</li>
+<li><strong>Clinical Genomics & National CDC Screening:</strong> Directing high-throughput DNA diagnostic teams, newborn genetic disorder screening, and zero-error automation.</li>
+<li><strong>Retail Pharmacy Chain & Commercial Operations:</strong> Strategic commercial management for 60-branch chains (SEIF) and scaling 5-branch chains with 50% annual revenue growth.</li>
+<li><strong>Executive Task Governance & Eisenhower Matrix:</strong> Algorithmic task triage (urgent/important), automated delegation, executive availability tracking, and legal compliance.</li>
+<li><strong>Strategic Planning, Spatial Organization & Design:</strong> Superior strategic planning, problem-solving under extreme pressure, and architectural/interior aesthetic organization.</li>
+<li><strong>Authoring, Documentation & Extreme Self-Reliance:</strong> Authoring comprehensive SOPs, technical architecture blueprints, and high autonomous execution capability.</li>
+</ul>
+<hr>
+<h2>🏢 Major Standalone Software Platforms (Al-Abd Unimed Group)</h2>
+<p><em>Each of the following 5 enterprise platforms was architected, engineered, and scaled as an independent digital venture with dedicated operational models and tech stacks:</em></p>
+<div class="kicker">1. AU Business — B2B Core & Enterprise Operations Hub</div>
+<ul>
+<li><strong>Business Value:</strong> Central B2B operations engine orchestrating multi-enterprise workflows, supplier-to-market pipelines, automated inventory classification, financial escrow, and digital workforce automation.</li>
+<li><strong>Key Features & Modules:</strong></li>
+<li><strong>Multi-Category Inventory & Patch Deals:</strong> Unified management of physical goods, services, real estate, and investments with lifecycle classification (new, used, dormant, expiring) and bulk group deals.</li>
+<li><strong>AI Digital Workforce Hub:</strong> 13 specialized autonomous AI agents handling customer success, sales pipelines, continuous financial audits, and operational orchestration with zero human friction.</li>
+<li><strong>Tri-Stage Calibrator Engine:</strong> Algorithmic validation gates governing dynamic pricing thresholds, gross profit margins, and supplier SLA compliance.</li>
+<li><strong>Institutional Escrow Ledger & Wallet:</strong> Multi-currency digital ledger supporting prepaid, deferred, and milestone escrow disbursements with automated reconciliations.</li>
+<li><strong>Multi-Tenant Zero-Code Governance:</strong> Granular RBAC, total data isolation per tenant, and proactive data leak detection algorithms.</li>
+<li><strong>Tech Stack:</strong> `Laravel 12`, `PHP 8.3+`, `React 19`, `TypeScript`, `MySQL 8.0 (Spatial)`, `Redis`, `Clean Architecture / DDD`.</li>
+</ul>
+<div class="kicker">2. AU Med — Digital Healthcare & Clinical Ecosystem</div>
+<ul>
+<li><strong>Business Value:</strong> Comprehensive digital healthcare platform bridging clinics, hospitals, pharmacies, diagnostic laboratories, radiology centers, patients, and insurance providers in an encrypted clinical loop.</li>
+<li><strong>Key Features & Modules:</strong></li>
+<li><strong>Clinical Flow & Smart Queueing:</strong> Multi-channel scheduling, dynamic patient flow optimization, and WebRTC-powered telemedicine consultations.</li>
+<li><strong>End-to-End Encrypted E-Prescriptions:</strong> Digitally signed prescriptions routing to nearest partner pharmacies with real-time inventory validation.</li>
+<li><strong>Diagnostic Lab & Home Sample Logistics:</strong> Lab/radiology dispatch with biometric chain-of-custody tracking from patient bedside to verified digital report.</li>
+<li><strong>AI Medical Triage Assistant:</strong> Intelligent symptom evaluation engine directing patients to appropriate subspecialties based on clinical protocols.</li>
+<li><strong>Insurance Gateway & Encrypted EHR:</strong> Seamless insurance claim pre-authorization and HIPAA-compliant electronic health records.</li>
+<li><strong>Tech Stack:</strong> `Laravel`, `React`, `TypeScript`, `Spatial GIS`, `HIPAA-Compliant EHR Encryption`, `WebSockets`.</li>
+</ul>
+<div class="kicker">3. AU Deals — Next-Gen B2C E-Commerce & Interactive Marketplace</div>
+<ul>
+<li><strong>Business Value:</strong> Hyper-local consumer commerce platform merging traditional e-commerce with algorithmic barter exchange, live group buying, and anti-sniping auction mechanics.</li>
+<li><strong>Key Features & Modules:</strong></li>
+<li><strong>Spatial Geo-Filtering Engine:</strong> Sub-second GPS and territorial filtering connecting consumers to immediate nearest available inventory.</li>
+<li><strong>Algorithmic Barter System:</strong> Multi-party goods/services exchange with dynamic AI price-differential balancing and cash settlements.</li>
+<li><strong>Live Auctions with Anti-Sniping Protection:</strong> Real-time bidding engine equipped with automated anti-sniping protection and group-buying thresholds.</li>
+<li><strong>Blind Escrow Wallet:</strong> Two-sided fund protection releasing payments only upon verified delivery and buyer inspection sign-off.</li>
+<li><strong>Fraud Prevention & Fake Review Detection:</strong> Machine learning models screening anomalous purchasing patterns and synthetic merchant ratings.</li>
+<li><strong>Tech Stack:</strong> `PHP/Laravel`, `React`, `Redis`, `Spatial MySQL`, `Anti-Sniping WebSockets`, `AI Recommendation Engine`.</li>
+</ul>
+<div class="kicker">4. AU Invest — PropTech & Fractional Investment Platform</div>
+<ul>
+<li><strong>Business Value:</strong> FinTech and PropTech investment infrastructure democratizing commercial real estate, franchise ventures, and enterprise assets via full or fractional equity models.</li>
+<li><strong>Key Features & Modules:</strong></li>
+<li><strong>Fractional Ownership & Crowdfunding:</strong> Asset fractionalization paired with milestone-based escrow releasing funds strictly upon verified construction/operating stages.</li>
+<li><strong>Automated Yield & Dividend Distribution:</strong> Real-time ROI modeling and algorithmic distribution of rental yields directly into investor digital wallets.</li>
+<li><strong>Secondary Liquidity Market:</strong> Secure peer-to-peer exchange for trading fractional ownership shares, providing instant exit flexibility.</li>
+<li><strong>Digital Legal Verification:</strong> Digitally signed investment agreements and immutable ownership registers providing comprehensive transparency.</li>
+<li><strong>AI Portfolio & Risk Engine:</strong> Quantitative risk modeling matching investor risk profiles with curated investment tranches.</li>
+<li><strong>Tech Stack:</strong> `Laravel`, `React`, `Milestone Escrow Engine`, `Financial Ledger`, `Risk Assessment AI`.</li>
+</ul>
+<div class="kicker">5. AU Serve — Global On-Demand Services & Gig Economy Engine</div>
+<ul>
+<li><strong>Business Value:</strong> Scalable on-demand services platform connecting consumers and enterprises with certified technicians, logistics providers, and professional freelancers via real-time geo-matching.</li>
+<li><strong>Key Features & Modules:</strong></li>
+<li><strong>Dynamic Service Taxonomy:</strong> Zero-code administrative schema generator allowing instant launch of new service verticals (maintenance, contracting, logistics, homecare).</li>
+<li><strong>Live Geo-Radar Matching:</strong> Sub-second spatial proximity matching assigning job requests to optimal nearby service providers.</li>
+<li><strong>Hybrid Engagement Models:</strong> Instant on-demand dispatch, scheduled recurring services, and competitive request-for-proposal (RFP) bidding.</li>
+<li><strong>Dual-OTP Security & Escrow Protection:</strong> Financial escrow holding funds until verification via two-factor OTP handshakes at service commencement and completion.</li>
+<li><strong>Tech Stack:</strong> `Laravel`, `React`, `Geo-Radar WebSockets`, `Dual-OTP Engine`, `Escrow Smart Logic`.</li>
+</ul>
+<hr>
+<h2>💼 Professional & Executive Experience (Comprehensive Career Trajectory)</h2>
+<div class="kicker">1. Advisor to the Dean | Head of Digital Transformation & Information Technology Team</div>
+<p><strong>National Hepatology & Tropical Medicine Research Institute (NHTMRI) – GOTHI</strong></p>
+<p><em>2026 – Present | Cairo, Egypt</em></p>
+<p><em>★ Infrastructure Breakthrough: Air-gapped offline server, reclaimed hardware, and leadership AI governance systems</em></p>
+<ul>
+<li><strong>C-Suite Technology Direction:</strong> Commissioned by direct executive decree of the Dean to oversee multi-branch digital transformation across 3 branches.</li>
+<li><strong>Hardware Reclaiming & Enterprise Server:</strong> Repurposed standard office desktops into a central enterprise server; audited institute salvage to reclaim multiple 4TB HDDs, high-density RAM, and GPUs, building massive computing capacity with zero external capital expenditure.</li>
+<li><strong>Air-Gapped Encrypted Messaging & Cloud Data Vault:</strong> Deployed an entirely offline encrypted communications platform connecting all institute directors without internet risk, alongside an automated local repository ensuring zero institutional document loss.</li>
+<li><strong>Offline AI Agent Ecosystem:</strong> Architected an on-premise master AI framework managing localized workstation assistants, including training a specialized Legal AI on Egyptian jurisprudence to automate regulatory analysis.</li>
+<li><strong>Intelligent Contract Analysis ERP:</strong> Coded an algorithmic engine auditing 1,000 vendor agreements in seconds with automated 90-day pre-expiry alerts and real-time read-only governance dashboards for executive leadership.</li>
+<li><strong>Eisenhower Task Governance System:</strong> Programmed a priority triage system (urgent/important alert protocol) tracking director availability and resolving public sector electronic signature constraints under Egyptian legal frameworks.</li>
+</ul>
+<div class="kicker">2. Scientific Director – National Newborn Screening & Presidential Initiatives Teams</div>
+<p><strong>Egyptian Center for Disease Control and Prevention (CDC) – NHTMRI</strong></p>
+<p><em>2026 – Present | Cairo, Egypt</em></p>
+<p><em>★ Day 4 Breakthrough: Invented National Genomic Automation Tool with 100% precision and 0.00% error rate</em></p>
+<ul>
+<li>Leading multidisciplinary scientific teams executing national newborn genetic screening, oncology discovery, and premarital genomic initiatives.</li>
+<li>Mastered complex nationwide newborn screening workflows spanning all Egyptian governorates in just 3 training days.</li>
+<li>Invented an automated reporting software engine on Day 4 to resolve severe physician staffing shortages, turning days of manual reporting into a single-click upload to the Ministry of Health portal with 0.00% error rate.</li>
+<li>Awarded immediate executive promotion to Dean's Advisor & Head of Digital Transformation following formal presentation to the Assistant Minister of Health and the Dean.</li>
+</ul>
+<div class="kicker">3. Pharmacist Inspector — Drug Stores, Laboratories, and Medical Equipment</div>
+<div class="subkicker">Unified Procurement Authority (UPA) / NHTMRI</div>
+<p><em>Feb 2026 – Present | Cairo, Egypt</em></p>
+<p><em>★ Historic Crisis Resolution: Reconciled and resolved 600 Million EGP regulatory inventory crisis in under 10 hours</em></p>
+<ul>
+<li>Single-handedly audited and reconciled forensic records for 600,000,000 EGP in inventory erroneously classified as expired across central CDC and research laboratories within 10 non-stop hours.</li>
+<li>Reconciled physical stock with UPA digital databases, legally shielding senior executives across GOTHI, NHTMRI, and CDC from catastrophic administrative penalties.</li>
+<li>Directly transferred and promoted to the Egyptian CDC Scientific Team in recognition of unprecedented forensic crisis resolution.</li>
+</ul>
+<div class="kicker">4. Commercial Management Department</div>
+<p><strong>SEIF Pharmacies — Central Administration</strong></p>
+<p><em>2026 – Present | Cairo, Egypt</em></p>
+<ul>
+<li>Contributing to commercial strategy, vendor terms negotiation, and margin optimization for one of Egypt's largest retail pharmacy networks (~<strong>60 branches</strong>).</li>
+<li>Enhancing inventory turnover velocity and supply chain synchronization across high-volume nationwide outlets.</li>
+</ul>
+<div class="kicker">5. Founder & Chief Executive Officer (CEO)</div>
+<p><strong>Al-Abd Unimed for Administrative Services & Health-Tech</strong></p>
+<p><em>2020 – Present | Cairo / Minya, Egypt</em></p>
+<ul>
+<li>Founded and scaled an enterprise healthcare ecosystem comprising a 5-branch pharmacy chain, distribution warehouse, medical center, and technology platforms.</li>
+<li>Engineered a Python inventory redistribution algorithm rebalancing pharmaceuticals across 60 branches, saving millions in dead stock and preventing medication expiration.</li>
+<li>Directed the architecture and launch of 5 independent software ventures: AU Business, AU Med, AU Deals, AU Invest, and AU Serve.</li>
+</ul>
+<div class="kicker">6. Pharmacy Manager</div>
+<p><strong>Dr. Mahmoud Abd El-Rahman Pharmacies</strong></p>
+<p><em>Sep 2016 – Present | Maghagha, El Minya, Egypt</em></p>
+<p><em>★ Commercial Growth: Achieved 50% chain sales growth in under 12 months</em></p>
+<ul>
+<li>Directed retail pharmacy operations, established high-impact staff training programs, and negotiated premier wholesale distributor discounts.</li>
+<li>Generated a 50% revenue surge across the pharmacy chain within less than one year through proactive customer care and stock rebalancing.</li>
+</ul>
+<div class="kicker">7. Institutional Pharmacy Manager – Imbaba Fever Hospital & National Liver Institute</div>
+<p><strong>The General Organization for Educational Hospitals and Institutes (GOTHI)</strong></p>
+<p><em>2018 – 2019 | Giza, Egypt</em></p>
+<ul>
+<li>Directed clinical medication supply for infectious diseases and hepatic inpatient wards; enforced strict Good Pharmacy Practice (GPP) standards.</li>
+</ul>
+<div class="kicker">8. Pharmacy Manager – Emergency & Intensive Care Units</div>
+<p><strong>The General Organization for Educational Hospitals and Institutes (GOTHI) – National Heart Institute</strong></p>
+<p><em>2016 – 2018 | Giza, Egypt</em></p>
+<ul>
+<li>Managed clinical dispensing of high-alert cardiac surgical and ICU protocols; oversaw cold chain compliance and emergency pharmacy readiness.</li>
+</ul>
+<div class="kicker">9. Community Pharmacist</div>
+<p><strong>Dr. Sha'aban Baker Pharmacies</strong></p>
+<p><em>2014 – 2016 | El Minya, Egypt</em></p>
+<ul>
+<li>Provided clinical drug consultations, prescription dispensing, chronic disease follow-up, and inventory management.</li>
+</ul>
+<div class="kicker">10. Pharmacist Assistant</div>
+<p><strong>Dr. Adham Saif Pharmacy</strong></p>
+<p><em>2013 – 2014 | Beni Suef, Egypt</em></p>
+<ul>
+<li>Hands-on experience in pharmaceutical classification, inventory stocking, and retail dispensing operations.</li>
+</ul>
+<hr>
+<h2>🎓 Academic Credentials, Licensure & Professional Development</h2>
+<ul>
+<li><strong>Bachelor of Clinical Pharmacy (B.Pharm. Clin.):</strong> Nahda University – Beni Suef, Egypt (2013 – 2017).</li>
+<li><strong>General Secondary Certificate (High School - Science Track):</strong> Amirya Secondary School – El Minya, Egypt (2011 – 2013).</li>
+<li><strong>Professional Licensure & Syndicate Registration:</strong> Egyptian Syndicate of Pharmacists (Registration No. 81137).</li>
+<li><strong>Ministry of Health Practice License:</strong> Egyptian Ministry of Health and Population (License No. 89632).</li>
+<li><strong>Certifications & Technical Training:</strong></li>
+<li>International Computer Driving License (ICDL).</li>
+<li>Professional Healthcare Relationships & Team Governance.</li>
+<li>Clinical Pharmacogenomics & Health-Tech Digital Transformation.</li>
+<li><strong>Languages:</strong> Arabic (Native Proficiency ★★★★★) | English (Full Professional Proficiency ★★★★☆).</li>
+<li><strong>Executive Discipline & Time Allocation:</strong> Adherence to structured weekly governance matrix (35% Operations, 20% Strategic Coordination, 15% Family, 15% Mental Acuity, 15% Recovery).</li>
+</ul>
 </body>
 </html>
